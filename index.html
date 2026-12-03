@@ -1,0 +1,563 @@
+<!DOCTYPE html>
+<html lang="ko" data-theme="auto">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>식용곤충 뉴스룸 · 곤충산업 최신 소식</title>
+  <meta name="description" content="식용곤충, 곤충산업·정책, 해외 푸드테크 소식을 구글 뉴스에서 모아 2시간마다 자동으로 업데이트하는 공개 뉴스 페이지입니다." />
+  <meta name="theme-color" content="#f6f7f4" media="(prefers-color-scheme: light)" />
+  <meta name="theme-color" content="#121611" media="(prefers-color-scheme: dark)" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="식용곤충 뉴스룸" />
+  <meta property="og:description" content="국내 식용곤충 · 곤충산업 · 해외 푸드테크 소식을 한곳에서" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🪲</text></svg>" />
+  <style>
+    :root {
+      --bg: #f6f7f4;
+      --surface: #ffffff;
+      --surface-muted: #eef1ea;
+      --text: #1b2219;
+      --text-muted: #5a6557;
+      --border: #dce2d6;
+      --accent: #2f6f44;
+      --accent-soft: #e6f2ea;
+      --accent-text: #1f5130;
+      --badge-edible-bg: #e6f2ea;
+      --badge-edible-tx: #1f5130;
+      --badge-ind-bg: #eef2ff;
+      --badge-ind-tx: #2e4380;
+      --badge-global-bg: #fef3e2;
+      --badge-global-tx: #854d0e;
+      --shadow: 0 1px 3px rgba(20, 30, 18, 0.06);
+      color-scheme: light;
+    }
+
+    [data-theme="dark"] {
+      --bg: #121611;
+      --surface: #1b211a;
+      --surface-muted: #242c22;
+      --text: #edf2eb;
+      --text-muted: #9ca899;
+      --border: #2c352a;
+      --accent: #5cb377;
+      --accent-soft: #1e3525;
+      --accent-text: #8ce0a5;
+      --badge-edible-bg: #1e3525;
+      --badge-edible-tx: #8ce0a5;
+      --badge-ind-bg: #1f2942;
+      --badge-ind-tx: #9db7ff;
+      --badge-global-bg: #3b2a14;
+      --badge-global-tx: #fcd34d;
+      --shadow: 0 1px 4px rgba(0, 0, 0, 0.35);
+      color-scheme: dark;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      [data-theme="auto"] {
+        --bg: #121611;
+        --surface: #1b211a;
+        --surface-muted: #242c22;
+        --text: #edf2eb;
+        --text-muted: #9ca899;
+        --border: #2c352a;
+        --accent: #5cb377;
+        --accent-soft: #1e3525;
+        --accent-text: #8ce0a5;
+        --badge-edible-bg: #1e3525;
+        --badge-edible-tx: #8ce0a5;
+        --badge-ind-bg: #1f2942;
+        --badge-ind-tx: #9db7ff;
+        --badge-global-bg: #3b2a14;
+        --badge-global-tx: #fcd34d;
+        --shadow: 0 1px 4px rgba(0, 0, 0, 0.35);
+        color-scheme: dark;
+      }
+    }
+
+    * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: Pretendard, -apple-system, BlinkMacSystemFont, "Segoe UI", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+      line-height: 1.5;
+      padding-bottom: calc(28px + env(safe-area-inset-bottom));
+      transition: background 0.2s, color 0.2s;
+    }
+
+    .container { max-width: 1120px; margin: 0 auto; padding: 16px 16px 24px; }
+
+    header { display: flex; flex-direction: column; gap: 14px; margin-bottom: 18px; }
+
+    .top-row { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; }
+
+    .brand h1 {
+      margin: 0;
+      font-size: clamp(21px, 3.2vw, 27px);
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      display: flex; align-items: center; gap: 8px;
+    }
+
+    .brand p { margin: 5px 0 0; font-size: 13px; color: var(--text-muted); }
+
+    .top-actions { display: flex; align-items: center; gap: 8px; flex-shrink: 0; }
+
+    .icon-btn, .refresh-btn {
+      appearance: none;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      border-radius: 10px;
+      font-family: inherit;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      box-shadow: var(--shadow);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 5px;
+    }
+
+    .icon-btn { width: 38px; height: 38px; font-size: 15px; padding: 0; }
+    .refresh-btn { height: 38px; padding: 0 13px; white-space: nowrap; }
+    .icon-btn:hover, .refresh-btn:hover { border-color: var(--accent); }
+    .refresh-btn:disabled { opacity: 0.6; cursor: default; }
+
+    .controls { display: flex; flex-direction: column; gap: 10px; }
+
+    .search-input {
+      width: 100%;
+      padding: 11px 14px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      font-family: inherit;
+      font-size: 14px;
+      outline: none;
+      box-shadow: var(--shadow);
+    }
+
+    .search-input:focus { border-color: var(--accent); }
+
+    .tabs { display: flex; gap: 8px; overflow-x: auto; padding-bottom: 2px; scrollbar-width: none; }
+    .tabs::-webkit-scrollbar { display: none; }
+
+    .tab-btn {
+      appearance: none;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text-muted);
+      border-radius: 999px;
+      padding: 7px 14px;
+      font-family: inherit;
+      font-size: 13px;
+      font-weight: 600;
+      white-space: nowrap;
+      cursor: pointer;
+      transition: background 0.15s, color 0.15s, border-color 0.15s;
+    }
+
+    .tab-btn:hover { color: var(--text); }
+    .tab-btn.active { background: var(--accent); color: #ffffff; border-color: var(--accent); }
+
+    .status-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+      font-size: 12px;
+      color: var(--text-muted);
+      margin-bottom: 12px;
+      padding: 0 2px;
+    }
+
+    .grid { display: grid; grid-template-columns: 1fr; gap: 12px; }
+
+    @media (min-width: 720px) {
+      .controls { flex-direction: row; align-items: center; justify-content: space-between; }
+      .search-input { width: 300px; flex-shrink: 0; }
+      .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+
+    @media (min-width: 1040px) {
+      .grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 15px 16px;
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 12px;
+      transition: border-color 0.15s, transform 0.15s;
+    }
+
+    .card:hover { border-color: var(--accent); }
+
+    .card-meta {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+
+    .badge { display: inline-block; padding: 3px 8px; border-radius: 6px; font-size: 11px; font-weight: 700; }
+    .badge.edible { background: var(--badge-edible-bg); color: var(--badge-edible-tx); }
+    .badge.industry { background: var(--badge-ind-bg); color: var(--badge-ind-tx); }
+    .badge.global { background: var(--badge-global-bg); color: var(--badge-global-tx); }
+
+    .card-title {
+      margin: 8px 0 0;
+      font-size: 15px;
+      font-weight: 600;
+      line-height: 1.45;
+      color: var(--text);
+      word-break: keep-all;
+      overflow-wrap: anywhere;
+    }
+
+    .card-source { margin-top: 6px; font-size: 12px; color: var(--text-muted); }
+
+    .card-actions {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      padding-top: 10px;
+      border-top: 1px solid var(--border);
+    }
+
+    .read-link {
+      text-decoration: none;
+      color: var(--accent-text);
+      background: var(--accent-soft);
+      padding: 6px 12px;
+      border-radius: 8px;
+      font-size: 13px;
+      font-weight: 600;
+    }
+
+    .save-btn {
+      appearance: none;
+      border: 1px solid var(--border);
+      background: transparent;
+      color: var(--text-muted);
+      border-radius: 8px;
+      padding: 6px 10px;
+      font-family: inherit;
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .save-btn.saved { border-color: var(--accent); color: var(--accent-text); background: var(--accent-soft); }
+
+    .empty {
+      background: var(--surface);
+      border: 1px dashed var(--border);
+      border-radius: 14px;
+      padding: 40px 20px;
+      text-align: center;
+      color: var(--text-muted);
+      font-size: 14px;
+      grid-column: 1 / -1;
+      line-height: 1.7;
+    }
+
+    .empty strong { display: block; color: var(--text); font-size: 15px; margin-bottom: 6px; }
+
+    footer {
+      margin-top: 26px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      font-size: 12px;
+      color: var(--text-muted);
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px 14px;
+      justify-content: space-between;
+      line-height: 1.7;
+    }
+
+    footer a { color: var(--accent-text); text-decoration: none; }
+    footer a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="top-row">
+        <div class="brand">
+          <h1>🪲 식용곤충 뉴스룸</h1>
+          <p>국내 식용곤충 · 곤충산업 · 해외 푸드테크 소식을 모아봐요</p>
+        </div>
+        <div class="top-actions">
+          <button id="themeBtn" class="icon-btn" type="button" title="다크/라이트 모드" aria-label="다크/라이트 모드 전환">🌗</button>
+          <button id="refreshBtn" class="refresh-btn" type="button">↻ 새로고침</button>
+        </div>
+      </div>
+
+      <div class="controls">
+        <div class="tabs" id="tabs">
+          <button class="tab-btn active" data-cat="전체" type="button">전체</button>
+          <button class="tab-btn" data-cat="식용곤충" type="button">식용곤충</button>
+          <button class="tab-btn" data-cat="곤충산업·정책" type="button">곤충산업·정책</button>
+          <button class="tab-btn" data-cat="해외 동향" type="button">해외 동향</button>
+          <button class="tab-btn" data-cat="저장함" type="button">저장함 <span id="savedCount">0</span></button>
+        </div>
+        <input id="searchInput" class="search-input" type="search" placeholder="키워드 검색 (예: 밀웜, 고소애, 단백질)" aria-label="기사 검색" />
+      </div>
+    </header>
+
+    <div class="status-bar">
+      <span id="countInfo">불러오는 중...</span>
+      <span id="updatedInfo"></span>
+    </div>
+
+    <main class="grid" id="grid" aria-live="polite"></main>
+
+    <footer>
+      <span>기사 출처: 구글 뉴스 RSS · 2시간마다 자동 업데이트</span>
+      <span><a href="https://github.com/mealabworm-ton/insect-news" target="_blank" rel="noopener noreferrer">소스 코드 · GitHub</a></span>
+    </footer>
+  </div>
+
+  <script>
+    const BM_PREFIX = "insect-news:bm:";
+    const THEME_KEY = "insect-news:theme";
+    const CATEGORIES = ["식용곤충", "곤충산업·정책", "해외 동향"];
+
+    let articles = [];
+    let updatedAt = "";
+    let activeCategory = "전체";
+    let searchQuery = "";
+    let loadError = "";
+
+    /* ---------- 테마 ---------- */
+    function applyTheme(mode) {
+      document.documentElement.setAttribute("data-theme", mode);
+      document.getElementById("themeBtn").textContent =
+        mode === "dark" ? "☀️" : mode === "light" ? "🌙" : "🌗";
+    }
+
+    function currentTheme() {
+      return localStorage.getItem(THEME_KEY) || "auto";
+    }
+
+    document.getElementById("themeBtn").addEventListener("click", () => {
+      const order = ["auto", "light", "dark"];
+      const next = order[(order.indexOf(currentTheme()) + 1) % order.length];
+      localStorage.setItem(THEME_KEY, next);
+      applyTheme(next);
+    });
+
+    /* ---------- 저장함 ---------- */
+    function getBookmarks() {
+      const map = {};
+      for (let i = 0; i < localStorage.length; i++) {
+        const key = localStorage.key(i);
+        if (key && key.startsWith(BM_PREFIX)) {
+          try { map[key.slice(BM_PREFIX.length)] = JSON.parse(localStorage.getItem(key)); } catch (e) {}
+        }
+      }
+      return map;
+    }
+
+    function isBookmarked(id) {
+      return localStorage.getItem(BM_PREFIX + id) !== null;
+    }
+
+    function toggleBookmark(art) {
+      const key = BM_PREFIX + art.id;
+      if (localStorage.getItem(key) !== null) {
+        localStorage.removeItem(key);
+      } else {
+        localStorage.setItem(key, JSON.stringify({
+          id: art.id,
+          category: art.category,
+          title: art.title,
+          source: art.source,
+          link: art.link,
+          published_ts: art.published_ts,
+          published_label: art.published_label
+        }));
+      }
+      render();
+    }
+
+    function badgeClass(cat) {
+      if (cat === "식용곤충") return "edible";
+      if (cat === "곤충산업·정책") return "industry";
+      return "global";
+    }
+
+    /* ---------- 렌더 ---------- */
+    function render() {
+      const bookmarks = getBookmarks();
+      const savedList = Object.values(bookmarks).sort((a, b) => (b.published_ts || 0) - (a.published_ts || 0));
+      document.getElementById("savedCount").textContent = savedList.length;
+
+      let pool = activeCategory === "저장함" ? savedList.slice() : articles.slice();
+      if (CATEGORIES.includes(activeCategory)) {
+        pool = pool.filter(a => a.category === activeCategory);
+      }
+
+      const q = searchQuery.trim().toLowerCase();
+      if (q) {
+        pool = pool.filter(a =>
+          (a.title && a.title.toLowerCase().includes(q)) ||
+          (a.source && a.source.toLowerCase().includes(q)) ||
+          (a.category && a.category.toLowerCase().includes(q))
+        );
+      }
+
+      document.getElementById("countInfo").textContent = `기사 ${pool.length}건`;
+      document.getElementById("updatedInfo").textContent = updatedAt ? `업데이트 ${updatedAt} (KST)` : "";
+
+      const grid = document.getElementById("grid");
+      grid.innerHTML = "";
+
+      if (pool.length === 0) {
+        const empty = document.createElement("div");
+        empty.className = "empty";
+        if (loadError && articles.length === 0) {
+          empty.innerHTML = "<strong>기사를 불러오지 못했어요</strong>잠시 뒤 '↻ 새로고침'을 눌러 주세요.";
+        } else if (activeCategory === "저장함") {
+          empty.innerHTML = "<strong>아직 저장한 기사가 없어요</strong>관심 있는 기사에서 '☆ 저장'을 눌러 보세요. 저장한 기사는 이 브라우저에만 보관됩니다.";
+        } else if (q) {
+          empty.innerHTML = `<strong>'${escapeHtml(searchQuery.trim())}' 검색 결과가 없어요</strong>다른 키워드로 찾아보세요.`;
+        } else {
+          empty.innerHTML = "<strong>표시할 기사가 없어요</strong>잠시 뒤 새로고침해 주세요.";
+        }
+        grid.appendChild(empty);
+        return;
+      }
+
+      for (const art of pool) {
+        const card = document.createElement("article");
+        card.className = "card";
+
+        const top = document.createElement("div");
+        const meta = document.createElement("div");
+        meta.className = "card-meta";
+
+        const badge = document.createElement("span");
+        badge.className = `badge ${badgeClass(art.category)}`;
+        badge.textContent = art.category;
+
+        const dateEl = document.createElement("span");
+        dateEl.textContent = art.published_label || "";
+
+        meta.appendChild(badge);
+        meta.appendChild(dateEl);
+
+        const titleEl = document.createElement("h2");
+        titleEl.className = "card-title";
+        titleEl.textContent = art.title;
+
+        const srcEl = document.createElement("div");
+        srcEl.className = "card-source";
+        srcEl.textContent = art.source || "";
+
+        top.appendChild(meta);
+        top.appendChild(titleEl);
+        top.appendChild(srcEl);
+
+        const actions = document.createElement("div");
+        actions.className = "card-actions";
+
+        const link = document.createElement("a");
+        link.className = "read-link";
+        link.href = art.link;
+        link.target = "_blank";
+        link.rel = "noopener noreferrer";
+        link.textContent = "기사 원문 보기";
+
+        const saved = isBookmarked(art.id);
+        const saveBtn = document.createElement("button");
+        saveBtn.type = "button";
+        saveBtn.className = "save-btn" + (saved ? " saved" : "");
+        saveBtn.textContent = saved ? "★ 저장됨" : "☆ 저장";
+        saveBtn.setAttribute("aria-pressed", String(saved));
+        saveBtn.addEventListener("click", () => toggleBookmark(art));
+
+        actions.appendChild(link);
+        actions.appendChild(saveBtn);
+
+        card.appendChild(top);
+        card.appendChild(actions);
+        grid.appendChild(card);
+      }
+    }
+
+    function escapeHtml(s) {
+      return String(s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+    }
+
+    /* ---------- 데이터 ---------- */
+    function applyData(data) {
+      if (!data) return;
+      if (Array.isArray(data.articles)) articles = data.articles.filter(a => a && a.title && a.link);
+      if (data.updated_at) updatedAt = data.updated_at;
+      loadError = "";
+      render();
+    }
+
+    async function loadNews() {
+      const btn = document.getElementById("refreshBtn");
+      btn.disabled = true;
+      btn.textContent = "불러오는 중...";
+      try {
+        const res = await fetch(`./data/news.json?t=${Date.now()}`, { cache: "no-store" });
+        if (!res.ok) throw new Error("HTTP " + res.status);
+        applyData(await res.json());
+      } catch (e) {
+        loadError = String(e && e.message ? e.message : e);
+        if (!articles.length) {
+          document.getElementById("countInfo").textContent = "불러오기 실패";
+        }
+        render();
+      } finally {
+        btn.disabled = false;
+        btn.textContent = "↻ 새로고침";
+      }
+    }
+
+    /* ---------- 이벤트 ---------- */
+    document.getElementById("tabs").addEventListener("click", (e) => {
+      const btn = e.target.closest(".tab-btn");
+      if (!btn) return;
+      document.querySelectorAll(".tab-btn").forEach(b => b.classList.remove("active"));
+      btn.classList.add("active");
+      activeCategory = btn.dataset.cat;
+      render();
+    });
+
+    document.getElementById("searchInput").addEventListener("input", (e) => {
+      searchQuery = e.target.value;
+      render();
+    });
+
+    document.getElementById("refreshBtn").addEventListener("click", loadNews);
+
+    document.addEventListener("visibilitychange", () => {
+      if (document.visibilityState === "visible") loadNews();
+    });
+
+    applyTheme(currentTheme());
+    render();
+    loadNews();
+  </script>
+</body>
+</html>
