@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026.12.03 21:06",
+  "updated_at": "2026.12.03 23:06",
   "articles": [
     {
       "id": "4df75e6c88aff923",
@@ -20,35 +20,71 @@
       "published_label": "2026.11.24"
     },
     {
-      "id": "c8e5fec0725557e0",
-      "category": "식용곤충",
-      "title": "식용곤충, 노인급식에 새 대안 될까",
-      "source": "대한급식신문",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5QZWRmcHNIM1A1UHRaVUJsUGRQOFhwbmpxVTl4WTA3c1hKeDFXSHNZd2hIdEJrTjVWRkRmcGMtS0MyNTl3NE1VSXhvVXN4VGVUdFpZT2dERXRBWmVDSnIxNnF3dEkwQkVI?oc=5",
+      "id": "22ea70774ca8fe87",
+      "category": "곤충산업·정책",
+      "title": "사료용 곤충 판매 65.3% 증가…어분 대체재로 주목",
+      "source": "쿠키뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9MdW1YNVY3OENLcTRVTGR5UDc0Y1BOMWswcERQM1FwTmNSR0JDTUE0LXVyZEhHcWNXVWhiV19ER3hmbUNMaDJTeHpxMXNob29vZm9BSmN1bjM2VURCTmRaNHNlTQ?oc=5",
+      "published_ts": 1795336538,
+      "published_label": "2026.11.22"
+    },
+    {
+      "id": "f531c22638d8c58e",
+      "category": "곤충산업·정책",
+      "title": "반려 도마뱀 키우는 '슈퍼푸드'…곤충산업 새 수요처로",
+      "source": "MTN 머니투데이방송",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5aVHlDd21ycTlMVkFYMnhOSzFPTTBGZ0w5RWdhNUwySmtidTUxN3JBUEdkWjBCX0lWbUhwOThpdFl3ejlpYi1hQThhNG9OYnBNakkwcl83NmxDOEZ2enNz?oc=5",
+      "published_ts": 1794816000,
+      "published_label": "2026.11.16"
+    },
+    {
+      "id": "0857a6dff4f022bc",
+      "category": "곤충산업·정책",
+      "title": "국내 곤충산업 591억원 규모로 성장",
+      "source": "농업인신문",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB0WTFaZzl6eFlBeUN4UXBaWmg3Z3ZhNU9fUnVibjhhTlZKTnY2emhwVlJKRzVhcWZBdmFDV2J1a3IzeDhMT1B3T3RVZTY2UWxjaDg1RnhQTUsyM3NWdW1CRUIzNUZYUEdhcC1TUEJ3?oc=5",
       "published_ts": 1794556800,
       "published_label": "2026.11.13"
     },
     {
-      "id": "48c3924518c8d5af",
-      "category": "식용곤충",
-      "title": "곤충 산업 5년간 42.8% 신장 590억 규모…식용 곤충 시장 34% 차지",
-      "source": "식품음료신문",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5CTmtRd2Z6UUREX3BqcjYxcFo3bU8xQTBwSnFWMzRwbUxyVl9zY0h6NTVmLV9YcE1WVldaM3JneHZ0dmk2dk1La1pyaU9qS2hTSGljWUkzRy00dkZNUnNzUENuVnRvWVhrRG5BVEotaw?oc=5",
-      "published_ts": 1794556800,
-      "published_label": "2026.11.13"
+      "id": "2b67c8f912b9f70d",
+      "category": "곤충산업·정책",
+      "title": "국내 곤충산업 591억원 규모로 성장…사료용 ‘동애등에’ 65.3% 급증",
+      "source": "축산신문",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBUR0ZUTjV1QmtORC1aQ1dfTmwtNEVCMDFoeUdPc1AzaXhJaVY0Ry1aNjhYRWlXaVg2TTdDckRzUXJjYkw2OFZQdG1ucFpvQXEtZFZRbXo3aUpKRE9qWmdMLVJYYVhFUzVE?oc=5",
+      "published_ts": 1794384000,
+      "published_label": "2026.11.11"
     },
     {
-      "id": "a746824569b55e4b",
-      "category": "식용곤충",
-      "title": "[FI 창간9주년특집ⅢㅣK-푸드, 성장의 내실을 묻다] 식용곤충을 기능성 원료로…한미양행, ‘고객 맞춤형 건기식’으로 수출 확장",
-      "source": "푸드아이콘",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBiZWFYdXZuZ2t5WGxNQV94S2drYWJRc1lvR2ZPVjliRnBiOGdiblQxM3NKRWZZMzFEZk85bjl4d0w5YjVsaUw5RXdNQS1mSU55emREbzlxeEFGcUxySXRfS0c4RFhJclhrVWNKag?oc=5",
-      "published_ts": 1794466380,
-      "published_label": "2026.11.12"
+      "id": "b4185ac18e8aa184",
+      "category": "곤충산업·정책",
+      "title": "곤충 판매 591억 시장, 나라장터에선 '스마트팜 설비' 100억대가 휩쓸어",
+      "source": "조달경제신문",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4ycVZNUFc0VkZ5cklYR1l3U1VZNGxqVDA3VXJLMnhnc2FNNTcwNnlZcnY0SkpFWlo5OUJ6OThQc1huY0JLNHVmWnhoOGlqQmdVRWFRQllFeHNvTnhBNzhPUEZHc0hkUl9oUU9uWjJR?oc=5",
+      "published_ts": 1794297600,
+      "published_label": "2026.11.10"
+    },
+    {
+      "id": "5f789e5877ab60d7",
+      "category": "곤충산업·정책",
+      "title": "[농식품부] 사료용 곤충 급성장에 힘입어 591억 원 돌파한 국내 곤충산업",
+      "source": "월간친환경",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE01bndIRU9Vd2F3UnlGN013d0s0N3EtUjdQVWpLOWFMNU56TVdaTVF5VW0yT3Zyc1Vxc29kdVNYVGpaLWN4S2liNmZaYm9DNmJnU1Fkb25xU3g3cmRHQ2dTYzFwOEp4V2FKV2xoMWZ1czdEdw?oc=5",
+      "published_ts": 1794268772,
+      "published_label": "2026.11.10"
+    },
+    {
+      "id": "aefc08e52a35da8a",
+      "category": "곤충산업·정책",
+      "title": "국내 곤충산업 591억 원 규모로 성장…사료용 '동애등에' 65.3% 증가",
+      "source": "한국방송뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5wSzV5aVZMdlk5OWRWa0k1UzlPQlFvek8wNjZNSWx2bGVmektVRkdFXzFISTJHOUhLOFRSNGppZS02TzNNcndlX2ZDZVlhSXFadWt6b01vMWhSWVJiT3c?oc=5",
+      "published_ts": 1794234586,
+      "published_label": "2026.11.09"
     },
     {
       "id": "e4d7a57f12b720df",
-      "category": "식용곤충",
+      "category": "곤충산업·정책",
       "title": "곤충산업 591억 규모로 성장세 … 사료용 '등애등에' 식용 '고소애' 견인",
       "source": "뉴데일리 경제",
       "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE15UTdhbFJVczQxTmVQeFczT1N1MmMxeXdTX2p6eVZ6TWN1cE9Hb202eVBEN3RZbnFXc2xfc01HNV9YeThSWVBMcXRsWVBLQTBqNkJ3dEJ2cm1Uc0E1Ums4bHJLeTQ0dzdXN1o1WkVrTzRDWVVtb2pRY3A0b9IBgAFBVV95cUxQaWhZN0dFSDEwdVM3WkNXNGttcjRuQWR4cmROellFQWNRN1NvY3NzVFJILVFiVUZmbllWM2owRkpoT3BJd1N5czJMdzh5ajRwMFY3dVRBSGNZSS1oNU9FeVc0SGU3Z3VXdTg0UWFuV01zdEJMampvUGtQOVdFODBzMQ?oc=5",
@@ -56,58 +92,148 @@
       "published_label": "2026.11.09"
     },
     {
-      "id": "b4f979d087798eac",
-      "category": "식용곤충",
-      "title": "‘윽’ 이걸 누가 먹나했는데 놀라운 반전···‘고단백’ 식용 곤충, 국내 판매액 ‘591억원’ 5년새 43% 성장",
-      "source": "경향신문",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1KV2dQSGIyTXBwT2QtbmRPbklzdVpvZG5tdFJCVUlxT1BLSkxFSk0zUzdUUjIyS1RKQjlZTnBuc0JYbzRNX203QUh5S1M5MmVnTERPeHFoWlU3UdIBX0FVX3lxTFB2N29pWU9fZ2Uzajl5Mkl5SFQzdjl4WEhCOUdnSmp4cDZLRGlnLXR5dHJySEhGaHNYRDhiM2F4R1I3ZVhIdE50VGpGdHA1b0xvM3hjRmp6TnZUQ2NvY1ZF?oc=5",
+      "id": "e23fe7a0f929e899",
+      "category": "곤충산업·정책",
+      "title": "사료용 곤충 '동애등에' 판매액 65% 급증…곤충산업 매출 1위 등극",
+      "source": "돼지와사람",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9VNVFCaEZ2a3ZWX00zNW5CcktxbjR2SGlKcWEydVRpSXdqeEhCM0Rfd3lGWEJEQXB4bTd3LVU1YlVjTUdEakh5TUN4ZkVRcUpqTW84TjNqMDJ3OEVHMGt0THZYZ2Q?oc=5",
+      "published_ts": 1794211200,
+      "published_label": "2026.11.09"
+    },
+    {
+      "id": "d8bd5fe936b4c80b",
+      "category": "곤충산업·정책",
+      "title": "국내 곤충산업 591억원으로 11.8% 성장…사료용 동애등에가 견인",
+      "source": "푸드아이콘",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1aRWFsYWpmY3BGS2hoZUZYM1pybkJFM09ielphVTVPNXNyZW9VUFlRYy1BMjlkLUNWYWs4T0ZTRlFyY3hWNFJWcmxSeU5ickVMdEZjMXBkaFJzdXltRjlETmh3UG9EMzFSbkt3RQ?oc=5",
+      "published_ts": 1794211200,
+      "published_label": "2026.11.09"
+    },
+    {
+      "id": "c06e3788b5c30fe9",
+      "category": "곤충산업·정책",
+      "title": "사료용 곤충이 이끈 성장…국내 곤충산업 판매액 11.8%↑",
+      "source": "마켓인",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5PblFVYk02dUhuZzMzS0M2dTdMZW8yanpELVNRVXZuYm5kLXBIUUZOVk1ZcU5CeC16ckVCdjUtS2pNbEd6bnJDS2JnWlI3TFR1djh0aU5zVjBDTTdmbVM2TFVfenotSXNZdVY0U2xPOEQ2ZTA?oc=5",
+      "published_ts": 1794211200,
+      "published_label": "2026.11.09"
+    },
+    {
+      "id": "b05d2bfe344aa9a9",
+      "category": "곤충산업·정책",
+      "title": "곤충산업, 591억 규모로 성장…사료용 분야 65.3%↑",
+      "source": "뉴시스",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBTRDV5MWx4RnBicWozR1hDVTFHTFQ3ZEdyWXV4Z0xYZ0lqSFhCREtJVEx1U25VMmFrbEhUaTZWV0ZmOFBrYmVCNjRPNnhzZEFzQWpBMzdYSVZvRV9rb2VPNdIBeEFVX3lxTE5TZ0tMblJrS2dyM0ltQjR1NlRSRWc2aFRSNWRDN1FrREhXZEZYSk1Rb0JWZ2NzbFpuVTZVeEM3LTRNNDVFX0lUeW5yZU9qMkVoUGdXb3R4Y29rZFd6bVJXVFdrSE5RbkhzcC1UTWFLdFVYM2FtbkI4WQ?oc=5",
+      "published_ts": 1794211200,
+      "published_label": "2026.11.09"
+    },
+    {
+      "id": "9624dbde004aa0bb",
+      "category": "곤충산업·정책",
+      "title": "591억 원으로 커진 곤충산업…식용·사료용이 62%",
+      "source": "데이터뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1PRjk2OUY5WWxhV3J4blFWX3VNeDg2N3BQSDdTX2I0QXJTYU94WTdDVFBuTkluQldUNElJVUF4WjZ4cXNkM2pfaUJTMElST2lVb3lWUlFFVjVldldWRHB2ZlhNYTQ?oc=5",
+      "published_ts": 1794211200,
+      "published_label": "2026.11.09"
+    },
+    {
+      "id": "6f65ad2367a5a11f",
+      "category": "곤충산업·정책",
+      "title": "국내 곤충산업 591억원 규모로 성장…동애등에 판매 65% 증가",
+      "source": "연합뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBmVExnRllZcjh2TkFmcTdqd2pZVVdJdVNZZGZadXZ4dkJzSGVKbTNNSXpBLTdmUW9wZkxuSnM5N09rM1N0cW96aUNOdzJZWXVYak41SWlveHRTSEXSAWBBVV95cUxQejZobWpBMzZiaGl3WGhvR1p5UGhzZU9fbDVKM2wtQTU4TFlLaFFMNTRsZ2pIMkxNemIydUR5TVRlSmh4RHZkbVM4T3JLMDhlM1Zhcmw5aEpFNTNGZGF1MDQ?oc=5",
+      "published_ts": 1794211200,
+      "published_label": "2026.11.09"
+    },
+    {
+      "id": "6dc101c03a838455",
+      "category": "곤충산업·정책",
+      "title": "제주 곤충산업업체 53곳 전국 1.9%에 그쳐…사료용 곤충시장 급성장 '새 기회'",
+      "source": "제주뉴스",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBSeW4zVUttcjE2NzhIOHY0X0lzWDRXS054SWY4V1NHelJRRkJJczBYaEhfRUU0S3RDTnJSbmV3bjFtWWhSUTNHRUlVMy00TXRhWVNzZGhia3VUWTdlRGZGSW5qN0dEUEczT1FN0gFuQVVfeXFMUGppS2psUTM5WkRqUng5OHBKSzhzQVh2Nk9mc1lMQmJseDRMMEpiSjBUT3JRaGxKdDZUU0MtNnA2ZHNoT0VtNUR2WmE2d0Q1LTczYWhRSDZTVTYzUmNDV3N5RDJuMkYybVRudUVnV0E?oc=5",
+      "published_ts": 1794211200,
+      "published_label": "2026.11.09"
+    },
+    {
+      "id": "594d5ec86f25e184",
+      "category": "곤충산업·정책",
+      "title": "곤충산업 591억 시장 성장…식용 줄고 사료용 동애등에 65% 급증",
+      "source": "푸드투데이",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5oRFN6Vy02T0pMX1B6X3dFSUlaNmZoWTBHRGYyWlpGNEdhSGp2X1VWbG8tQ2RWWk5fVWpnNkh1eVhseUVFRkFyeEU3amkyeVFRdG55eDBJVmVTcW1mTUNtWkZ0NE1Sdw?oc=5",
+      "published_ts": 1794211200,
+      "published_label": "2026.11.09"
+    },
+    {
+      "id": "5138df655aecb4e1",
+      "category": "곤충산업·정책",
+      "title": "국내 곤충산업 591억원 돌파…사료용 '동애등에' 65.3% 급성장",
+      "source": "뉴시안",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBtQ3dFclJSYnM5S2J4ZzF6TkhRR2IzM1dHTW5FVnFYRzJSX09YenpyQUpYb2g4LV9zQ3FRZ0JKVHpHWllDSlM1MmNqUVlQR3B0S0E3STgyOXY4WXdCU0ZEQjY2alhjWU5kREFtdg?oc=5",
+      "published_ts": 1794211200,
+      "published_label": "2026.11.09"
+    },
+    {
+      "id": "49d3af7e3c001b4b",
+      "category": "곤충산업·정책",
+      "title": "국내 곤충산업 591억 원 규모로 성장…사료용 곤충이 시장 확대 견인",
+      "source": "한국식품의약신문",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9Pa1hvZlRIMWJEdm9hN3VjQ1AwdjJ2T3RDa29HYjhLcExPd0VVX1ByMFlMb1d2OG9tUjhCbUw3VGNkTk4wdzd0NXphamZzNW1mM1VGcVp1UUZDZFdmSkdFN1BlLVV4RFk?oc=5",
+      "published_ts": 1794211200,
+      "published_label": "2026.11.09"
+    },
+    {
+      "id": "3f0c4243f3cee7c1",
+      "category": "곤충산업·정책",
+      "title": "국내 곤충산업 591억 원 규모로 성장…사료용 '동애등에' 65.3% 증가",
+      "source": "대한민국 정책브리핑",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9VbXljQXpfcUMxT2NZblpFcmVpclB6LXdJV19XRldKeFpHM3cyZXkzM1pvb2Q4V3VhbF9ENkhNZFpPYU5IMVdkWDQxSURPZGlFbkZUeHU2R0dZREdCUnZrUkxTZ1hjSF8xWlBlaA?oc=5",
+      "published_ts": 1794211200,
+      "published_label": "2026.11.09"
+    },
+    {
+      "id": "2e39af28458e6c45",
+      "category": "곤충산업·정책",
+      "title": "곤충산업 591억원으로 커졌다…사료용 `동애등에` 65% 급증",
+      "source": "매일신문",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1YRTNOS01XNzg1bUFUMnpCUFdVekpqM2FZakNXSDlSYmx2eGpZZHR2cEdtZVZSZTNYaGZnT3UwMkR6ZGItemF3cWRCMTJNdkdUck8xVXhXb0FEbm1tVVV0TUhR?oc=5",
+      "published_ts": 1794211200,
+      "published_label": "2026.11.09"
+    },
+    {
+      "id": "196bc8dd1cf3ff9d",
+      "category": "곤충산업·정책",
+      "title": "지구온난화하자 사료용 곤충산업 ‘쑥’",
+      "source": "농민신문",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAtd2NaTFdCZzF1STVJMUJTa2pER29GTjhtNmo0ZklpZHdraktGS2JfTWUzdnRkUzhKQTEtM1M4cC1wdi1KZUQ0QmJib0dvcXlTTEM4NUhyVXpXdw?oc=5",
+      "published_ts": 1794211200,
+      "published_label": "2026.11.09"
+    },
+    {
+      "id": "192896a30c512b55",
+      "category": "곤충산업·정책",
+      "title": "“근력 유지 돕는 고소애부터 사료용 곤충까지”…미래 자원으로 떠오른 곤충",
+      "source": "경기일보",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBjWDVucEw0WkQ0TTRzb2hiUlRLVV9wR3ljR3ZiYm9GQ2c4YmctNU0zTEVJbk11NUNnN1hyNjR2WHo3am42NENzUzJfTllFVFdKN1NXcFZpTGZBS0U?oc=5",
+      "published_ts": 1794211200,
+      "published_label": "2026.11.09"
+    },
+    {
+      "id": "0b9862fd37127fee",
+      "category": "곤충산업·정책",
+      "title": "국내 곤충산업 591억 원…사료용 동애등에 판매액 65.3% 급증",
+      "source": "기호일보",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBnal8zbjRTMS1FR3hpbGhxOVRoVGh1R3R0THNYX0R6TG1KamxvZmhZQWp3TkFvR3B3WXVWaS1QMTk2OVhIcG9WdTRzVEdoaDNZSVZLLThTNDlDanhpQXRLbkw3Mlk5Mm1kSlZaQ2RWQQ?oc=5",
       "published_ts": 1794211200,
       "published_label": "2026.11.09"
     },
     {
       "id": "82c3e15ff197b51e",
-      "category": "식용곤충",
+      "category": "곤충산업·정책",
       "title": "작년 곤충산업 591억원…사료용 ‘동애등에’ 식용 ‘고소애’ 성장세",
       "source": "부산일보",
       "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9OMlRkRXJNaW1hZkFjcllSRHVnclAyTndIYWgzdzRHVnRsWmJCWkZhVDBCWVZYT1BCc3VuYkJVVlBUMElvRjZneU43LXAxeHFBQ0F4RzhFYnNyMUJtQ1l3T3ZMM1QxNkFzSkFWejVXWUhSbjd6?oc=5",
       "published_ts": 1794190537,
       "published_label": "2026.11.09"
-    },
-    {
-      "id": "7f5af5a852f1363f",
-      "category": "식용곤충",
-      "title": "싱가포르, 할로윈 맞이 식용곤충 이색 마케팅",
-      "source": "www.realfoods.co.kr",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9ualdaWjQwZnc4R2pLc1Y3RkppVG9COHdHc1VHbnZYa3J3YkkxVzM3ZEFwR2x2MkZ6NjdCdmgxVG5ZZjRncEIyYWk4LXpqVjZuSVNMSkNESQ?oc=5",
-      "published_ts": 1794124800,
-      "published_label": "2026.11.08"
-    },
-    {
-      "id": "d2fa8c2fba80ca28",
-      "category": "식용곤충",
-      "title": "미래 식량난 대안인 식용곤충부터 신기한 반려곤충까지, 가족이 함께하는 생생한 생태교육 현장",
-      "source": "경기도뉴스포털",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPbDhqbUQ4Ti1EeVUxWktkSENvWHk4M1hxYU9FdEdRQWxEXy1RY29NVGtyNXg0bHhza2dSZFFZUDhmYzAycU1vVk03OUVCekJuY2ZhT1ZVZnVILVRiYlVXNlAxTlBwRTJLZk94SUQ3VmR4dW1QWHVHVVNlczl2SHVlZC1SZGFlLWo4YWFUYg?oc=5",
-      "published_ts": 1793865600,
-      "published_label": "2026.11.05"
-    },
-    {
-      "id": "43a6e25a23aafb72",
-      "category": "식용곤충",
-      "title": "여주 ‘밀웜나라’, 식용곤충 첫 HACCP 인증",
-      "source": "한국농어민신문",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9YOFF0YXRJS0IwVXNyeW9QcGdsRFNOVkc4VWc1T3QtVnFTUDMzRndfMmZWREVIdXg1NnlPVzZhUXgwcjFSc3hqbTVyamNLWE1kZ3JtN3ZfOWQyakZ0S0cxSXI0cVFBRDFpRDhDWg?oc=5",
-      "published_ts": 1793692800,
-      "published_label": "2026.11.03"
-    },
-    {
-      "id": "f6b059e37c62c2ae",
-      "category": "식용곤충",
-      "title": "여주시 '밀웜나라', 식용곤충 안전관리 전국 첫 인증",
-      "source": "인천일보",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4xVlVKX013bDJWaUZNaDd2d1ZlbFBJNTV2dTFrbkd4UjJQMUNtRTNPNWpmbnFoYXFKOVlWQ1N5MktodHZYUFRDUGxON1ZMWm9sa1lITkJ0aThhNTF6RUYxSWlGTDRRZkFuYVZkbmFFdmk?oc=5",
-      "published_ts": 1793257200,
-      "published_label": "2026.10.29"
     },
     {
       "id": "e44f6d39a37ca1a5",
@@ -119,56 +245,11 @@
       "published_label": "2026.10.29"
     },
     {
-      "id": "b7b8d78263ca027d",
-      "category": "식용곤충",
-      "title": "​‘식용곤충 사육도 해썹’…여주 밀웜나라, 전국 최초 생산단계 안전인증",
-      "source": "경기신문",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE4yMW9vUnRmcnlRLTZEZjBHUGxhMmloUFdzeWZVWXBuRnAxTDZWX0I0WGFiM1MyQ2p0UTJqWlRmSi1WMTlISXVWN2MxdGtrd0F6SXZVS21aYkhFRGZBNXFhQ1lR?oc=5",
-      "published_ts": 1793257200,
-      "published_label": "2026.10.29"
-    },
-    {
-      "id": "61fefec41b84172b",
-      "category": "식용곤충",
-      "title": "여주시 전국 최초 식용곤충 ‘생산농가 HACCP’ 인증 획득",
-      "source": "새한일보",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1hMjd5YmpySkdhUTgzdzI0eUZoREZkVW52aVduZlRuOW1CQzVjRzVhWXkyNXRzbkNWMkhKRkZKcjlpeG80Uk5RWDZZdHRpSGlfQ1hQd0RLVW5SQnBpeFAyZFlfNzNxMmPSAWpBVV95cUxPM2ZLQWJKQlJFVHN6YlpUUjlhWVB4X1NJSUw4NDg5ODJPNGV0UnJ5cXBYS0k3OTlPQ3Ztcng3YVlYekVPNFpiWnF1MXFhd2NFNDkwS1g5TC1XdlYycUhqR21YX2FfVVhDU1B3?oc=5",
-      "published_ts": 1793257200,
-      "published_label": "2026.10.29"
-    },
-    {
-      "id": "df0e98debb006c14",
-      "category": "식용곤충",
-      "title": "동아보건대, 식용곤충으로 미래 먹거리 산업 알린다",
-      "source": "호남교육신문",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1uLVZ4TEl3WnpHNEN5MEdJMEoxRVdBY0dkUmNObzZvQ2hnY3JYbUlIWjRfOHRBMGpiNF9xRko3Qng5dHoyME9FLS10RG5OLTB0eks4MkhuU2RkbFJVbkQ1ZEtHbl91cmllLUxjVA?oc=5",
-      "published_ts": 1792566000,
-      "published_label": "2026.10.21"
-    },
-    {
-      "id": "9e7bc39f661cc3e9",
-      "category": "식용곤충",
-      "title": "식용곤충 조리·제과제빵 & 자격시험",
-      "source": "교수신문",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4yY0pzR1RldlRJN3NPYU9NZzF1X1RyUnBsc29DcjNtRE1MQS0zRGVsR1hoLWFoMEQ0OS0ydFY0enBtMjVrSHpKdGxkUzF3d1ZvbTFYMWdLamxTeW5KVnF0S0RtUVhpc0E?oc=5",
-      "published_ts": 1792134000,
-      "published_label": "2026.10.16"
-    },
-    {
-      "id": "6b7f2b2a47e2ef25",
-      "category": "식용곤충",
-      "title": "남원 흥부제 ‘흥부 백세 근력 측정소’, 식용 곤충 편견의 틀을 깨다",
-      "source": "전북제일신문",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBDbHFFamZCRGVqWHJnaURSSUo0ZHZTNkZxc242MFl0d1RnVWNJUFNvMVkzbmtOV1JxRHlZbTh4X0ZyWXpHTDVaamp0bEw5a2N5YzBrZV8ybElpeXZEZjVkMk9PNmpxZGFybEE?oc=5",
-      "published_ts": 1791874800,
-      "published_label": "2026.10.13"
-    },
-    {
       "id": "8127bcf17b79bbfc",
       "category": "식용곤충",
       "title": "[녹색] 식용곤충 고소애, '근력 개선' 기능성 원료 됐다",
       "source": "YTN",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0wNDJzeEhTX0FzVzlsY2N2aFh6eU5NcHkxb0NwRVI2VEk3QU9FaDhhdHh4UUNwd0lQbkVhWUxSbUZqS05iRUd6dzhqQ05hNGJGTzBiNlBnV09IektOZlc4LWhVRDVSQm1QaFlWWm15Yw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE02WHRoc1JCdVhQMHJMamZuZVZkbFpkT2x6Rm5yODJ6ZnRkcmNXUjllV1VzYi1pMU0wSkFpNmVrTzBPMUh2bkxTOFZsZUgtRlFlOElyeXV4U0I0WXQ5a0E?oc=5",
       "published_ts": 1790233200,
       "published_label": "2026.09.24"
     },
@@ -182,22 +263,13 @@
       "published_label": "2026.09.23"
     },
     {
-      "id": "f628adf3d4636866",
-      "category": "식용곤충",
-      "title": "한미양행 ‘고소애가수분해물’, 국내 식용곤충 소재 최초 ‘근력 유지’ 기능성 인정",
-      "source": "한국식품의약신문",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE41Y2NId1l2R0RMdUVxd3F1TXpEYlloenJ3Zmp1VUd0UDdzblZVNGF2dkVHWmdTVVZReTNJV2ludkQyMDZMcmljOEJvMm94cE5CQmM1WlFRQU1MRkU1VDFKYkREdTk3SjA?oc=5",
-      "published_ts": 1789974000,
-      "published_label": "2026.09.21"
-    },
-    {
-      "id": "aa3bf4da0f24ffb4",
-      "category": "식용곤충",
-      "title": "\"나이 들수록 떨어지는 근력\"… 식용곤충 고소애로 잡는다",
-      "source": "식약일보",
-      "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTFBQZW5QZnRKa1VVRWl6dEthQ1djalR2SENZOEotWG1ZRDlfanl5ZU11M1hRNkttVG1RQzJNa0VuMTU?oc=5",
-      "published_ts": 1789974000,
-      "published_label": "2026.09.21"
+      "id": "adcb6ebb616c7e56",
+      "category": "곤충산업·정책",
+      "title": "귀뚜라미 키워 수출?...취업 대신 ‘곤충 스마트팜’ 택한 청년 CEO",
+      "source": "매일경제",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1JQjhoZW1NYmJZblJnLVlub05VQ0VLelhnLVA2S1owLUlVMjVIb0FfSktsYXBfUTJBb2dOVG9NZ1RNandwOWtVQklTUkxKYklrZXc?oc=5",
+      "published_ts": 1790060400,
+      "published_label": "2026.09.22"
     },
     {
       "id": "a8e9b00ce1bb47fc",
@@ -218,49 +290,13 @@
       "published_label": "2026.09.21"
     },
     {
-      "id": "53ddc23f393c064b",
-      "category": "식용곤충",
-      "title": "한미양행, 식용곤충 첫 ‘근력 유지’ 건기식 원료 상용화…‘MQX9’로 시장 공략",
-      "source": "푸드아이콘",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8zazNZN1J3WW44OXpVMWtwbl8tX0pZZVhGOVpxcVVCZXpzMGNkcFN1QXVZT2VuNzY3bEI0ZnVDVURhYnFackY1THN3eGtPM3dURnRmWmtlRVFfN1MzLUwxZ1pvWU1tNDljUElFVA?oc=5",
-      "published_ts": 1789974000,
-      "published_label": "2026.09.21"
-    },
-    {
-      "id": "dc93afa16dcf1d61",
-      "category": "식용곤충",
-      "title": "R] 식용곤충 대량 생산 첫발..춘천에 거점 단지 준공",
-      "source": "안동MBC",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5veDF4aWNweWRwX0VkLVJYd2VncUFxRk9pcjM3SHNoSDVUUHBxV2c0WllNU1RHdWZpNGlSa2Q2WkNPMXQxel91SVl4RXpVY0w3S0hrY0xvOFFlVkVSTFpXOG9kLWtJMDJV?oc=5",
-      "published_ts": 1789431449,
-      "published_label": "2026.09.15"
-    },
-    {
-      "id": "b733817dfc0befab",
-      "category": "식용곤충",
-      "title": "“식용곤충 연간 1000ｔ생산”…국내 1호 곤충산업 거점단지 춘천에 들어서",
-      "source": "농민신문",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE93RTRSc0psd0FNakxYMGNBZVA4TmExUmxyVG5kYjJrVFRSc3JwN3pySjBRb1l0c0lmU2tDTmYxM3pMbi1wQm9EUldEaDdiSDJfVmxKelliQmNoQQ?oc=5",
-      "published_ts": 1788937200,
-      "published_label": "2026.09.09"
-    },
-    {
-      "id": "84d53d3f7fb7c24d",
-      "category": "식용곤충",
-      "title": "식용곤충도 AI와로봇이 맡는다",
-      "source": "대한급식신문",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9kWk02LTFXSExDaG4ycERnWHRQbnpwZWhOeGNfM3J1MjQyZ184UERwVmYxR085X05rN0JIaXdJbXVpenY1RlQxMi03M2FGUHphVEwtaC1kTzJNS2JSRnVoZU5XcUFlQ3hQZ2c?oc=5",
-      "published_ts": 1788937200,
-      "published_label": "2026.09.09"
-    },
-    {
-      "id": "26e20f7a7d3a5b15",
-      "category": "식용곤충",
-      "title": "강원 곤충산단 8일 준공…국내 첫 ‘식용곤충 안전관리 인증’ 획득",
-      "source": "강원일보",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBOTkEzM1BnamZhWFB3bHdtek91bUpwcmRHWWk4Y0hnMEFFMlE0bU5HX05Pb24wczh5aVhHY00wU2lhNFRWTnIxYXp5WmFYU3VBMjNnSGxPcTZ5Wm8?oc=5",
-      "published_ts": 1788764400,
-      "published_label": "2026.09.07"
+      "id": "aedd21881da1ce34",
+      "category": "곤충산업·정책",
+      "title": "스마트팜·첨단 로봇으로 식용 곤충 키운다…1호 곤충산업 거점단지 완공",
+      "source": "채널A",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBGd3lSNXQtdFpNRUhzWlZacUcwUHc0clE2RnVCNC1xT3M2NWY2S0VLOFBfbHd1dVVvd2tsRXZpangwTDhja05fcjhmc01uaW1RWVpfU2VNUVNwOHZ3bWfSAWNBVV95cUxPRzhLWjlNUVZFc0NlSGN2Z1Jfd01mTGxJSFVYaDIxX2pxSkZCN2NGdjI1Yi1ndXdodDJQY2VmTERNT081elJCdlpvd2hvLTZXZEhQRFdlTEF4S2IxUVVmczl6WkU?oc=5",
+      "published_ts": 1788850800,
+      "published_label": "2026.09.08"
     },
     {
       "id": "a2f7da008dfd1032",
@@ -281,38 +317,11 @@
       "published_label": "2026.09.02"
     },
     {
-      "id": "58b151f859832588",
-      "category": "식용곤충",
-      "title": "식용곤충 ‘고소애’, 근육 감소 억제 가능성 확인…국제식품박람회서 선봬",
-      "source": "한국식품의약신문",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA2c1FsU0RrWXd6Q2taN25hQ1pGQmdyOVFLVlI4SWF3ZDl6bU5PYWtLZnJwd2c5Wm9XdjlZTFZtTnJKVzBvSkRsUktOTjNDWXRlbjhkR0hKMm9iNU8tWkdwSm5IUGJJOXM?oc=5",
-      "published_ts": 1788246000,
-      "published_label": "2026.09.01"
-    },
-    {
-      "id": "39aec04fac15326c",
-      "category": "식용곤충",
-      "title": "[신간] 식용곤충 조리ㆍ제과제빵 & 자격시험",
-      "source": "식품저널 foodnews",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE81eGlXdDJubzNjYUk3UWtKRFd5ZjRNbWdQYXZ4Y0lpVHVYZWhFOVRWbGhOcE1pLUtYeXhsWVFNS0NHeXFSS1VEUUxpNmZTT0I0NklkcTRYaHhmc0Q2QkVYeG1jc1ZWbG95RHJQaWVB?oc=5",
-      "published_ts": 1788246000,
-      "published_label": "2026.09.01"
-    },
-    {
       "id": "38d4a99f700073eb",
       "category": "식용곤충",
       "title": "농진청, 식용곤충 '고소애' 해외시장 도전…국제식품박람회 참가",
       "source": "연합뉴스",
       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ZaWdfS0ZVSVFiS0hPY281R1V3bHBPSHlTbHFTcDdfZEZCazdhaGRZTWxGNHc2YzJXaG5oUVhOOEZuWFdmb1hoTklpUVlxT1ZuY2ZtMmFCdWZRcGvSAWBBVV95cUxQZ3h2QnY4c3ZkZE1GeXRxVGZ3d3BnQkxncUluSWJ5T0JTUDNxT0hJaFc0VTVTQmxHdW1yUlFfdkIxcWlVTlJJVEpHUmpFbUN6MGoyQkNjenN0MEptS0h5YnY?oc=5",
-      "published_ts": 1788246000,
-      "published_label": "2026.09.01"
-    },
-    {
-      "id": "34c8737031d2886f",
-      "category": "식용곤충",
-      "title": "식용곤충 ‘고소애’, 근건강 기능성 소재 가능성 확인…글로벌 시장 노크",
-      "source": "푸드아이콘",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9KbHZ2Y3huakdzaWtoN1ViUk9vcDM4aDduekU5YVMwNXRCUVBnUnluazMyVWNBdzFFcFg2SF9YVmtMYWkyMXpSTF9iX1lWb19iV3pjRzdaRVFfRE1ISU9JX25IM04tWmJHXy1VNg?oc=5",
       "published_ts": 1788246000,
       "published_label": "2026.09.01"
     },
@@ -324,33 +333,6 @@
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSUpfN3BfOHBwX2FxYXJYTWJDNWRjSHZsNnlHNzRvSTJiWDVLZjFEaTVCTm9JdEVzaC14NWg5SHVMZ2o4eTlqY181a0hPTkU3TTZLWlB6V1hLYlRHS05EUnBuZDhZNUhwNm0yR1dhXzZkdHJmRElfLW9OaXlHdUhGd3dwSVA1SEdlRkRIM1VNTFA0T1FET25pRjJaLVRCZXp3bmJzaWJDX2tJNEk?oc=5",
       "published_ts": 1787122800,
       "published_label": "2026.08.19"
-    },
-    {
-      "id": "cb824551c40dcf29",
-      "category": "식용곤충",
-      "title": "'골칫거리 참치 부산물' 식용곤충 사료로 변신",
-      "source": "제주MBC",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE44VGRpNmFhR0pKOERTX2RIaHBCUnFSRmJ1cTZlLURaX1k4QVlsOTZHWTdVOHd4TDJDSVM4RmxvOUJWa0JsWTJoeU5GMjVZWms?oc=5",
-      "published_ts": 1784098800,
-      "published_label": "2026.07.15"
-    },
-    {
-      "id": "8f8185abc7e1c94f",
-      "category": "식용곤충",
-      "title": "한미양행, 식용곤충 생산단계 해썹 국내 1호 인증",
-      "source": "서울경제TV",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBKdnQzQ1FBaHdEb1YxQ01ZVzRvSHBtT0czWTV4YzJZNVR6VFJVbm5aTDdIWnFwSnR0czhvcllXRzZqTHd3OFE2a2VBRTF1d1UtWmlyZ1ZVRkxRYVY4QTJzbjFCZUs?oc=5",
-      "published_ts": 1783926000,
-      "published_label": "2026.07.13"
-    },
-    {
-      "id": "1dead6d0d41cafaa",
-      "category": "식용곤충",
-      "title": "식용곤충 HACCP 적용 … 안전관리인증 첫 '도입'",
-      "source": "세이프타임즈",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9aN2V1MjQzSnpva0EwaGFqY3l6b2pkb3RjQldFOHRGZ1FXSVpuWEVlSW9xdmVhemh4eXgxekk2WjVWTXNRU0ZPUmd1a2pSb0JfdXZWR2hWMS1HVmxOczZtdXlESGhQN29lNjFlLTZ0RdIBc0FVX3lxTE5yVW9YSEtwc0ozZHgteVpjdndnOXhXVDhnYXh0QUJDTkJKU05uZ2ItVjdmZ09lc3paM3M4TUExV3FCZWFpZmNJQjM0eHFMLTBldmt0MXVvVjJSLU5fOGlQX2pKMi04S283c0VBZ1ZPa1FPR0k?oc=5",
-      "published_ts": 1782802800,
-      "published_label": "2026.06.30"
     },
     {
       "id": "32a84353336d900c",
@@ -380,13 +362,31 @@
       "published_label": "2026.06.08"
     },
     {
-      "id": "01364399b6a01e45",
+      "id": "c88aea3937194f8e",
       "category": "식용곤충",
-      "title": "‘풀무치 과자’도 나오나… 국내 10번째 식용곤충 등재",
-      "source": "조선일보",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPQjd6VUFxTWtQdThXWkdyWTJKclRpZld1dWZJM2wxcnV5Qnk3a3VyMWdEMTNpWkJxbGZ6SDVPN05mNkVHR0pVRFI5WEZtNGEtNTN5eG9ObjNfcnNnYVNqWkhmeVBWV1ZxbUdZeUk5UUNpTVR0azhWQnluZjZHNjl3VzJ5YUduTHJDXzNDUHcxTQ?oc=5",
-      "published_ts": 1780556400,
-      "published_label": "2026.06.04"
+      "title": "‘풀무치 초콜릿’ 나오나…메뚜기·귀뚜라미 이어 ‘식품원료’로 인정",
+      "source": "한겨레",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBzTUlOeXRvdWxpU3BPMVVnbXRoSHllOVA0ZElWX3h0WTRoZjEzSmRFSzJaSG1ZNElabENRbnp0NVM3Y1VDd3JYd25Ub3FSd001TGx3OEFQekR6OWxweUlYRmZsbGdxZw?oc=5",
+      "published_ts": 1780383600,
+      "published_label": "2026.06.02"
+    },
+    {
+      "id": "03d0f025aa6813a4",
+      "category": "식용곤충",
+      "title": "풀무치를 아세요?…국내 10번째 식용곤충 등재",
+      "source": "동아일보",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1Ba2hNZmJFcVRzSVhsM3pGNi1qX1haTURGU1dKN0ZmR3ktcGNaNUV6dlNhd1c2YTRqX29YeE0zcmpkY215N1Z5emdTOXhtOG12TXBkZFQxaWUtMDhNeXpvQ0E2bnh2dFhSbm9oTHRacDdRWXVld2fSAWZBVV95cUxNZWlpcFRVY0FXSDlKeE1XMTZUZjY3RzdkUVBpQ2tfVTl4bjk5bVlrSjZHU3hHWVNDRi1oRmFhdEdQSVI5eTNtQXFDVVdHWkhHbXlpSzFyVHY3SUpjU1RqRy1ZMGlfanc?oc=5",
+      "published_ts": 1780383600,
+      "published_label": "2026.06.02"
+    },
+    {
+      "id": "219b0239e6670670",
+      "category": "식용곤충",
+      "title": "새 한 마리가 한 해 잡아먹는 벌레 수는? [임보 일기]",
+      "source": "시사IN",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0xUlRXTUFCTEtpRUw5cDVHS0FGam1lbzAxWUs1X3lfbkxYSFZIREVlcF9sRkp1NDVXQVVJTENqS01hdHpWeWdOT0hWYWZIQk5xSHNtMmI0NXVJS0Y0TERhbFQ3NmpoUHNYcUE?oc=5",
+      "published_ts": 1774162800,
+      "published_label": "2026.03.22"
     },
     {
       "id": "1cdf5f8caca0650f",
@@ -405,6 +405,60 @@
       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQd1hCRTdZT0RXUzNMaW8yNDVDa0lDUTh0NmxUVVB1dGpzaTV2UTFaQnB3NUJ3YWYyWUZSVDJjaFZTa3Z1R1luVjBXZHE1Y3hRbVh0ZzdlLVR1Qy1RUHhhQ0RGckZfQ3N1dEFmbFZNTUlTNjl4U0RDUnJTS0FIMVd5YjB4NzdxTElXWmE3bUdSaUVkWGVmcnJYSHpBV2w5Q2hSVmtCeg?oc=5",
       "published_ts": 1763625600,
       "published_label": "2025.11.20"
+    },
+    {
+      "id": "6ae88941f78d36bc",
+      "category": "식용곤충",
+      "title": "\"식용곤충, 식량 위기의 대안…한돈·한우처럼 브랜드화해야\"",
+      "source": "경기일보",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5DODBWbE9TTGVETm1YRndsam85TDBCOEx2bUV0cWFod0dVTk8yNFJZNDFnUFMxMnJ5N2t6SWZlQnNTcklkSGpSRDlGYy1EUDNFOWgzbU9wR1dYZW8?oc=5",
+      "published_ts": 1761980400,
+      "published_label": "2025.11.01"
+    },
+    {
+      "id": "c04f7548ac197b15",
+      "category": "식용곤충",
+      "title": "식용곤충 산업 꽃피울 수확후관리 기계 기술",
+      "source": "영농자재신문",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5kbmFGMGhDRlNuN3RhSE93WHFsemxxRDFOTmJOcDlnVWFVTUdPRENSaVNnZGhJU0tGWVRidGRvS3pKbHZMSWhISE0wTjFTMHMwNWdHZVJIN1ZOSmZx?oc=5",
+      "published_ts": 1760684400,
+      "published_label": "2025.10.17"
+    },
+    {
+      "id": "79a5948d430ab584",
+      "category": "식용곤충",
+      "title": "경기보건환경硏 \"식용곤충 단백질 함량, 소고기의 최대 3.4배\"",
+      "source": "연합뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5CWTlDTGt0cEF2V0gxSUQwb2dkLURqWVdsREJVYjljQjhvbEVEWUlVOGFyUDVGbUFRVGY5NFVDVTlGZHZTSC1JOEc5VFVkRUxzejFZUG1saGpXc1HSAWBBVV95cUxOWExVRWVfc013eVEtMUJXSkVfbGtHczlTQ2t6a3JVRTdadGpKa1RkWG1RV3kzRGozbmNqcmp1VmNpdWY2a3F0Ykg4cDRwODRoaW9ZUVFqaEVHbDB1MDlqd0w?oc=5",
+      "published_ts": 1758610800,
+      "published_label": "2025.09.23"
+    },
+    {
+      "id": "eaffef4664ce490a",
+      "category": "식용곤충",
+      "title": "[팩트체크] 개미는 못 먹는다고?…식용 허용되는 곤충은",
+      "source": "연합뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5ZWl9TU0JmN3RldklET01TdUhCcTJzbWdJYldXZ0ZtbHg1YlYzeXdNekozdVRXOWh6Z19MTjVjTWJhUV9XVklMbzV2VzViZzF2WFRvdTVDYlpyZVU?oc=5",
+      "published_ts": 1753686000,
+      "published_label": "2025.07.28"
+    },
+    {
+      "id": "ed16c23794c6d6ef",
+      "category": "곤충산업·정책",
+      "title": "스마트팜, 식물 넘어서 곤충까지…LG CNS, '곤충 스마트팩토리팜' 구축",
+      "source": "인더스트리뉴스",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1nMTQxSU1iNmJDSkQyWGcza0FwRXhhTkJBaU1pMmtTV0J3S1JvN0Y0SWU3clctRXJTd1Y3RnltcThpbHBzQWxPdW1MckljVUFHTXdzTVpIcVVFVFFfMGxhNzlWcnZ5bU8xbDdITmJmZDFkQQ?oc=5",
+      "published_ts": 1752649200,
+      "published_label": "2025.07.16"
+    },
+    {
+      "id": "4062a4e199ed508f",
+      "category": "식용곤충",
+      "title": "나의 경기도(경기도소식지)",
+      "source": "경기도청",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBuWUtxZ0g5QldJSXhpLXBVZGtiMWVJcjNuclYweW14bU1XczNfNUYxcWpDTG9RRkdDYlNQS1VtX1Q3aEZGRFhISkRfaEtjN29ZS3JpN2RHQlBsZFEx?oc=5",
+      "published_ts": 1742503553,
+      "published_label": "2025.03.21"
     },
     {
       "id": "08e97eff2f491c9e",
@@ -434,6 +488,24 @@
       "published_label": "2025.01.22"
     },
     {
+      "id": "86841b60d0d69328",
+      "category": "곤충산업·정책",
+      "title": "춘천시 곤충산업 활성화 추진…전문인·스마트팜 육성",
+      "source": "연합뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1OZ1R6Xy1MQml5TmxPVGoyTzBMREJ1cXhGcE15bm4zTFdzV1NueEtOX0I5QzgxaTFPS0Rmb1FsemlBVC1qNmRFdFRCNlVBU1RUNVJmb3EyU3VQRzTSAWBBVV95cUxNLUp4cVRoRGxzMW8tQWIyRDRWSjF6d0t0QW4zS1FPcmt1STFsam0zQ1hydlV3MDBKSmJzUzNNcnZUcHo0UU9Ib0NMV29PLWNJVTZTUV8zQ0tDcjM5d1llTHc?oc=5",
+      "published_ts": 1736496000,
+      "published_label": "2025.01.10"
+    },
+    {
+      "id": "708fe77037681239",
+      "category": "곤충산업·정책",
+      "title": "동아보건대 '식용곤충 밀웜 대량 사육 스마트팜' 도입",
+      "source": "뉴시스",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5Md2tYLVNDTTE3VV9GMExkVnlVRXM2cTBVdnl4dE5YTmtnTFJnMkZiV0lFWUNWMEhod1hVN29ad1VKSldZTXlIZ1JYamkxQXNDTHVacklXdjZZT09RTXlFcg?oc=5",
+      "published_ts": 1736496000,
+      "published_label": "2025.01.10"
+    },
+    {
       "id": "66b3394b595e0fa3",
       "category": "해외 동향",
       "title": "IgE-based analysis of sensitization and cross-reactivity to yellow mealworm and edible insect allergens before their widespread dietary introduction",
@@ -452,6 +524,33 @@
       "published_label": "2024.11.13"
     },
     {
+      "id": "c5818e9808103a4d",
+      "category": "곤충산업·정책",
+      "title": "‘사료용 곤충’ 미래 밝힐 아이디어 한자리에",
+      "source": "푸드아이콘",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBqdzNNQ3FHbGZxTFlFU2x2eGt4U0VlZXlWODdNWmdIbkhaczNjMDA0eGdQbTdydm9kaks4M3dHa0hOa3Z5M01wcWc1Umd6NW1QcWRuVkZaWjZPSjJWdmRoSUJtUUJZc3djNl8xdw?oc=5",
+      "published_ts": 1729753200,
+      "published_label": "2024.10.24"
+    },
+    {
+      "id": "551382c6700b6069",
+      "category": "곤충산업·정책",
+      "title": "농진청, 제1회 사료용 곤충 기술 공유 경진대회 개최",
+      "source": "연합뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1NRDFfYUJxYUpiblcwNFA2bkE3Qzd3SnVKRHhwWTRMMmpEWXVucFdKYjdxbDVuRF9kLXc1MWowcjRVQVBONlRrN2xBMzQwbVpmRDh6Qy1yd3phSXPSAWBBVV95cUxNdVQ2RTV0WC1DZXlWcFBSTThweDFndS1fTW1URUdUYW9kT20xSDhmSW55YUhoNzRmeC1SbUNKUTc0UkRaeFA1ektfQXg4NjFBWUN1Ry1kTmprWC12cm1aVnI?oc=5",
+      "published_ts": 1729753200,
+      "published_label": "2024.10.24"
+    },
+    {
+      "id": "7ffa5734d7361afb",
+      "category": "곤충산업·정책",
+      "title": "스마트팜 맞춤형 식용곤충 인공사료 개발",
+      "source": "농민신문",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5LYTUyNkFTak0tcG9ZWHdiLXFJSVk2LVl0dVJqRFF5dm03NkJtZXlfd0lQZzZ6bGp0QmhPS2RQbmZna2kzVk41elp5VldyaHZBZl9hOURjS1NzUQ?oc=5",
+      "published_ts": 1726210800,
+      "published_label": "2024.09.13"
+    },
+    {
       "id": "eab45860392423a7",
       "category": "해외 동향",
       "title": "I Tried Eating Edible Insects Now That They Are Available In Singapore & Here’s How I Feel About It",
@@ -461,6 +560,15 @@
       "published_label": "2024.08.28"
     },
     {
+      "id": "cb02a45f8437ee28",
+      "category": "곤충산업·정책",
+      "title": "‘스마트팜’부터 ‘곤충 사육’까지…‘식량위기’ 대응하는 스마트업",
+      "source": "시사저널e",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBMV2NCVHkyRWZiVnZUS1dwZnZFdkZTNWI0NWdDdUdWY0dWVUNXekdYS3p3LVFTRU1DTUdadk5HV3U0am5zR0x3TFRpc2VtNV96eG9hV2gwUXg0Mnd6aFdHaGFTUnRTMkxtdzlmZHZxdUdaUdIBdkFVX3lxTFAtTlRVSVRjNUppTU1TQnF6Z013N0J0dTV0MVVVcVV1TlE3NmstaWRnVEJtMlpnNkZ2NkhjMmFQeTd5M3RWUVR2RU85TlRQenpDV1ExZ2xORFlBOGp6NGluN05tTTZCVE5wZVpBTjZidzZIeDlyeUE?oc=5",
+      "published_ts": 1723964400,
+      "published_label": "2024.08.18"
+    },
+    {
       "id": "24a464370c4bdefd",
       "category": "해외 동향",
       "title": "Edible Insects in Latin America: A Sustainable Alternative for Our Food Security",
@@ -468,6 +576,15 @@
       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNSmZJbzRqaF9UYXpzd1RocHY1VGxpekxNRm40dm9DWThENkNPcDlaZlVGS3VEWkg2SEd2bTM4UXNQS05BNVNKMzVnSDhlM0kyZHFoMl9qQkR0M203amxtVEhnTG81S2U1N3YzNFZIcG1uTTRzOXBnVGJfcjZBMWd1ZVY4ZTJZOE1PNXQtajRR?oc=5",
       "published_ts": 1719573565,
       "published_label": "2024.06.28"
+    },
+    {
+      "id": "31b12e395628f3ad",
+      "category": "식용곤충",
+      "title": "[왓슈] 식용 곤충, 우리의 미래 먹거리일까?",
+      "source": "YTN",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE53Z2o2WFdfaURuN1RVeXI0dUtTZE1NZU1qS0RhNFd1U1VBT1dHRHVRSkRWTlh4QXRObGJRWEZSRVNyUkRFS1JaTUdDWjg3VzFHZUJZc3FlRkdnamtxUHc?oc=5",
+      "published_ts": 1711263600,
+      "published_label": "2024.03.24"
     },
     {
       "id": "573fa9660350cd5d",
@@ -506,6 +623,15 @@
       "published_label": "2023.10.30"
     },
     {
+      "id": "674d747c5dcf55ca",
+      "category": "식용곤충",
+      "title": "기후 변화 따른 식량 위기, 식용 곤충이 대안 중 하나로 떠올라",
+      "source": "ESG경제",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA2ZWtxVzBTdFNjWVpmWWg0VFZCN1E1N05TSlloelZieTJMazhNT1BNeG92TEZxS25zQWtEVnQySXgtUklNeEdVVmxCX212WmR0eFJqa3FhWVhlUFJOVl9HSmV2eF9MNkVGWlJ3?oc=5",
+      "published_ts": 1698130800,
+      "published_label": "2023.10.24"
+    },
+    {
       "id": "a434bc48ea081171",
       "category": "해외 동향",
       "title": "Edible Insects: In Europe, a Growing Push for Bug-Based Food",
@@ -533,130 +659,22 @@
       "published_label": "2023.04.27"
     },
     {
-      "id": "3a3ed6b2d0a13c4f",
-      "category": "해외 동향",
-      "title": "Potential contribution of edible insects to sustainable consumption and production",
-      "source": "Frontiers",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNaER5V3oxaU96Wlp1VzYtMy1La20zazdEQnc0Wm1kcThVSG9hZUwxZVl5WHFoUF94NmdpY2lIdExDWDNxN29DQ3N4eEE0bXc1c2xydzNCOWdQR3oyOE9NSExrSDF5SjloeVVNTGtwRERqc05EZ1R4OFNyN0lsN3o5aWNnblhNbWVrYTFMY3NFbWlvUnJwQWpN?oc=5",
-      "published_ts": 1673769600,
-      "published_label": "2023.01.15"
+      "id": "0b45f43e6027bf87",
+      "category": "곤충산업·정책",
+      "title": "[르포]곤충농장도 스마트팜 시대…'밀웜' 대량 자동화로 식품·뷰티 소재 활용",
+      "source": "뉴시스",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9udkFaSzNpUFg0MGlxNkdQX0RCbzZyWjYtUHh0UDNCYTAzVTlPWG9uY1hRMUhmQ05sR2JyT0Y5WnNzWGhoSmc4Z2ktb01OQk15TVFmRjRPMDBRTWxfblg3dNIBeEFVX3lxTE1sMDJSMUlpVVJpU21tbUotN0EwUTU5X2l2MFhOemtjemdQSUV0d1hTUlFzUnNxMzlfOTZCekNzR1dkZHFsRkk4MUdyQXU3ZlJQUlJDdEMzbVluc2g2a0pyY1J2Zzl5ZUtSRVFIeDhSakdzMTJrem5zZw?oc=5",
+      "published_ts": 1678262400,
+      "published_label": "2023.03.08"
     },
     {
-      "id": "1ed5b92b0a9dcc37",
-      "category": "해외 동향",
-      "title": "‘Worm’ up to the idea of edible insects",
-      "source": "Food and Agriculture Organization",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOTlBKNTRWNEFkYWEzbWFmaHJmUDRFNVdLYW9kWm5xRDhwdVUzSXM5T2RZUm1hZmhMMF9KcGRRcEthWXZkUTRzNGZ6Ujduc25OT0hqOVBvYzZ2ZVVGZ0xDYkRsWjhIalZiT2wyaVQzZVZmdk1MZUJvazhfWGp3Mzc3Nk1R?oc=5",
-      "published_ts": 1663052400,
-      "published_label": "2022.09.13"
-    },
-    {
-      "id": "81c5a9eb3611dd14",
-      "category": "해외 동향",
-      "title": "FSA allows edible insects to stay on market during ‘onerous’ Novel Food process",
-      "source": "FoodNavigator.com",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOdVhYWFRaNmZnSEtnRnhQMDk0bmpyVjdreTRYODlSX2pnT1NmdnVfSEZtVVZrdGUwU25pY0JXV2Rvb2ZZalpOOUJGX2VMMG9BTTkzVzZBS0EzcXRqV2V5aEFXSWxSLUIzdm5wNWRyU3dWcU11RXpOZWNwekloX2ZRMmZ6dlFMODkwNjhDVjdaeXQ3WWgwbC1BY1czd0RvdG1MbjNaeGYwMnFOZDBYanZubTg1Z014ZXYzZUFYZnNYcUJyR3AzZGc?oc=5",
-      "published_ts": 1657782000,
-      "published_label": "2022.07.14"
-    },
-    {
-      "id": "c72629ecd58f0cd6",
-      "category": "해외 동향",
-      "title": "Edible Insects: Why Aren’t We Eating More Bugs?",
-      "source": "NYC Food Policy Center",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZlJ5Wi1JblFCV1JSaFhIVzY2amo0dUswTHVWZ1ZZX190MTZlZVVuSDNtQ2tzamtray0zWF9MWWkybVIyV3lzTWFCM0t2dzRpU3pDaGt2ZEswUjRZUV9kTWg0SzdubzFqdVJLajBhYjJ3bnZLX2hUWmFsQzVSbTVlZQ?oc=5",
-      "published_ts": 1637913600,
-      "published_label": "2021.11.26"
-    },
-    {
-      "id": "16a5588a0a869848",
-      "category": "해외 동향",
-      "title": "Edible insects: what to know before biting into bugs",
-      "source": "Canadian Food Inspection Agency",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZ21YYkVuVFVyNDJSNHFJTGs0anBfYVdXUDFNOEtDTVlpUXhLaUVZYTd6N2p1eVB3V0tiZ08tWk1yZHhkcGJ1a1dQZVVZS09wWmt1WXN4MXNqMHhacVV5VEpVMDRfei1uNzg5MGh6S1JreDhhMmRwY3ZxdUhYd09EUGVLcw?oc=5",
-      "published_ts": 1632207600,
-      "published_label": "2021.09.21"
-    },
-    {
-      "id": "4a34f22bbf58bf7f",
-      "category": "해외 동향",
-      "title": "Life cycle assessment of edible insects ( Protaetia brevitarsis seulensis larvae) as a future protein and fat source",
-      "source": "Nature",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9Ic0NCTzRTWG93Y05FcE5RcFpYLUdGOWkzQlNUb25kQXdNLXZkRHFTTVlVdHJ6eGdRbXVCQzJvVmdQRFV3b0htQ2xaT0J6ckhISFNTMUZCZ2hUbm9CY0xN?oc=5",
-      "published_ts": 1625641200,
-      "published_label": "2021.07.07"
-    },
-    {
-      "id": "bad40cd388929e99",
-      "category": "해외 동향",
-      "title": "Grubs up! Mealworms are on the menu – but are we ready for them?",
-      "source": "The Guardian",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQmFTVFFHUWJESVU0V2ZHcktmZHJUbVJiMlNIek1zX2tOWTkyWV84NFU0Z0pPRzhsWk05UF9ZSE5Pekc5RFJRVmJDVkQ3aW1UdGJtMnRaZE9hTHZXbWc1aGRTOExEWHhkbFk4X05TcFVqSVBHZWZRUUI0VXMtSy1ETEtTaEI2X3RMYUF0Q3c0NkdaYXc0NG1yZGh5YUpiT2lNcmNJb0l4YTU?oc=5",
-      "published_ts": 1612166400,
-      "published_label": "2021.02.01"
-    },
-    {
-      "id": "886a48b6a1f67c5f",
-      "category": "해외 동향",
-      "title": "Edible insects: the science of novel food evaluations",
-      "source": "EFSA",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQN3dncVJBS1gtRXIydmd2c2tQYWZsTUQzbXdaU0I2T091V3dFeE9ELWM2Y1J4QkJ3MHRiaWdiLXRxNEpyNWpfemlkZkl6dkl1LUE5Mnl0c2xYd0RVZ3hfbzdiQkxNNGc5cG5wMURpYjFuei03RkJTVEFrWWV6bjRQSVBkdXNRam8?oc=5",
-      "published_ts": 1610524800,
-      "published_label": "2021.01.13"
-    },
-    {
-      "id": "73d0c754e9386b8d",
-      "category": "해외 동향",
-      "title": "Yellow mealworm safe for humans to eat, says EU food safety agency",
-      "source": "The Guardian",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQdUxfU2NwYzNPbVFUN0twc3FfSDBhOGowSVp2endIOGtwMHZ1d0JQNWhSUGtuTC0xTUh1T2JGeUhQMm1qX0YyNFNIYldxdm9id2phcjdKNEt1VVdscDFjRGlZNjRERlZjc2tTTmNfSjBTcjJTNjZPa0JFLVgtMUdER0pNMWZQRkktSl92Q0Z1UUFidml6alk2aGk1dXJBLTJWb08ybFFVRUdtQVo1M25seGxIakpfSDc4?oc=5",
-      "published_ts": 1610524800,
-      "published_label": "2021.01.13"
-    },
-    {
-      "id": "1e64e4b42f58eb08",
-      "category": "해외 동향",
-      "title": "This pet food uses edible insects to cut carbon",
-      "source": "World Economic Forum",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxONVp6TGlHNnVnd18yb19mamJLQTk4cjItejZUSlEzc1liQTZJb01OMnJ0OGdYbS15ZE1uRXdaV2t3eE1PYzJfZk80dElIak9VYnh0OWQyUE52QVJwV0xqazJDUlBMTHg5MV83Rm85RjNqU1lLYkVQN0JERW9sVWpBZHRKUHllbjduVHk3ZWt6OGk?oc=5",
-      "published_ts": 1608105600,
-      "published_label": "2020.12.16"
-    },
-    {
-      "id": "609d4bc41993b53a",
-      "category": "해외 동향",
-      "title": "Mealworm shows promise as a good, sustainable food source, study finds",
-      "source": "News at IU",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNNzBJeHdIcmdPdElHeTBvdTNwNGRQVVJsNlg1TmhmeHEwbXBTeWpId1JpQzRmRWNXRVQ4T25KNzdTVThlSVM3dU15bGw4V0x2SmJ4a2dPaVB0cXhXUExySzcwSXlKS3I3Mk5uNWNvOG5PWG9MXzI4VHdmb0l4ei1NWm9MT2FKczU0ekNJTGVn?oc=5",
-      "published_ts": 1598857200,
-      "published_label": "2020.08.31"
-    },
-    {
-      "id": "48ebb8e1736cb7e7",
-      "category": "해외 동향",
-      "title": "Seabass study backs mealworm diets",
-      "source": "The Fish Site",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBmZ1VQLTQxOTQwSElRSlhiVmpTMmRVZXg4MTNfeUlYdE83ZG02bzJjS2FXZlNaaEJDTU00MEdtSXRzY2ozT0FjdEhyYWpESlpKZzVuWURuUWEya0x6eGxfVWlfcDR1MHZOdTZIa2o2UzFNdTBkc3c?oc=5",
-      "published_ts": 1586329200,
-      "published_label": "2020.04.08"
-    },
-    {
-      "id": "ba5acf4293a14d57",
-      "category": "해외 동향",
-      "title": "Bugs Feeding the World: 12 Companies Selling Edible Insects",
-      "source": "NYC Food Policy Center",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNOGdJa3BXRU5UNFlscVpqZUtnd2RqcFdtTkRvM2FMR2pKNDRUeWZPSzNjVHRrSWpkeUx1TFBMLTV2TlpHcnBPVkh4ZUV5bGpfVDlteG95dXZwMkRsWDZzOTlENjVfODc5UmZoekFEaHdOY18yNzJHSWs3Y3E0UGNOejJ1dHFNcXQ0Qk9KcG9n?oc=5",
-      "published_ts": 1485331200,
-      "published_label": "2017.01.25"
-    },
-    {
-      "id": "c5df1f1517ba52c0",
-      "category": "해외 동향",
-      "title": "Should edible insects be regulated like food?",
-      "source": "The Counter",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1FakN5YmdUdW9kbklMcklWQXFKOUE3bDJpdURIU2V0dTNUNl9PdTVTM2otUjEyQXRWVHhuVzVjdGlrenVQYWgxeXJJQnViQXN6MTRlcWRUSEtCZHFTUjhHeHdfb01iSG45SnfSAW9BVV95cUxPdjNiYWdmdm1vdlVEM0tzeklRNHhRdVBrYzZWYWFPVk45OTJOeVFXSTBBUkt1YXBWc0xLbzZxVEUxbzk0dEwxcGpNbmFtRlNZYW9mUlpVQkhZVm5ETURlX1UtUGlBY0NweDBDQ2RRS1U?oc=5",
-      "published_ts": 1482480000,
-      "published_label": "2016.12.23"
+      "id": "d77e90340c58b789",
+      "category": "식용곤충",
+      "title": "식용곤충 ’고소애’ 추출물…“근감소증에 효과“",
+      "source": "연합뉴스TV",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1wNk52SnNmTUVpZUh3SnhQc0lZZDN5a0s0Wnhienc4Z1hHeGM3MzBvM05DaWNQUERFMDZjLTZWMGQzZENPcXVTNXVnanJSc29iX1BaTFMtaTl4cW0xMTN1ZS1MTnYxTjQ?oc=5",
+      "published_ts": 1676793600,
+      "published_label": "2023.02.19"
     }
   ]
 }
