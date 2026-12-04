@@ -4,12 +4,12 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <title>식용곤충 뉴스룸 · 곤충 뉴스와 행사 캘린더</title>
-  <meta name="description" content="식용곤충, 일반곤충, 곤충산업·정책, 해외 푸드테크 소식을 구글 뉴스에서 모아 2시간마다 업데이트하고, 국내 곤충 전시·행사 일정을 달력으로 보여주는 공개 페이지입니다." />
+  <meta name="description" content="식약처가 인정한 식용곤충 10종(메뚜기·백강잠·누에번데기·갈색거저리·쌍별귀뚜라미·흰점박이꽃무지·장수풍뎅이유충·아메리카왕거저리·수벌번데기·풀무치)과 일반곤충, 곤충산업·정책, 해외 푸드테크 소식을 구글 뉴스에서 모아 2시간마다 업데이트하고, 국내 곤충 전시·행사 일정을 달력으로 보여주는 공개 페이지입니다." />
   <meta name="theme-color" content="#f6f7f4" media="(prefers-color-scheme: light)" />
   <meta name="theme-color" content="#121611" media="(prefers-color-scheme: dark)" />
   <meta property="og:type" content="website" />
   <meta property="og:title" content="식용곤충 뉴스룸" />
-  <meta property="og:description" content="국내 식용곤충 · 일반곤충 · 곤충산업 · 해외 소식과 곤충 행사 캘린더" />
+  <meta property="og:description" content="식약처 인정 식용곤충 10종 · 일반곤충 · 곤충산업 · 해외 소식과 곤충 행사 캘린더" />
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🐛</text></svg>" />
   <style>
     :root {
@@ -219,6 +219,51 @@
 
     .tab-btn:hover { color: var(--text); }
     .tab-btn.active { background: var(--accent); color: #ffffff; border-color: var(--accent); }
+
+    /* 식약처 인정 식용곤충 10종 칩 */
+    .species-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px 10px;
+      padding: 10px 12px;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      background: var(--surface-muted);
+    }
+
+    .species-tag {
+      font-size: 11.5px;
+      font-weight: 700;
+      color: var(--accent-text);
+      background: var(--accent-soft);
+      border-radius: 999px;
+      padding: 3px 9px;
+      white-space: nowrap;
+    }
+
+    .species-chips { display: flex; flex-wrap: wrap; gap: 6px; }
+
+    .species-chip {
+      appearance: none;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text-muted);
+      border-radius: 999px;
+      padding: 5px 11px;
+      font-family: inherit;
+      font-size: 12.5px;
+      font-weight: 600;
+      line-height: 1.35;
+      white-space: nowrap;
+      cursor: pointer;
+      transition: background 0.15s, color 0.15s, border-color 0.15s;
+    }
+
+    .species-chip:hover { color: var(--text); border-color: var(--accent); }
+    .species-chip.active { background: var(--accent); color: #ffffff; border-color: var(--accent); }
+    .species-chip .cnt { font-size: 11px; font-weight: 700; opacity: 0.6; margin-left: 3px; }
+    .species-chip.active .cnt { opacity: 0.85; }
 
     .status-bar {
       display: flex;
@@ -728,7 +773,7 @@
       <div class="top-row">
         <div class="brand">
           <h1>🐛 식용곤충 뉴스룸</h1>
-          <p>국내 식용곤충 · 일반곤충 · 곤충산업 · 해외 소식과 곤충 행사 일정</p>
+          <p>식약처 인정 식용곤충 10종 · 일반곤충 · 곤충산업 · 해외 소식과 곤충 행사 일정</p>
         </div>
         <div class="top-actions">
           <button id="themeBtn" class="icon-btn" type="button" title="다크/라이트 모드" aria-label="다크/라이트 모드 전환">🌗</button>
@@ -750,7 +795,12 @@
           <button class="tab-btn" data-cat="해외 동향" type="button">해외 동향</button>
           <button class="tab-btn" data-cat="저장함" type="button">저장함 <span id="savedCount">0</span></button>
         </div>
-        <input id="searchInput" class="search-input" type="search" placeholder="키워드 검색 (예: 밀웜, 장수풍뎅이, 전시)" aria-label="기사 검색" />
+        <input id="searchInput" class="search-input" type="search" placeholder="키워드 검색 (예: 고소애, 쌍별귀뚜라미, 풀무치, 전시)" aria-label="기사 검색" />
+      </div>
+
+      <div class="species-bar" id="speciesBar" hidden>
+        <span class="species-tag">식약처 인정 식용곤충 10종</span>
+        <div class="species-chips" id="speciesChips" role="group" aria-label="식용곤충 종류로 걸러 보기"></div>
       </div>
     </header>
 
@@ -834,10 +884,29 @@
     const BM_PREFIX = "insect-news:bm:";
     const THEME_KEY = "insect-news:theme";
     const CATEGORIES = ["식용곤충", "일반곤충", "곤충산업·정책", "해외 동향"];
+    // 식약처 인정 식용곤충 10종 (2026년 6월 풀무치 일반식품 원료 등재 기준).
+    // label: 칩에 보이는 이름, note: 통용 이름, aliases: 기사 제목에서 찾을 키워드
+    const SPECIES_LIST = [
+      { key: "메뚜기", note: "벼메뚜기", aliases: ["벼메뚜기", "방아깨비", "메뚜기"] },
+      { key: "백강잠", note: "누에 가공 한약재", aliases: ["백강잠"] },
+      { key: "누에번데기", note: "식용누에", aliases: ["식용누에", "누에번데기", "누에"] },
+      { key: "갈색거저리", note: "고소애·밀웜", aliases: ["갈색거저리", "고소애", "밀웜"] },
+      { key: "쌍별귀뚜라미", note: "쌍별이", aliases: ["쌍별귀뚜라미", "쌍별이", "쌍별"] },
+      { key: "흰점박이꽃무지", note: "꽃벵이", aliases: ["흰점박이꽃무지", "꽃벵이"] },
+      { key: "장수풍뎅이유충", note: "장수애", aliases: ["장수풍뎅이유충", "장수애", "장수풍뎅이"] },
+      { key: "아메리카왕거저리", note: "슈퍼밀웜", aliases: ["아메리카왕거저리", "슈퍼밀웜", "수퍼밀웜", "슈퍼 밀웜", "수퍼 밀웜"] },
+      { key: "수벌번데기", note: "", aliases: ["수벌번데기", "수벌 번데기"] },
+      { key: "풀무치", note: "", aliases: ["풀무치"] }
+    ];
+    // 제목에서 종을 가릴 때는 구체적인 이름부터 본다(슈퍼밀웜 > 밀웜, 풀무치 > 메뚜기).
+    const SPECIES_MATCH_ORDER = ["백강잠", "수벌번데기", "풀무치", "아메리카왕거저리", "장수풍뎅이유충",
+      "흰점박이꽃무지", "쌍별귀뚜라미", "갈색거저리", "누에번데기", "메뚜기"];
+    const SPECIES_MAP = Object.fromEntries(SPECIES_LIST.map(s => [s.key, s]));
 
     let articles = [];
     let updatedAt = "";
     let activeCategory = "전체";
+    let activeSpecies = "전체";
     let searchQuery = "";
     let loadError = "";
 
@@ -953,6 +1022,72 @@
       return "global";
     }
 
+    /* ---------- 식용곤충 10종 ---------- */
+    function speciesOf(art) {
+      if (art.species) return art.species;
+      const title = art.title || "";
+      for (const key of SPECIES_MATCH_ORDER) {
+        if (SPECIES_MAP[key].aliases.some(k => title.includes(k))) return key;
+      }
+      return "";
+    }
+
+    function speciesCounts() {
+      const counts = {};
+      for (const art of articles) {
+        if (art.category !== "식용곤충") continue;
+        const key = speciesOf(art);
+        if (key) counts[key] = (counts[key] || 0) + 1;
+      }
+      return counts;
+    }
+
+    function renderSpeciesChips() {
+      const box = document.getElementById("speciesChips");
+      if (!box || box.childElementCount) return;
+      const all = document.createElement("button");
+      all.type = "button";
+      all.className = "species-chip active";
+      all.dataset.species = "전체";
+      all.textContent = "전체";
+      all.setAttribute("aria-pressed", "true");
+      box.appendChild(all);
+      for (const s of SPECIES_LIST) {
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = "species-chip";
+        btn.dataset.species = s.key;
+        btn.setAttribute("aria-pressed", "false");
+        btn.title = s.note ? `${s.key} (${s.note}) 기사만 보기` : `${s.key} 기사만 보기`;
+        btn.textContent = s.key;
+        const cnt = document.createElement("span");
+        cnt.className = "cnt";
+        cnt.textContent = "0";
+        btn.appendChild(cnt);
+        box.appendChild(btn);
+      }
+    }
+
+    function updateSpeciesCounts() {
+      const counts = speciesCounts();
+      document.querySelectorAll(".species-chip").forEach(btn => {
+        const key = btn.dataset.species;
+        if (key === "전체") return;
+        const cnt = btn.querySelector(".cnt");
+        if (cnt) cnt.textContent = counts[key] || 0;
+      });
+    }
+
+    function setSpecies(key) {
+      activeSpecies = key;
+      document.querySelectorAll(".species-chip").forEach(b => {
+        const on = b.dataset.species === key;
+        b.classList.toggle("active", on);
+        b.setAttribute("aria-pressed", String(on));
+      });
+      renderNews();
+    }
+
     /* ---------- 뉴스 렌더 ---------- */
     function renderNews() {
       const bookmarks = getBookmarks();
@@ -963,6 +1098,12 @@
       if (CATEGORIES.includes(activeCategory)) {
         pool = pool.filter(a => a.category === activeCategory);
       }
+      if (activeCategory === "식용곤충" && activeSpecies !== "전체") {
+        pool = pool.filter(a => speciesOf(a) === activeSpecies);
+      }
+
+      document.getElementById("speciesBar").hidden = activeCategory !== "식용곤충";
+      if (activeCategory === "식용곤충") updateSpeciesCounts();
 
       const q = searchQuery.trim().toLowerCase();
       if (q) {
@@ -988,6 +1129,8 @@
           empty.innerHTML = "<strong>아직 저장한 기사가 없어요</strong>관심 있는 기사에서 '☆ 저장'을 눌러 보세요. 저장한 기사는 이 브라우저에만 보관됩니다.";
         } else if (q) {
           empty.innerHTML = `<strong>'${escapeHtml(searchQuery.trim())}' 검색 결과가 없어요</strong>다른 키워드로 찾아보세요.`;
+        } else if (activeSpecies !== "전체") {
+          empty.innerHTML = `<strong>'${escapeHtml(activeSpecies)}' 기사가 아직 없어요</strong>'전체'를 누르면 식용곤충 기사를 모두 볼 수 있어요.`;
         } else {
           empty.innerHTML = "<strong>표시할 기사가 없어요</strong>잠시 뒤 새로고침해 주세요.";
         }
@@ -1391,7 +1534,16 @@
       document.querySelectorAll(".tab-btn").forEach(b => b.classList.remove("active"));
       btn.classList.add("active");
       activeCategory = btn.dataset.cat;
+      // 다른 탭으로 가면 종 필터는 풀어 둔다.
+      if (activeCategory !== "식용곤충" && activeSpecies !== "전체") setSpecies("전체");
       renderNews();
+    });
+
+    document.getElementById("speciesChips").addEventListener("click", (e) => {
+      const btn = e.target.closest(".species-chip");
+      if (!btn) return;
+      const key = btn.dataset.species;
+      setSpecies(activeSpecies === key && key !== "전체" ? "전체" : key);
     });
 
     document.getElementById("searchInput").addEventListener("input", (e) => {
@@ -1413,6 +1565,7 @@
 
     /* ---------- 시작 ---------- */
     applyTheme(currentTheme());
+    renderSpeciesChips();
     renderNews();
     loadNews();
     loadEvents();
