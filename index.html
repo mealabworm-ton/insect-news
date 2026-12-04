@@ -427,6 +427,13 @@
       color: var(--text-muted);
     }
 
+    .event-card-foot > span:first-child {
+      min-width: 0;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+
     .more-btn {
       appearance: none;
       border: 1px solid var(--border);
@@ -438,6 +445,8 @@
       font-size: 12px;
       font-weight: 700;
       cursor: pointer;
+      white-space: nowrap;
+      flex-shrink: 0;
     }
 
     .calendar-card {
@@ -1313,11 +1322,15 @@
 
     document.getElementById("prevMonth").addEventListener("click", () => {
       calCursor = new Date(calCursor.getFullYear(), calCursor.getMonth() - 1, 1);
+      selectedDate = "";
       renderCalendar();
+      renderDayPanel();
     });
     document.getElementById("nextMonth").addEventListener("click", () => {
       calCursor = new Date(calCursor.getFullYear(), calCursor.getMonth() + 1, 1);
+      selectedDate = "";
       renderCalendar();
+      renderDayPanel();
     });
     document.getElementById("todayBtn").addEventListener("click", () => {
       calCursor = startOfMonth(new Date());
