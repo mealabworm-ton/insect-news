@@ -3,13 +3,13 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <title>식용곤충 뉴스룸 · 곤충산업 최신 소식</title>
-  <meta name="description" content="식용곤충, 곤충산업·정책, 해외 푸드테크 소식을 구글 뉴스에서 모아 2시간마다 자동으로 업데이트하는 공개 뉴스 페이지입니다." />
+  <title>식용곤충 뉴스룸 · 곤충 뉴스와 행사 캘린더</title>
+  <meta name="description" content="식용곤충, 일반곤충, 곤충산업·정책, 해외 푸드테크 소식을 구글 뉴스에서 모아 2시간마다 업데이트하고, 국내 곤충 전시·행사 일정을 달력으로 보여주는 공개 페이지입니다." />
   <meta name="theme-color" content="#f6f7f4" media="(prefers-color-scheme: light)" />
   <meta name="theme-color" content="#121611" media="(prefers-color-scheme: dark)" />
   <meta property="og:type" content="website" />
   <meta property="og:title" content="식용곤충 뉴스룸" />
-  <meta property="og:description" content="국내 식용곤충 · 곤충산업 · 해외 푸드테크 소식을 한곳에서" />
+  <meta property="og:description" content="국내 식용곤충 · 일반곤충 · 곤충산업 · 해외 소식과 곤충 행사 캘린더" />
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🪲</text></svg>" />
   <style>
     :root {
@@ -24,10 +24,16 @@
       --accent-text: #1f5130;
       --badge-edible-bg: #e6f2ea;
       --badge-edible-tx: #1f5130;
+      --badge-wild-bg: #efe9fb;
+      --badge-wild-tx: #533a86;
       --badge-ind-bg: #eef2ff;
       --badge-ind-tx: #2e4380;
       --badge-global-bg: #fef3e2;
       --badge-global-tx: #854d0e;
+      --event-bg: #fdf3e3;
+      --event-tx: #8a5300;
+      --event-dot: #d28a1c;
+      --today-bg: #e6f2ea;
       --shadow: 0 1px 3px rgba(20, 30, 18, 0.06);
       color-scheme: light;
     }
@@ -44,10 +50,16 @@
       --accent-text: #8ce0a5;
       --badge-edible-bg: #1e3525;
       --badge-edible-tx: #8ce0a5;
+      --badge-wild-bg: #2c2340;
+      --badge-wild-tx: #c9b6ff;
       --badge-ind-bg: #1f2942;
       --badge-ind-tx: #9db7ff;
       --badge-global-bg: #3b2a14;
       --badge-global-tx: #fcd34d;
+      --event-bg: #3a2a10;
+      --event-tx: #f3c46b;
+      --event-dot: #e0a63c;
+      --today-bg: #1e3525;
       --shadow: 0 1px 4px rgba(0, 0, 0, 0.35);
       color-scheme: dark;
     }
@@ -65,10 +77,16 @@
         --accent-text: #8ce0a5;
         --badge-edible-bg: #1e3525;
         --badge-edible-tx: #8ce0a5;
+        --badge-wild-bg: #2c2340;
+        --badge-wild-tx: #c9b6ff;
         --badge-ind-bg: #1f2942;
         --badge-ind-tx: #9db7ff;
         --badge-global-bg: #3b2a14;
         --badge-global-tx: #fcd34d;
+        --event-bg: #3a2a10;
+        --event-tx: #f3c46b;
+        --event-dot: #e0a63c;
+        --today-bg: #1e3525;
         --shadow: 0 1px 4px rgba(0, 0, 0, 0.35);
         color-scheme: dark;
       }
@@ -125,6 +143,44 @@
     .refresh-btn { height: 38px; padding: 0 13px; white-space: nowrap; }
     .icon-btn:hover, .refresh-btn:hover { border-color: var(--accent); }
     .refresh-btn:disabled { opacity: 0.6; cursor: default; }
+
+    /* 보기 전환 (뉴스 / 행사 캘린더) */
+    .view-tabs {
+      display: inline-flex;
+      align-self: flex-start;
+      gap: 4px;
+      padding: 4px;
+      border-radius: 12px;
+      background: var(--surface-muted);
+      border: 1px solid var(--border);
+    }
+
+    .view-tab {
+      appearance: none;
+      border: 0;
+      background: transparent;
+      color: var(--text-muted);
+      font-family: inherit;
+      font-size: 13.5px;
+      font-weight: 700;
+      padding: 8px 14px;
+      border-radius: 9px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      white-space: nowrap;
+    }
+
+    .view-tab.active { background: var(--surface); color: var(--text); box-shadow: var(--shadow); }
+    .view-tab .pill {
+      font-size: 11px;
+      font-weight: 700;
+      padding: 1px 6px;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      color: var(--accent-text);
+    }
 
     .controls { display: flex; flex-direction: column; gap: 10px; }
 
@@ -214,6 +270,7 @@
 
     .badge { display: inline-block; padding: 3px 8px; border-radius: 6px; font-size: 11px; font-weight: 700; }
     .badge.edible { background: var(--badge-edible-bg); color: var(--badge-edible-tx); }
+    .badge.wild { background: var(--badge-wild-bg); color: var(--badge-wild-tx); }
     .badge.industry { background: var(--badge-ind-bg); color: var(--badge-ind-tx); }
     .badge.global { background: var(--badge-global-bg); color: var(--badge-global-tx); }
 
@@ -277,6 +334,365 @@
 
     .empty strong { display: block; color: var(--text); font-size: 15px; margin-bottom: 6px; }
 
+    /* ───────── 행사 캘린더 ───────── */
+    .section-head {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 10px;
+      margin: 4px 2px 12px;
+    }
+
+    .section-head h2 {
+      margin: 0;
+      font-size: 17px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+    }
+
+    .section-head span { font-size: 12px; color: var(--text-muted); }
+
+    .event-grid { display: grid; grid-template-columns: 1fr; gap: 12px; margin-bottom: 22px; }
+
+    @media (min-width: 720px) { .event-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    @media (min-width: 1040px) { .event-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+
+    .event-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 14px 15px;
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      cursor: pointer;
+      text-align: left;
+      font-family: inherit;
+      color: var(--text);
+      transition: border-color 0.15s, transform 0.15s;
+    }
+
+    .event-card:hover { border-color: var(--accent); transform: translateY(-1px); }
+    .event-card:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+    .event-card-top { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+
+    .type-badge {
+      font-size: 11px;
+      font-weight: 700;
+      padding: 3px 8px;
+      border-radius: 6px;
+      background: var(--accent-soft);
+      color: var(--accent-text);
+    }
+
+    .type-badge.festa { background: var(--event-bg); color: var(--event-tx); }
+
+    .dday {
+      font-size: 11.5px;
+      font-weight: 800;
+      padding: 3px 8px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      color: var(--text-muted);
+      white-space: nowrap;
+    }
+
+    .dday.ongoing { background: var(--accent); border-color: var(--accent); color: #fff; }
+    .dday.soon { background: var(--event-bg); border-color: transparent; color: var(--event-tx); }
+
+    .event-title {
+      margin: 0;
+      font-size: 15px;
+      font-weight: 700;
+      line-height: 1.4;
+      word-break: keep-all;
+      overflow-wrap: anywhere;
+    }
+
+    .event-sub { font-size: 12.5px; color: var(--text-muted); line-height: 1.45; }
+
+    .event-facts { display: flex; flex-direction: column; gap: 3px; font-size: 12.5px; color: var(--text-muted); }
+    .event-facts b { color: var(--text); font-weight: 600; }
+
+    .event-card-foot {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      padding-top: 8px;
+      border-top: 1px solid var(--border);
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+
+    .more-btn {
+      appearance: none;
+      border: 1px solid var(--border);
+      background: transparent;
+      color: var(--accent-text);
+      border-radius: 8px;
+      padding: 5px 10px;
+      font-family: inherit;
+      font-size: 12px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .calendar-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      box-shadow: var(--shadow);
+      padding: 14px 14px 10px;
+      margin-bottom: 16px;
+    }
+
+    .cal-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 10px;
+    }
+
+    .cal-title { display: flex; align-items: baseline; gap: 8px; }
+    .cal-title strong { font-size: 16px; font-weight: 800; letter-spacing: -0.02em; }
+    .cal-title span { font-size: 12px; color: var(--text-muted); }
+
+    .cal-nav { display: flex; align-items: center; gap: 6px; }
+
+    .cal-btn {
+      appearance: none;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      border-radius: 9px;
+      width: 32px;
+      height: 32px;
+      font-size: 14px;
+      font-family: inherit;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .cal-btn.wide { width: auto; padding: 0 10px; font-size: 12px; font-weight: 700; }
+    .cal-btn:hover { border-color: var(--accent); }
+
+    .cal-weekdays, .cal-grid {
+      display: grid;
+      grid-template-columns: repeat(7, minmax(0, 1fr));
+      gap: 4px;
+    }
+
+    .cal-weekdays {
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--text-muted);
+      text-align: center;
+      margin-bottom: 4px;
+    }
+
+    .cal-weekdays .sun { color: #c2410c; }
+    .cal-weekdays .sat { color: #2e4380; }
+
+    @media (prefers-color-scheme: dark) {
+      [data-theme="auto"] .cal-weekdays .sun { color: #fb923c; }
+      [data-theme="auto"] .cal-weekdays .sat { color: #93b4ff; }
+    }
+    [data-theme="dark"] .cal-weekdays .sun { color: #fb923c; }
+    [data-theme="dark"] .cal-weekdays .sat { color: #93b4ff; }
+
+    .cal-cell {
+      appearance: none;
+      border: 1px solid transparent;
+      background: transparent;
+      border-radius: 9px;
+      min-height: 44px;
+      padding: 5px 4px 4px;
+      font-family: inherit;
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--text);
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 3px;
+      position: relative;
+    }
+
+    .cal-cell:hover { background: var(--surface-muted); }
+    .cal-cell.other { color: var(--text-muted); opacity: 0.45; }
+    .cal-cell.today { background: var(--today-bg); border-color: var(--accent); }
+    .cal-cell.selected { outline: 2px solid var(--accent); outline-offset: -1px; }
+    .cal-cell.has-event { background: var(--event-bg); color: var(--event-tx); border-color: transparent; }
+    .cal-cell.has-event.today { background: var(--event-bg); border-color: var(--accent); }
+
+    .cal-dots { display: flex; gap: 3px; align-items: center; min-height: 6px; }
+    .cal-dots i { width: 5px; height: 5px; border-radius: 50%; background: var(--event-dot); display: block; }
+    .cal-cell.today .cal-dots i { background: var(--accent); }
+
+    .cal-legend {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      font-size: 11.5px;
+      color: var(--text-muted);
+      padding: 8px 2px 6px;
+      border-top: 1px solid var(--border);
+      margin-top: 8px;
+    }
+
+    .cal-legend span { display: inline-flex; align-items: center; gap: 5px; }
+    .cal-legend .dot { width: 8px; height: 8px; border-radius: 3px; background: var(--event-bg); border: 1px solid var(--event-dot); }
+    .cal-legend .dot.today { background: var(--today-bg); border-color: var(--accent); }
+
+    .day-panel { margin-bottom: 20px; }
+
+    .day-panel-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 8px;
+      padding: 0 2px;
+    }
+
+    .day-panel-head strong { font-size: 14px; }
+    .day-panel-head button {
+      appearance: none;
+      border: 0;
+      background: transparent;
+      color: var(--text-muted);
+      font-family: inherit;
+      font-size: 12px;
+      cursor: pointer;
+      text-decoration: underline;
+    }
+
+    .mini-event {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      width: 100%;
+      text-align: left;
+      font-family: inherit;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 11px;
+      padding: 10px 12px;
+      margin-bottom: 8px;
+      cursor: pointer;
+      color: var(--text);
+    }
+
+    .mini-event:hover { border-color: var(--accent); }
+    .mini-event .mini-title { font-size: 13.5px; font-weight: 700; }
+    .mini-event .mini-meta { font-size: 11.5px; color: var(--text-muted); margin-top: 2px; }
+    .mini-event .type-badge { flex-shrink: 0; }
+
+    .watch-box {
+      background: var(--surface-muted);
+      border: 1px dashed var(--border);
+      border-radius: 14px;
+      padding: 14px 15px;
+      font-size: 12.5px;
+      color: var(--text-muted);
+      line-height: 1.6;
+      margin-bottom: 8px;
+    }
+
+    .watch-box h3 { margin: 0 0 8px; font-size: 13px; color: var(--text); }
+    .watch-box ul { margin: 0; padding-left: 16px; }
+    .watch-box li { margin-bottom: 6px; }
+    .watch-box a { color: var(--accent-text); text-decoration: none; }
+    .watch-box a:hover { text-decoration: underline; }
+    .watch-box .expect { color: var(--event-tx); font-weight: 700; }
+
+    /* ───────── 상세 모달 ───────── */
+    .modal {
+      position: fixed;
+      inset: 0;
+      background: rgba(10, 14, 9, 0.48);
+      display: flex;
+      align-items: flex-end;
+      justify-content: center;
+      padding: 0;
+      z-index: 50;
+    }
+
+    .modal[hidden] { display: none; }
+
+    @media (min-width: 640px) {
+      .modal { align-items: center; padding: 20px; }
+    }
+
+    .modal-card {
+      background: var(--surface);
+      width: 100%;
+      max-width: 520px;
+      max-height: 88vh;
+      overflow-y: auto;
+      border-radius: 18px 18px 0 0;
+      padding: 18px 18px calc(18px + env(safe-area-inset-bottom));
+      border: 1px solid var(--border);
+      box-shadow: 0 12px 40px rgba(0, 0, 0, 0.25);
+    }
+
+    @media (min-width: 640px) { .modal-card { border-radius: 18px; } }
+
+    .modal-top { display: flex; align-items: flex-start; justify-content: space-between; gap: 10px; }
+    .modal-close {
+      appearance: none;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      border-radius: 9px;
+      width: 32px;
+      height: 32px;
+      font-size: 14px;
+      cursor: pointer;
+      flex-shrink: 0;
+    }
+
+    .modal h2 { margin: 10px 0 4px; font-size: 19px; font-weight: 800; line-height: 1.35; letter-spacing: -0.02em; }
+    .modal .sub { font-size: 13px; color: var(--text-muted); }
+
+    .fact-table { margin: 16px 0 0; font-size: 13.5px; }
+    .fact-row { display: flex; gap: 12px; padding: 9px 0; border-top: 1px solid var(--border); }
+    .fact-row dt { width: 66px; flex-shrink: 0; color: var(--text-muted); font-size: 12.5px; padding-top: 1px; }
+    .fact-row dd { margin: 0; flex: 1; line-height: 1.5; word-break: keep-all; overflow-wrap: anywhere; }
+    .fact-row dd small { display: block; color: var(--text-muted); font-size: 11.5px; margin-top: 3px; }
+
+    .modal-note {
+      margin-top: 14px;
+      background: var(--surface-muted);
+      border-radius: 11px;
+      padding: 12px 13px;
+      font-size: 12.5px;
+      color: var(--text-muted);
+      line-height: 1.6;
+    }
+
+    .modal-actions { display: flex; gap: 8px; margin-top: 16px; }
+    .modal-link {
+      flex: 1;
+      text-align: center;
+      text-decoration: none;
+      background: var(--accent);
+      color: #fff;
+      padding: 11px 14px;
+      border-radius: 11px;
+      font-size: 13.5px;
+      font-weight: 700;
+    }
+
+    .modal-source { margin-top: 10px; font-size: 11.5px; color: var(--text-muted); text-align: center; }
+
     footer {
       margin-top: 26px;
       padding-top: 16px;
@@ -292,6 +708,8 @@
 
     footer a { color: var(--accent-text); text-decoration: none; }
     footer a:hover { text-decoration: underline; }
+
+    [hidden] { display: none !important; }
   </style>
 </head>
 <body>
@@ -300,7 +718,7 @@
       <div class="top-row">
         <div class="brand">
           <h1>🪲 식용곤충 뉴스룸</h1>
-          <p>국내 식용곤충 · 곤충산업 · 해외 푸드테크 소식을 모아봐요</p>
+          <p>국내 식용곤충 · 일반곤충 · 곤충산업 · 해외 소식과 곤충 행사 일정</p>
         </div>
         <div class="top-actions">
           <button id="themeBtn" class="icon-btn" type="button" title="다크/라이트 모드" aria-label="다크/라이트 모드 전환">🌗</button>
@@ -308,41 +726,162 @@
         </div>
       </div>
 
-      <div class="controls">
+      <div class="view-tabs" id="viewTabs" role="tablist" aria-label="보기 선택">
+        <button class="view-tab active" data-view="news" type="button" role="tab" aria-selected="true">📰 뉴스</button>
+        <button class="view-tab" data-view="events" type="button" role="tab" aria-selected="false">📅 곤충 행사 캘린더 <span class="pill" id="eventPill">0</span></button>
+      </div>
+
+      <div class="controls" id="newsControls">
         <div class="tabs" id="tabs">
           <button class="tab-btn active" data-cat="전체" type="button">전체</button>
           <button class="tab-btn" data-cat="식용곤충" type="button">식용곤충</button>
+          <button class="tab-btn" data-cat="일반곤충" type="button">일반곤충</button>
           <button class="tab-btn" data-cat="곤충산업·정책" type="button">곤충산업·정책</button>
           <button class="tab-btn" data-cat="해외 동향" type="button">해외 동향</button>
           <button class="tab-btn" data-cat="저장함" type="button">저장함 <span id="savedCount">0</span></button>
         </div>
-        <input id="searchInput" class="search-input" type="search" placeholder="키워드 검색 (예: 밀웜, 고소애, 단백질)" aria-label="기사 검색" />
+        <input id="searchInput" class="search-input" type="search" placeholder="키워드 검색 (예: 밀웜, 장수풍뎅이, 전시)" aria-label="기사 검색" />
       </div>
     </header>
 
-    <div class="status-bar">
-      <span id="countInfo">불러오는 중...</span>
-      <span id="updatedInfo"></span>
-    </div>
+    <!-- 뉴스 -->
+    <section id="newsView" role="tabpanel" aria-label="뉴스">
+      <div class="status-bar">
+        <span id="countInfo">불러오는 중...</span>
+        <span id="updatedInfo"></span>
+      </div>
+      <main class="grid" id="grid" aria-live="polite"></main>
+    </section>
 
-    <main class="grid" id="grid" aria-live="polite"></main>
+    <!-- 행사 캘린더 -->
+    <section id="eventsView" role="tabpanel" aria-label="곤충 행사 캘린더" hidden>
+      <div class="status-bar">
+        <span id="eventsInfo">불러오는 중...</span>
+        <span id="eventsUpdated"></span>
+      </div>
+
+      <div class="section-head">
+        <h2>다가오는 곤충 행사</h2>
+        <span id="upcomingCount"></span>
+      </div>
+      <div class="event-grid" id="upcomingList"></div>
+
+      <div class="calendar-card">
+        <div class="cal-head">
+          <div class="cal-title">
+            <strong id="calTitle">2026년 12월</strong>
+            <span id="calSub"></span>
+          </div>
+          <div class="cal-nav">
+            <button class="cal-btn" id="prevMonth" type="button" aria-label="이전 달">‹</button>
+            <button class="cal-btn wide" id="todayBtn" type="button">오늘</button>
+            <button class="cal-btn" id="nextMonth" type="button" aria-label="다음 달">›</button>
+          </div>
+        </div>
+        <div class="cal-weekdays" aria-hidden="true">
+          <span class="sun">일</span><span>월</span><span>화</span><span>수</span><span>목</span><span>금</span><span class="sat">토</span>
+        </div>
+        <div class="cal-grid" id="calGrid" role="grid" aria-label="월간 곤충 행사 달력"></div>
+        <div class="cal-legend">
+          <span><i class="dot"></i> 행사 있는 날</span>
+          <span><i class="dot today"></i> 오늘</span>
+          <span>날짜를 누르면 그날 행사를 볼 수 있어요</span>
+        </div>
+      </div>
+
+      <div class="day-panel" id="dayPanel" hidden></div>
+
+      <div class="watch-box" id="watchBox" hidden></div>
+    </section>
 
     <footer>
       <span>기사 출처: 구글 뉴스 RSS · 2시간마다 자동 업데이트</span>
+      <span>행사 정보는 주최 기관 공식 안내에서 확인한 일정만 담았습니다</span>
       <span><a href="https://github.com/mealabworm-ton/insect-news" target="_blank" rel="noopener noreferrer">소스 코드 · GitHub</a></span>
     </footer>
+  </div>
+
+  <!-- 행사 상세 -->
+  <div class="modal" id="modal" hidden role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-card">
+      <div class="modal-top">
+        <span class="type-badge" id="modalType">특별전</span>
+        <button class="modal-close" id="modalClose" type="button" aria-label="닫기">✕</button>
+      </div>
+      <h2 id="modalTitle"></h2>
+      <div class="sub" id="modalSub"></div>
+      <dl class="fact-table" id="modalFacts"></dl>
+      <div class="modal-note" id="modalNote"></div>
+      <div class="modal-actions">
+        <a class="modal-link" id="modalLink" href="#" target="_blank" rel="noopener noreferrer">공식 안내 보기</a>
+      </div>
+      <div class="modal-source" id="modalSource"></div>
+    </div>
   </div>
 
   <script>
     const BM_PREFIX = "insect-news:bm:";
     const THEME_KEY = "insect-news:theme";
-    const CATEGORIES = ["식용곤충", "곤충산업·정책", "해외 동향"];
+    const CATEGORIES = ["식용곤충", "일반곤충", "곤충산업·정책", "해외 동향"];
 
     let articles = [];
     let updatedAt = "";
     let activeCategory = "전체";
     let searchQuery = "";
     let loadError = "";
+
+    let events = [];
+    let eventsUpdated = "";
+    let eventsNote = "";
+    let watchlist = [];
+    let eventsError = "";
+
+    let view = "news";
+    let calCursor = startOfMonth(new Date());
+    let selectedDate = "";
+
+    /* ---------- 날짜 유틸 ---------- */
+    function startOfMonth(d) { return new Date(d.getFullYear(), d.getMonth(), 1); }
+    function parseISO(s) {
+      const p = String(s).split("-");
+      return new Date(Number(p[0]), Number(p[1]) - 1, Number(p[2]));
+    }
+    function iso(d) {
+      const m = String(d.getMonth() + 1).padStart(2, "0");
+      const day = String(d.getDate()).padStart(2, "0");
+      return `${d.getFullYear()}-${m}-${day}`;
+    }
+    function todayISO() { return iso(new Date()); }
+    function diffDays(a, b) { return Math.round((b - a) / 86400000); }
+    const WEEK = ["일", "월", "화", "수", "목", "금", "토"];
+
+    function shortDate(d) {
+      return `${d.getMonth() + 1}.${String(d.getDate()).padStart(2, "0")}`;
+    }
+
+    function rangeText(ev) {
+      const s = parseISO(ev.start);
+      const e = parseISO(ev.end);
+      if (ev.start === ev.end) return `${s.getFullYear()}.${shortDate(s)}(${WEEK[s.getDay()]})`;
+      if (s.getFullYear() === e.getFullYear()) {
+        return `${s.getFullYear()}.${shortDate(s)}(${WEEK[s.getDay()]}) ~ ${shortDate(e)}(${WEEK[e.getDay()]})`;
+      }
+      return `${s.getFullYear()}.${shortDate(s)} ~ ${e.getFullYear()}.${shortDate(e)}`;
+    }
+
+    function ddayInfo(ev) {
+      const today = parseISO(todayISO());
+      const s = parseISO(ev.start);
+      const e = parseISO(ev.end);
+      if (today >= s && today <= e) {
+        const left = diffDays(today, e);
+        return { text: left === 0 ? "오늘 마지막 날" : "진행 중", cls: "ongoing" };
+      }
+      const n = diffDays(today, s);
+      if (n === 0) return { text: "오늘 시작", cls: "ongoing" };
+      if (n > 0) return { text: "D-" + n, cls: n <= 7 ? "soon" : "" };
+      return { text: "종료", cls: "" };
+    }
 
     /* ---------- 테마 ---------- */
     function applyTheme(mode) {
@@ -393,17 +932,18 @@
           published_label: art.published_label
         }));
       }
-      render();
+      renderNews();
     }
 
     function badgeClass(cat) {
       if (cat === "식용곤충") return "edible";
+      if (cat === "일반곤충") return "wild";
       if (cat === "곤충산업·정책") return "industry";
       return "global";
     }
 
-    /* ---------- 렌더 ---------- */
-    function render() {
+    /* ---------- 뉴스 렌더 ---------- */
+    function renderNews() {
       const bookmarks = getBookmarks();
       const savedList = Object.values(bookmarks).sort((a, b) => (b.published_ts || 0) - (a.published_ts || 0));
       document.getElementById("savedCount").textContent = savedList.length;
@@ -505,13 +1045,288 @@
       return String(s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
     }
 
+    /* ---------- 행사: 다가오는 목록 ---------- */
+    function upcomingEvents() {
+      const today = parseISO(todayISO());
+      return events
+        .filter(ev => parseISO(ev.end) >= today)
+        .sort((a, b) => {
+          const sa = parseISO(a.start), sb = parseISO(b.start);
+          if (sa - sb !== 0) return sa - sb;
+          return parseISO(a.end) - parseISO(b.end);
+        });
+    }
+
+    function renderUpcoming() {
+      const list = document.getElementById("upcomingList");
+      const items = upcomingEvents();
+      list.innerHTML = "";
+      document.getElementById("upcomingCount").textContent = `진행 중·예정 ${items.length}건`;
+
+      if (items.length === 0) {
+        const empty = document.createElement("div");
+        empty.className = "empty";
+        empty.innerHTML = "<strong>지금은 등록된 행사가 없어요</strong>새 일정이 확인되면 이곳에 올라갑니다.";
+        list.appendChild(empty);
+        return;
+      }
+
+      for (const ev of items) {
+        const card = document.createElement("article");
+        card.className = "event-card";
+        card.setAttribute("data-id", ev.id);
+        card.setAttribute("role", "button");
+        card.setAttribute("tabindex", "0");
+
+        const dd = ddayInfo(ev);
+        const typeCls = ev.type === "페스타" ? "type-badge festa" : "type-badge";
+
+        card.innerHTML = `
+          <div class="event-card-top">
+            <span class="${typeCls}">${escapeHtml(ev.type)}</span>
+            <span class="dday ${dd.cls}">${dd.text}</span>
+          </div>
+          <h3 class="event-title">${escapeHtml(ev.title)}</h3>
+          <div class="event-sub">${escapeHtml(ev.subtitle || "")}</div>
+          <div class="event-facts">
+            <span>📅 <b>${rangeText(ev)}</b></span>
+            <span>📍 ${escapeHtml(ev.place)}</span>
+            <span>🎫 ${escapeHtml(ev.fee)}</span>
+          </div>
+          <div class="event-card-foot">
+            <span>${escapeHtml(ev.region || "")} · ${escapeHtml(ev.source)}</span>
+            <span class="more-btn">자세히</span>
+          </div>
+        `;
+        card.addEventListener("click", () => openModal(ev));
+        card.addEventListener("keydown", (e) => {
+          if (e.key === "Enter" || e.key === " ") { e.preventDefault(); openModal(ev); }
+        });
+        list.appendChild(card);
+      }
+    }
+
+    /* ---------- 행사: 달력 ---------- */
+    function eventsOn(dateISO) {
+      return events.filter(ev => ev.start <= dateISO && dateISO <= ev.end);
+    }
+
+    function renderCalendar() {
+      const y = calCursor.getFullYear();
+      const m = calCursor.getMonth();
+      document.getElementById("calTitle").textContent = `${y}년 ${m + 1}월`;
+
+      const monthEvents = events.filter(ev => {
+        const s = parseISO(ev.start), e = parseISO(ev.end);
+        return s <= new Date(y, m + 1, 0) && e >= new Date(y, m, 1);
+      });
+      document.getElementById("calSub").textContent = monthEvents.length ? `행사 ${monthEvents.length}건` : "";
+
+      const grid = document.getElementById("calGrid");
+      grid.innerHTML = "";
+
+      const firstDay = new Date(y, m, 1);
+      const startOffset = firstDay.getDay();
+      const gridStart = new Date(y, m, 1 - startOffset);
+      const todayStr = todayISO();
+
+      for (let i = 0; i < 42; i++) {
+        const d = new Date(gridStart.getFullYear(), gridStart.getMonth(), gridStart.getDate() + i);
+        const dISO = iso(d);
+        const cellEvents = eventsOn(dISO);
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = "cal-cell";
+        if (d.getMonth() !== m) btn.classList.add("other");
+        if (dISO === todayStr) btn.classList.add("today");
+        if (dISO === selectedDate) btn.classList.add("selected");
+        if (cellEvents.length) btn.classList.add("has-event");
+
+        let dots = "";
+        if (cellEvents.length) {
+          const n = Math.min(cellEvents.length, 3);
+          dots = '<span class="cal-dots">' + "<i></i>".repeat(n) + "</span>";
+        } else {
+          dots = '<span class="cal-dots"></span>';
+        }
+
+        btn.innerHTML = `<span>${d.getDate()}</span>${dots}`;
+        btn.setAttribute("aria-label", `${d.getMonth() + 1}월 ${d.getDate()}일${cellEvents.length ? `, 행사 ${cellEvents.length}건` : ""}`);
+        btn.addEventListener("click", () => {
+          selectedDate = dISO;
+          if (d.getMonth() !== m) calCursor = startOfMonth(d);
+          renderCalendar();
+          renderDayPanel();
+        });
+        grid.appendChild(btn);
+      }
+    }
+
+    function renderDayPanel() {
+      const panel = document.getElementById("dayPanel");
+      if (!selectedDate) {
+        panel.hidden = true;
+        return;
+      }
+      const d = parseISO(selectedDate);
+      const list = eventsOn(selectedDate);
+      panel.hidden = false;
+      panel.innerHTML = `
+        <div class="day-panel-head">
+          <strong>${d.getMonth() + 1}월 ${d.getDate()}일 (${WEEK[d.getDay()]}) 행사 ${list.length}건</strong>
+          <button type="button" id="closeDay">닫기</button>
+        </div>
+      `;
+      document.getElementById("closeDay").addEventListener("click", () => {
+        selectedDate = "";
+        renderCalendar();
+        renderDayPanel();
+      });
+
+      if (!list.length) {
+        const p = document.createElement("div");
+        p.className = "empty";
+        p.style.padding = "22px 16px";
+        p.innerHTML = "<strong>이 날은 등록된 행사가 없어요</strong>달력에서 행사가 있는 날짜(주황색)를 눌러 보세요.";
+        panel.appendChild(p);
+        return;
+      }
+
+      for (const ev of list) {
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = "mini-event";
+        btn.innerHTML = `
+          <span class="type-badge ${ev.type === "페스타" ? "festa" : ""}">${escapeHtml(ev.type)}</span>
+          <span>
+            <span class="mini-title">${escapeHtml(ev.title)}</span>
+            <span class="mini-meta">${escapeHtml(ev.place)} · ${escapeHtml(ev.fee)}</span>
+          </span>
+        `;
+        btn.addEventListener("click", () => openModal(ev));
+        panel.appendChild(btn);
+      }
+    }
+
+    function renderWatchlist() {
+      const box = document.getElementById("watchBox");
+      if (!watchlist.length) { box.hidden = true; return; }
+      box.hidden = false;
+      const items = watchlist.map(w => `
+        <li>
+          <strong>${escapeHtml(w.title)}</strong> — <span class="expect">${escapeHtml(w.expected)}</span><br>
+          ${escapeHtml(w.note)} <a href="${w.link}" target="_blank" rel="noopener noreferrer">공식 안내</a>
+        </li>`).join("");
+      box.innerHTML = `
+        <h3>아직 일정이 발표되지 않은 행사</h3>
+        <ul>${items}</ul>
+        <div style="margin-top:8px">${escapeHtml(eventsNote || "")}</div>
+      `;
+    }
+
+    function renderEvents() {
+      const info = document.getElementById("eventsInfo");
+      if (eventsError) {
+        info.textContent = "행사 정보를 불러오지 못했어요";
+      } else {
+        info.textContent = `확인된 행사 ${events.length}건`;
+      }
+      document.getElementById("eventsUpdated").textContent = eventsUpdated ? `기준일 ${eventsUpdated}` : "";
+      document.getElementById("eventPill").textContent = upcomingEvents().length;
+      renderUpcoming();
+      renderCalendar();
+      renderDayPanel();
+      renderWatchlist();
+    }
+
+    /* ---------- 상세 모달 ---------- */
+    function openModal(ev) {
+      const dd = ddayInfo(ev);
+      document.getElementById("modalType").textContent = ev.type;
+      document.getElementById("modalType").className = ev.type === "페스타" ? "type-badge festa" : "type-badge";
+      document.getElementById("modalTitle").textContent = ev.title;
+      document.getElementById("modalSub").textContent = ev.subtitle || "";
+
+      const facts = [
+        { k: "기간", v: `${rangeText(ev)} <span class="dday ${dd.cls}" style="margin-left:6px">${dd.text}</span>` },
+        { k: "시간", v: escapeHtml(ev.time || "") },
+        { k: "장소", v: `${escapeHtml(ev.place)}${ev.address ? `<small>${escapeHtml(ev.address)}</small>` : ""}` },
+        { k: "요금", v: `${escapeHtml(ev.fee)}${ev.fee_note ? `<small>${escapeHtml(ev.fee_note)}</small>` : ""}` }
+      ];
+      document.getElementById("modalFacts").innerHTML = facts
+        .filter(f => f.v)
+        .map(f => `<div class="fact-row"><dt>${f.k}</dt><dd>${f.v}</dd></div>`)
+        .join("");
+
+      const note = document.getElementById("modalNote");
+      if (ev.note) { note.hidden = false; note.textContent = ev.note; } else { note.hidden = true; }
+
+      document.getElementById("modalLink").href = ev.link;
+      document.getElementById("modalSource").textContent = `출처 · ${ev.source}`;
+
+      document.getElementById("modal").hidden = false;
+      document.body.style.overflow = "hidden";
+      document.getElementById("modalClose").focus();
+    }
+
+    function closeModal() {
+      document.getElementById("modal").hidden = true;
+      document.body.style.overflow = "";
+    }
+
+    document.getElementById("modalClose").addEventListener("click", closeModal);
+    document.getElementById("modal").addEventListener("click", (e) => {
+      if (e.target.id === "modal") closeModal();
+    });
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape" && !document.getElementById("modal").hidden) closeModal();
+    });
+
+    /* ---------- 보기 전환 ---------- */
+    function setView(next, updateHash) {
+      view = next;
+      document.querySelectorAll(".view-tab").forEach(b => {
+        const on = b.dataset.view === next;
+        b.classList.toggle("active", on);
+        b.setAttribute("aria-selected", String(on));
+      });
+      document.getElementById("newsView").hidden = next !== "news";
+      document.getElementById("eventsView").hidden = next !== "events";
+      document.getElementById("newsControls").hidden = next !== "news";
+      if (updateHash !== false) {
+        history.replaceState(null, "", next === "events" ? "#events" : "#news");
+      }
+      if (next === "events" && !events.length && !eventsError) loadEvents();
+    }
+
+    document.getElementById("viewTabs").addEventListener("click", (e) => {
+      const btn = e.target.closest(".view-tab");
+      if (!btn) return;
+      setView(btn.dataset.view);
+    });
+
+    document.getElementById("prevMonth").addEventListener("click", () => {
+      calCursor = new Date(calCursor.getFullYear(), calCursor.getMonth() - 1, 1);
+      renderCalendar();
+    });
+    document.getElementById("nextMonth").addEventListener("click", () => {
+      calCursor = new Date(calCursor.getFullYear(), calCursor.getMonth() + 1, 1);
+      renderCalendar();
+    });
+    document.getElementById("todayBtn").addEventListener("click", () => {
+      calCursor = startOfMonth(new Date());
+      selectedDate = todayISO();
+      renderCalendar();
+      renderDayPanel();
+    });
+
     /* ---------- 데이터 ---------- */
-    function applyData(data) {
+    function applyNews(data) {
       if (!data) return;
       if (Array.isArray(data.articles)) articles = data.articles.filter(a => a && a.title && a.link);
       if (data.updated_at) updatedAt = data.updated_at;
       loadError = "";
-      render();
+      renderNews();
     }
 
     async function loadNews() {
@@ -521,17 +1336,33 @@
       try {
         const res = await fetch(`./data/news.json?t=${Date.now()}`, { cache: "no-store" });
         if (!res.ok) throw new Error("HTTP " + res.status);
-        applyData(await res.json());
+        applyNews(await res.json());
       } catch (e) {
         loadError = String(e && e.message ? e.message : e);
         if (!articles.length) {
           document.getElementById("countInfo").textContent = "불러오기 실패";
         }
-        render();
+        renderNews();
       } finally {
         btn.disabled = false;
         btn.textContent = "↻ 새로고침";
       }
+    }
+
+    async function loadEvents() {
+      try {
+        const res = await fetch(`./data/events.json?t=${Date.now()}`, { cache: "no-store" });
+        if (!res.ok) throw new Error("HTTP " + res.status);
+        const data = await res.json();
+        events = Array.isArray(data.events) ? data.events.filter(e => e && e.title && e.start && e.end) : [];
+        watchlist = Array.isArray(data.watchlist) ? data.watchlist : [];
+        eventsUpdated = data.updated_at || "";
+        eventsNote = data.checked_note || "";
+        eventsError = "";
+      } catch (e) {
+        eventsError = String(e && e.message ? e.message : e);
+      }
+      renderEvents();
     }
 
     /* ---------- 이벤트 ---------- */
@@ -541,23 +1372,31 @@
       document.querySelectorAll(".tab-btn").forEach(b => b.classList.remove("active"));
       btn.classList.add("active");
       activeCategory = btn.dataset.cat;
-      render();
+      renderNews();
     });
 
     document.getElementById("searchInput").addEventListener("input", (e) => {
       searchQuery = e.target.value;
-      render();
+      renderNews();
     });
 
-    document.getElementById("refreshBtn").addEventListener("click", loadNews);
+    document.getElementById("refreshBtn").addEventListener("click", () => {
+      if (view === "events") loadEvents();
+      else loadNews();
+    });
 
     document.addEventListener("visibilitychange", () => {
-      if (document.visibilityState === "visible") loadNews();
+      if (document.visibilityState === "visible") {
+        if (view === "news") loadNews();
+        else loadEvents();
+      }
     });
 
+    /* ---------- 시작 ---------- */
     applyTheme(currentTheme());
-    render();
-    loadNews();
+    renderNews();
+    loadEvents();
+    setView(location.hash === "#events" ? "events" : "news", false);
   </script>
 </body>
 </html>

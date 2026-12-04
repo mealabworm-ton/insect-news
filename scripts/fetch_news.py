@@ -19,7 +19,9 @@ KST = timezone(timedelta(hours=9))
 UA = "Mozilla/5.0 (compatible; InsectNewsBot/1.0; +https://github.com/mealabworm-ton/insect-news)"
 TIMEOUT = 15
 PER_FEED_LIMIT = 40
-TOTAL_LIMIT = 75
+TOTAL_LIMIT = 120
+# 카테고리별로 최소한 이만큼은 남겨 두어, 특정 카테고리가 최신순 정렬에서 밀려나지 않게 한다.
+PER_CATEGORY_LIMIT = 28
 
 BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT_PATH = os.path.join(BASE_DIR, "data", "news.json")
@@ -35,6 +37,18 @@ FEEDS = [
         "category": "곤충산업·정책",
         "url": "https://news.google.com/rss/search?q="
         + urllib.parse.quote("곤충산업 OR 동애등에 OR 곤충 스마트팜 OR 사료용 곤충")
+        + "&hl=ko&gl=KR&ceid=KR:ko",
+    },
+    {
+        "category": "일반곤충",
+        "url": "https://news.google.com/rss/search?q="
+        + urllib.parse.quote("반려곤충 OR 곤충전시 OR 곤충체험 OR 곤충박물관 OR 장수풍뎅이 OR 사슴벌레 OR 나비생태")
+        + "&hl=ko&gl=KR&ceid=KR:ko",
+    },
+    {
+        "category": "일반곤충",
+        "url": "https://news.google.com/rss/search?q="
+        + urllib.parse.quote("곤충 생태 OR 곤충 연구 OR 곤충 전시회 OR 반딧불이 OR 곤충 특별전")
         + "&hl=ko&gl=KR&ceid=KR:ko",
     },
     {
@@ -125,7 +139,24 @@ def build_payload():
             if existing is None or (existing["category"] != "식용곤충" and art["category"] == "식용곤충"):
                 merged[art["id"]] = art
 
-    articles = sorted(merged.values(), key=lambda a: (a["published_ts"], a["id"]), reverse=True)[:TOTAL_LIMIT]
+    ordered = sorted(merged.values(), key=lambda a: (a["published_ts"], a["id"]), reverse=True)
+    # 카테고리별 상한을 먼저 채운 뒤, 남는 자리를 최신순으로 채운다.
+    picked, per_cat = [], {}
+    for art in ordered:
+        if len(picked) >= TOTAL_LIMIT:
+            break
+        cat = art["category"]
+        if per_cat.get(cat, 0) < PER_CATEGORY_LIMIT:
+            picked.append(art)
+            per_cat[cat] = per_cat.get(cat, 0) + 1
+    picked_ids = {a["id"] for a in picked}
+    for art in ordered:
+        if len(picked) >= TOTAL_LIMIT:
+            break
+        if art["id"] not in picked_ids:
+            picked.append(art)
+            picked_ids.add(art["id"])
+    articles = sorted(picked, key=lambda a: (a["published_ts"], a["id"]), reverse=True)
     return {
         "updated_at": datetime.now(KST).strftime("%Y.%m.%d %H:%M"),
         "articles": articles,
