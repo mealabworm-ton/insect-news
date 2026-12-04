@@ -529,8 +529,8 @@
     .cal-cell.other { color: var(--text-muted); opacity: 0.45; }
     .cal-cell.today { background: var(--today-bg); border-color: var(--accent); }
     .cal-cell.selected { outline: 2px solid var(--accent); outline-offset: -1px; }
-    .cal-cell.has-event { background: var(--event-bg); color: var(--event-tx); border-color: transparent; }
-    .cal-cell.has-event.today { background: var(--event-bg); border-color: var(--accent); }
+    .cal-cell.event-start { background: var(--event-bg); color: var(--event-tx); border-color: transparent; }
+    .cal-cell.event-start.today { border-color: var(--accent); }
 
     .cal-dots { display: flex; gap: 3px; align-items: center; min-height: 6px; }
     .cal-dots i { width: 5px; height: 5px; border-radius: 50%; background: var(--event-dot); display: block; }
@@ -549,7 +549,8 @@
 
     .cal-legend span { display: inline-flex; align-items: center; gap: 5px; }
     .cal-legend .dot { width: 8px; height: 8px; border-radius: 3px; background: var(--event-bg); border: 1px solid var(--event-dot); }
-    .cal-legend .dot.today { background: var(--today-bg); border-color: var(--accent); }
+    .cal-legend .dot.small { width: 5px; height: 5px; border-radius: 50%; background: var(--event-dot); border: 0; }
+    .cal-legend .dot.today { background: var(--today-bg); border-color: var(--accent); border-radius: 3px; }
 
     .day-panel { margin-bottom: 20px; }
 
@@ -783,7 +784,8 @@
         </div>
         <div class="cal-grid" id="calGrid" role="grid" aria-label="월간 곤충 행사 달력"></div>
         <div class="cal-legend">
-          <span><i class="dot"></i> 행사 있는 날</span>
+          <span><i class="dot"></i> 행사 시작일</span>
+          <span><i class="dot small"></i> 행사 진행 중</span>
           <span><i class="dot today"></i> 오늘</span>
           <span>날짜를 누르면 그날 행사를 볼 수 있어요</span>
         </div>
@@ -856,7 +858,7 @@
     const WEEK = ["일", "월", "화", "수", "목", "금", "토"];
 
     function shortDate(d) {
-      return `${d.getMonth() + 1}.${String(d.getDate()).padStart(2, "0")}`;
+      return `${String(d.getMonth() + 1).padStart(2, "0")}.${String(d.getDate()).padStart(2, "0")}`;
     }
 
     function rangeText(ev) {
@@ -1051,9 +1053,11 @@
       return events
         .filter(ev => parseISO(ev.end) >= today)
         .sort((a, b) => {
-          const sa = parseISO(a.start), sb = parseISO(b.start);
-          if (sa - sb !== 0) return sa - sb;
-          return parseISO(a.end) - parseISO(b.end);
+          const aOngoing = parseISO(a.start) <= today;
+          const bOngoing = parseISO(b.start) <= today;
+          if (aOngoing !== bOngoing) return aOngoing ? -1 : 1;
+          if (aOngoing) return parseISO(a.end) - parseISO(b.end);
+          return parseISO(a.start) - parseISO(b.start);
         });
     }
 
@@ -1134,6 +1138,7 @@
         const d = new Date(gridStart.getFullYear(), gridStart.getMonth(), gridStart.getDate() + i);
         const dISO = iso(d);
         const cellEvents = eventsOn(dISO);
+        const startsHere = cellEvents.some(ev => ev.start === dISO);
         const btn = document.createElement("button");
         btn.type = "button";
         btn.className = "cal-cell";
@@ -1141,6 +1146,7 @@
         if (dISO === todayStr) btn.classList.add("today");
         if (dISO === selectedDate) btn.classList.add("selected");
         if (cellEvents.length) btn.classList.add("has-event");
+        if (startsHere) btn.classList.add("event-start");
 
         let dots = "";
         if (cellEvents.length) {
@@ -1187,7 +1193,7 @@
         const p = document.createElement("div");
         p.className = "empty";
         p.style.padding = "22px 16px";
-        p.innerHTML = "<strong>이 날은 등록된 행사가 없어요</strong>달력에서 행사가 있는 날짜(주황색)를 눌러 보세요.";
+        p.innerHTML = "<strong>이 날은 등록된 행사가 없어요</strong>달력에서 점이 표시된 날짜를 눌러 보세요.";
         panel.appendChild(p);
         return;
       }
