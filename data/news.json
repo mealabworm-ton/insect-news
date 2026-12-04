@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026.12.05 06:06",
+  "updated_at": "2026.12.05 08:06",
   "articles": [
     {
       "id": "246e49d864505320",
@@ -920,6 +920,16 @@
       "published_label": "2026.10.09"
     },
     {
+      "id": "e1ef9f8dc33537aa",
+      "category": "식용곤충",
+      "title": "[나눔축산, 축산 가치 바로 알리기] 밤꿀·수벌번데기, 영양 가치 주목",
+      "source": "축산경제신문",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5hTmJUemxSUWVvYkNYWlpadVNKM0oxTmFNOVlLdktWcHRRNUw5UmpjVTkyYjRkTnFrY3pvUHYzcWNNMm44V0R3T2dMemlFb21KNE5YeHE3dmJrcHdjdmhrbnpxN0hUaEJpVW1aeE9R0gFyQVVfeXFMTnhhT3EwNXhwa1JiWEtwUEdhamZSM2RCM29IZDAyaC1TZnVRSWRZMDhwdl9QYVdMcTRlTlREUHg0YmxWWDZsemMxMEl2NUlpcEZoMEZTTFRFUlhieVBqQXhaNlBsM0h1em1Ka1lIV3lweTlB?oc=5",
+      "published_ts": 1791442800,
+      "published_label": "2026.10.08",
+      "species": "수벌번데기"
+    },
+    {
       "id": "fccda1f14027cacc",
       "category": "일반곤충",
       "title": "강원도 자연환경연구공원서 17일 '곤충체험'…생물다양성 이해",
@@ -1314,16 +1324,6 @@
       "species": "수벌번데기"
     },
     {
-      "id": "4f6256ba8184806f",
-      "category": "식용곤충",
-      "title": "[애그테크] 버려지던 수벌번데기, 고부가 식품소재로~",
-      "source": "농경과원예",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5PTGR5M0FYN0F4cGpTYmMzZTZqRk1Obld2YW5JcTFtSUZyT292azBNVEo3bVhYSnRqSlBldFlNRV9LblhKUlNTcGxCejdkb2xRalIxdTBkYUVydDZISlpIMVUtRVAxbkRHUHNPdGtB?oc=5",
-      "published_ts": 1776063600,
-      "published_label": "2026.04.13",
-      "species": "수벌번데기"
-    },
-    {
       "id": "bec105ab82198392",
       "category": "식용곤충",
       "title": "‘쌍별’ 독점 파충류 먹이 곤충 시장에 제주 자생 ‘뚱보’ 도전장",
@@ -1334,13 +1334,13 @@
       "species": "쌍별귀뚜라미"
     },
     {
-      "id": "d3f5ea19211976b0",
+      "id": "7cb08a4beca9b64c",
       "category": "식용곤충",
-      "title": "농진청, 사료 곤충 ‘뚱보귀뚜라미’ 실내 사육 적정 조건 확립",
-      "source": "한국영농신문",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5QTmxzajlwTUtzclNmTVlYNzNreGs3Nmt4Y0hJNVFXNHNWMk1JcTRValZQaGFiRE9hZm5TLS1ScFo3akt1S19pM091aTNFRUlleEJ6bWNMRHBPd1BLVmFmQmktNUphd29YaU9xQmdn?oc=5",
-      "published_ts": 1769241600,
-      "published_label": "2026.01.24",
+      "title": "[농진청] 사료 곤충 ‘뚱보귀뚜라미’ 실내 사육",
+      "source": "월간친환경",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1ab3N2YzJiSlpja2RudTJGZ3VNYUlpT3VDNHBjWDBod1hvaDRDb09xcUczNDBJemJsWENiU2NwcGw4aUJQcHM5NmRLQ25mb1RsRUJ4TkJCcDFNUU9SeTdhbThiZENqcjNEaVpmblYtYzZvZw?oc=5",
+      "published_ts": 1769155200,
+      "published_label": "2026.01.23",
       "species": ""
     },
     {
@@ -1384,13 +1384,13 @@
       "species": "쌍별귀뚜라미"
     },
     {
-      "id": "4befda5a5d7c5397",
+      "id": "64cb6d0eacdca7b7",
       "category": "식용곤충",
-      "title": "‘이것’만 있다면 ‘달달한’ 추석 연휴 보낼 수 있어요",
-      "source": "농민신문",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAzY3pfY3JFUFh3TTNYemlsREpuTjcxMFVrbmFsX2NJTUxMLU9RbXpDVEExSE81VjQwbWZ0NlotamVaVGtQUl92S0piZGxiZjA4ZUZtUUV6MGZfUQ?oc=5",
-      "published_ts": 1759561200,
-      "published_label": "2025.10.04",
+      "title": "고단백·고무기질 ‘미래 식량’ 식용곤충",
+      "source": "대한급식신문",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE14ZXcxX25sMFhBOXczYjNfOGQ3b3JsQ2Y3dkV4NjE5N3BUS2YzQ1VVVWh0N1UtQmV3azVxeVB3a056Qk43OWFkd0E0TVZxUXQxN3dFSFVrZzFBY0VVVHpEZ2trSXRaV3lO?oc=5",
+      "published_ts": 1758610800,
+      "published_label": "2025.09.23",
       "species": ""
     },
     {
@@ -1444,13 +1444,13 @@
       "species": "장수풍뎅이유충"
     },
     {
-      "id": "6731c18585858658",
+      "id": "53207012c0d3653e",
       "category": "식용곤충",
-      "title": "반달소프트, 자동화 곤충사육 로봇 개발... 쌍별귀뚜라미 개체 수 감소 문제해결",
-      "source": "한국영농신문",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBISG92cEpXUE04R1RPb3I3R1ZqT080dzJVR0VYQnM3b3gtT0loM2MyTjBlTnBubG5KdVJVQjg2VFBOOUgySjUyTkRkT05JNmVVMGN1blhpMk8zQ1B4cXVfOFlrX3J3MVBjeTgzeGZn?oc=5",
-      "published_ts": 1732089600,
-      "published_label": "2024.11.20",
+      "title": "충북농기원, 덴소바이러스 피해 농가에 쌍별귀뚜라미 보급",
+      "source": "한방통신사",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9MSnlfeGVVa1hiLXlWZkFfNmhLYzhnbExJMUJWdlRPLVluZ1l2YXhreVBjUE9JdWY2S1dVWERNZzNiTmtiU2Jjdk5pbXZkaHh1U1JLbXJKUWExS3M?oc=5",
+      "published_ts": 1744786800,
+      "published_label": "2025.04.16",
       "species": "쌍별귀뚜라미"
     },
     {
@@ -1472,6 +1472,16 @@
       "published_ts": 1728025200,
       "published_label": "2024.10.04",
       "species": "쌍별귀뚜라미"
+    },
+    {
+      "id": "5057d6bac568fb3e",
+      "category": "식용곤충",
+      "title": "경상국립대, ㈜엠씨이에 ‘슈퍼밀웜 기반 폐플라스틱 분해기술’ 이전",
+      "source": "뉴스경남",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9hYWhBSTgwUkN6Xy1RdW45R0tvZmp6eUhkeEJnRXA4SFpvcmhsRzZXel9VdnRxcnR4Q21ZRWJ5bGw1MkpOd09tMnpXVmxaMkI0NERYYkhLWm55Wk9lOWtqcENOUmhxWG9S?oc=5",
+      "published_ts": 1691305200,
+      "published_label": "2023.08.06",
+      "species": "아메리카왕거저리"
     },
     {
       "id": "428cd383b9f0bbd4",
@@ -1502,16 +1512,6 @@
       "published_ts": 1593759600,
       "published_label": "2020.07.03",
       "species": "누에번데기"
-    },
-    {
-      "id": "8848c9ac09e0bb6d",
-      "category": "식용곤충",
-      "title": "‘고소애’보다도 큰 ‘아메리카왕거저리’, 책자로 소개",
-      "source": "대한급식신문",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5zMVo3YVJBbnJQc3FUMi02WEFhdWNXVllOMTVfNXc4TjVjTXVKWGZMVlZBWnFDMTM0YTdQMkFtSjhUV0paSnhUMktwUi1YWTJFdEhYQ1drakg2X0VzaHFwTm5QOXl5eEtzcUE?oc=5",
-      "published_ts": 1592809200,
-      "published_label": "2020.06.22",
-      "species": "아메리카왕거저리"
     }
   ]
 }
