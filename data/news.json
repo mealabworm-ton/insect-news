@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026.12.04 09:06",
+  "updated_at": "2026.12.04 11:06",
   "articles": [
     {
       "id": "22ea70774ca8fe87",
@@ -83,13 +83,13 @@
       "published_label": "2026.11.10"
     },
     {
-      "id": "aefc08e52a35da8a",
+      "id": "0ebac4625c1b300c",
       "category": "곤충산업·정책",
-      "title": "국내 곤충산업 591억 원 규모로 성장…사료용 '동애등에' 65.3% 증가",
-      "source": "한국방송뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5wSzV5aVZMdlk5OWRWa0k1UzlPQlFvek8wNjZNSWx2bGVmektVRkdFXzFISTJHOUhLOFRSNGppZS02TzNNcndlX2ZDZVlhSXFadWt6b01vMWhSWVJiT3c?oc=5",
-      "published_ts": 1794234586,
-      "published_label": "2026.11.09"
+      "title": "국내 곤충산업 시장규모 590억원대 돌파⋯ ‘동애등에’ 성장 견인",
+      "source": "브릿지경제",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB1N1BSYjlMTWl0VHNGdTJyT1dkU2xMM3JlQldaMENwUTMwYTBtNWNDWWJvdUVCQTMyRmlSd0szRTZKd3lKSGxTdHRkbk52a2hRMTI1MUVwaw?oc=5",
+      "published_ts": 1794297600,
+      "published_label": "2026.11.10"
     },
     {
       "id": "e4d7a57f12b720df",
@@ -308,6 +308,15 @@
       "published_label": "2026.10.29"
     },
     {
+      "id": "8ceb817aeeaac51c",
+      "category": "식용곤충",
+      "title": "여주시 '밀웜나라' 전국 최초 식용곤충 '생산농가 HACCP' 인증 획득",
+      "source": "경인신문",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB2cklBUjlGM1pOQU5Qa1JTaXBzVXlDMFhwWkdFT3FfeDVxaEk1b2NnNHFBcGxMWHdBdnh4M3VBYXZGanhzV3k1V3pVNU9fTUVyMnF2LTFTTGVYWk1VbkVLS0l5MHJ0WGs?oc=5",
+      "published_ts": 1793257200,
+      "published_label": "2026.10.29"
+    },
+    {
       "id": "df0e98debb006c14",
       "category": "식용곤충",
       "title": "동아보건대, 식용곤충으로 미래 먹거리 산업 알린다",
@@ -362,33 +371,6 @@
       "published_label": "2026.09.23"
     },
     {
-      "id": "adcb6ebb616c7e56",
-      "category": "곤충산업·정책",
-      "title": "귀뚜라미 키워 수출?...취업 대신 ‘곤충 스마트팜’ 택한 청년 CEO",
-      "source": "매일경제",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1JQjhoZW1NYmJZblJnLVlub05VQ0VLelhnLVA2S1owLUlVMjVIb0FfSktsYXBfUTJBb2dOVG9NZ1RNandwOWtVQklTUkxKYklrZXc?oc=5",
-      "published_ts": 1790060400,
-      "published_label": "2026.09.22"
-    },
-    {
-      "id": "f628adf3d4636866",
-      "category": "식용곤충",
-      "title": "한미양행 ‘고소애가수분해물’, 국내 식용곤충 소재 최초 ‘근력 유지’ 기능성 인정",
-      "source": "한국식품의약신문",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE41Y2NId1l2R0RMdUVxd3F1TXpEYlloenJ3Zmp1VUd0UDdzblZVNGF2dkVHWmdTVVZReTNJV2ludkQyMDZMcmljOEJvMm94cE5CQmM1WlFRQU1MRkU1VDFKYkREdTk3SjA?oc=5",
-      "published_ts": 1789974000,
-      "published_label": "2026.09.21"
-    },
-    {
-      "id": "aa3bf4da0f24ffb4",
-      "category": "식용곤충",
-      "title": "\"나이 들수록 떨어지는 근력\"… 식용곤충 고소애로 잡는다",
-      "source": "식약일보",
-      "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTFBQZW5QZnRKa1VVRWl6dEthQ1djalR2SENZOEotWG1ZRDlfanl5ZU11M1hRNkttVG1RQzJNa0VuMTU?oc=5",
-      "published_ts": 1789974000,
-      "published_label": "2026.09.21"
-    },
-    {
       "id": "a8e9b00ce1bb47fc",
       "category": "식용곤충",
       "title": "식용곤충 ‘고소애’, 근력 유지 기능성 인정…이르면 연내 건기식 출시",
@@ -416,15 +398,6 @@
       "published_label": "2026.09.21"
     },
     {
-      "id": "dc93afa16dcf1d61",
-      "category": "식용곤충",
-      "title": "R] 식용곤충 대량 생산 첫발..춘천에 거점 단지 준공",
-      "source": "안동MBC",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5veDF4aWNweWRwX0VkLVJYd2VncUFxRk9pcjM3SHNoSDVUUHBxV2c0WllNU1RHdWZpNGlSa2Q2WkNPMXQxel91SVl4RXpVY0w3S0hrY0xvOFFlVkVSTFpXOG9kLWtJMDJV?oc=5",
-      "published_ts": 1789431449,
-      "published_label": "2026.09.15"
-    },
-    {
       "id": "b733817dfc0befab",
       "category": "식용곤충",
       "title": "“식용곤충 연간 1000ｔ생산”…국내 1호 곤충산업 거점단지 춘천에 들어서",
@@ -450,6 +423,24 @@
       "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBGd3lSNXQtdFpNRUhzWlZacUcwUHc0clE2RnVCNC1xT3M2NWY2S0VLOFBfbHd1dVVvd2tsRXZpangwTDhja05fcjhmc01uaW1RWVpfU2VNUVNwOHZ3bWfSAWNBVV95cUxPRzhLWjlNUVZFc0NlSGN2Z1Jfd01mTGxJSFVYaDIxX2pxSkZCN2NGdjI1Yi1ndXdodDJQY2VmTERNT081elJCdlpvd2hvLTZXZEhQRFdlTEF4S2IxUVVmczl6WkU?oc=5",
       "published_ts": 1788850800,
       "published_label": "2026.09.08"
+    },
+    {
+      "id": "71f82cd477266936",
+      "category": "식용곤충",
+      "title": "식용곤충 대량 생산 첫발.. 춘천에 거점 단지 준공 > 뉴스데스크",
+      "source": "MBC 강원영동",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9BeEZ4UVdLM3VOQUtVSE1KcjdJb1pkdHpCcGplX1RoY2JlTmYxcXdyX0Y5YS1lQzM3bElVcjk0Q2pzVWNIWWppS1I5TQ?oc=5",
+      "published_ts": 1788850800,
+      "published_label": "2026.09.08"
+    },
+    {
+      "id": "ec177f3f2e49c336",
+      "category": "식용곤충",
+      "title": "춘천 ‘스마트 팩토리팜’ 국내 첫 식용곤충 안전 인증",
+      "source": "강원도민일보",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5Fa3ZLZFJVTHVnQkp2ejhDVEN0bjljeDQwc2E5cmVfQnk1Y1ZBWUpXM2wyNTVKZnFjUnVuY0s3S21BMWV0RGF2XzJqdUlOa1dNdVZqRlJMa1pKUVRqUFlJb0RWOHVKUW8?oc=5",
+      "published_ts": 1788764400,
+      "published_label": "2026.09.07"
     },
     {
       "id": "26e20f7a7d3a5b15",
@@ -675,6 +666,15 @@
       "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9USFhZZUpTaWswZWpfbm5NRlVuMHlCU3YxTnNvcmhQWUJaTkQ5STkzYk1vTWl6RXd4UzdMRGxLV0JoWTJpdkRCNkx3V0lmNUlfc2hLdFlrcGVzUk5FWEJn?oc=5",
       "published_ts": 1731484800,
       "published_label": "2024.11.13"
+    },
+    {
+      "id": "c5818e9808103a4d",
+      "category": "곤충산업·정책",
+      "title": "‘사료용 곤충’ 미래 밝힐 아이디어 한자리에",
+      "source": "푸드아이콘",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBqdzNNQ3FHbGZxTFlFU2x2eGt4U0VlZXlWODdNWmdIbkhaczNjMDA0eGdQbTdydm9kaks4M3dHa0hOa3Z5M01wcWc1Umd6NW1QcWRuVkZaWjZPSjJWdmRoSUJtUUJZc3djNl8xdw?oc=5",
+      "published_ts": 1729753200,
+      "published_label": "2024.10.24"
     }
   ]
 }
