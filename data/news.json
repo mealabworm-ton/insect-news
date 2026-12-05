@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026.12.06 04:06",
+  "updated_at": "2026.12.06 06:06",
   "articles": [
     {
       "id": "018d5526c2cf4fa1",
@@ -39,15 +39,6 @@
       "published_label": "2026.12.02"
     },
     {
-      "id": "85d0e0bd9923d6fe",
-      "category": "곤충산업·정책",
-      "title": "국내 곤충산업 591억원 규모로 성장…'동애등에' 판매 65% 증가",
-      "source": "경북신문",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA3aHY2a1E2ZmpnamFaTnM4SkJib0g1M0pnaEVWc3pYZXFXa041c09XOHo2bllGVXRicDl2WHdhcURMenhhMUliN3MwYUQ5MFN6RHRkYjZGSFJJUQ?oc=5",
-      "published_ts": 1796201608,
-      "published_label": "2026.12.02"
-    },
-    {
       "id": "5139183f8437cd0a",
       "category": "일반곤충",
       "title": "시흥 곤충전시체험관 벅스리움, 관상어 무료 분양 및 초대형 절지류 전시",
@@ -55,6 +46,15 @@
       "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBhZ2VmcFBZeGlHMHBlbDIwSC1GaG1oN1RSS0xjY1dldUFydmJNeFE4enNDeHJSNlZwWjFNYjRlMGctY1ln?oc=5",
       "published_ts": 1795708260,
       "published_label": "2026.11.27"
+    },
+    {
+      "id": "db94662b8528db44",
+      "category": "일반곤충",
+      "title": "시흥시 곤충전시체험관 '벅스리움'서 28일 '관상어 소비촉진 행사' 열려",
+      "source": "누리일보",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9aZEdHTHhYOUczbWNDN1NKcHZTQXcxekc5RlZFTlJ4N2NZWVViYTJzcWQyTGF0NzQzSHZQQ3puMFQ4RV9zT3RFSl9Pb1ZFMnM2R09GZDdhUmxCYTRBQzN2WC1kamw?oc=5",
+      "published_ts": 1795680000,
+      "published_label": "2026.11.26"
     },
     {
       "id": "4fa627989340f4df",
@@ -365,15 +365,6 @@
       "published_label": "2026.11.10"
     },
     {
-      "id": "aefc08e52a35da8a",
-      "category": "곤충산업·정책",
-      "title": "국내 곤충산업 591억 원 규모로 성장…사료용 '동애등에' 65.3% 증가",
-      "source": "한국방송뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5wSzV5aVZMdlk5OWRWa0k1UzlPQlFvek8wNjZNSWx2bGVmektVRkdFXzFISTJHOUhLOFRSNGppZS02TzNNcndlX2ZDZVlhSXFadWt6b01vMWhSWVJiT3c?oc=5",
-      "published_ts": 1794234586,
-      "published_label": "2026.11.09"
-    },
-    {
       "id": "12dd618fd312edf3",
       "category": "곤충산업·정책",
       "title": "농식품부, 국내 곤충산업 591억 원 규모로 지속 성장··· 사료용 곤충산업 '65.3% 증가' 견인",
@@ -447,11 +438,11 @@
       "species": ""
     },
     {
-      "id": "b05d2bfe344aa9a9",
+      "id": "adf2f117cfeb6d41",
       "category": "곤충산업·정책",
       "title": "곤충산업, 591억 규모로 성장…사료용 분야 65.3%↑",
-      "source": "뉴시스",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBTRDV5MWx4RnBicWozR1hDVTFHTFQ3ZEdyWXV4Z0xYZ0lqSFhCREtJVEx1U25VMmFrbEhUaTZWV0ZmOFBrYmVCNjRPNnhzZEFzQWpBMzdYSVZvRV9rb2VPNdIBeEFVX3lxTE5TZ0tMblJrS2dyM0ltQjR1NlRSRWc2aFRSNWRDN1FrREhXZEZYSk1Rb0JWZ2NzbFpuVTZVeEM3LTRNNDVFX0lUeW5yZU9qMkVoUGdXb3R4Y29rZFd6bVJXVFdrSE5RbkhzcC1UTWFLdFVYM2FtbkI4WQ?oc=5",
+      "source": "파이낸셜뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0xWHhmVXlYa0RseUhZTGFIRDVDSk9mWVZPWmlOREs2ZWRJemxsSWFoclR2Z0J1T0otQnNXdVBGa0R2THNJZnVGQnFCb3V5anRmVkx3c2tpQldvZw?oc=5",
       "published_ts": 1794211200,
       "published_label": "2026.11.09"
     },
@@ -470,6 +461,15 @@
       "title": "591억 원으로 커진 곤충산업…식용·사료용이 62%",
       "source": "데이터뉴스",
       "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1PRjk2OUY5WWxhV3J4blFWX3VNeDg2N3BQSDdTX2I0QXJTYU94WTdDVFBuTkluQldUNElJVUF4WjZ4cXNkM2pfaUJTMElST2lVb3lWUlFFVjVldldWRHB2ZlhNYTQ?oc=5",
+      "published_ts": 1794211200,
+      "published_label": "2026.11.09"
+    },
+    {
+      "id": "6f65ad2367a5a11f",
+      "category": "곤충산업·정책",
+      "title": "국내 곤충산업 591억원 규모로 성장…동애등에 판매 65% 증가",
+      "source": "연합뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBmVExnRllZcjh2TkFmcTdqd2pZVVdJdVNZZGZadXZ4dkJzSGVKbTNNSXpBLTdmUW9wZkxuSnM5N09rM1N0cW96aUNOdzJZWXVYak41SWlveHRTSEXSAWBBVV95cUxQejZobWpBMzZiaGl3WGhvR1p5UGhzZU9fbDVKM2wtQTU4TFlLaFFMNTRsZ2pIMkxNemIydUR5TVRlSmh4RHZkbVM4T3JLMDhlM1Zhcmw5aEpFNTNGZGF1MDQ?oc=5",
       "published_ts": 1794211200,
       "published_label": "2026.11.09"
     },
@@ -583,6 +583,15 @@
       "published_label": "2026.11.09"
     },
     {
+      "id": "3532f2418eb5c7d5",
+      "category": "곤충산업·정책",
+      "title": "K-곤충산업 매출 17% 껑충… ‘그린바이오’ 지원 가속",
+      "source": "아시아투데이",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5GcW5fR1I0TmVvQnBFV3ZKQV8zZFBkWUw5STlHMnMxM1FQU0JDaFdMbEdGRGZtY2JnVkVjZVFGREx3MGN6ZnF3dmVBNVNtWjg4cWxxdVVLMk1Pa0pmdnM2TmU0UVdIM2g1R2pieVJB?oc=5",
+      "published_ts": 1794211200,
+      "published_label": "2026.11.09"
+    },
+    {
       "id": "192896a30c512b55",
       "category": "식용곤충",
       "title": "“근력 유지 돕는 고소애부터 사료용 곤충까지”…미래 자원으로 떠오른 곤충",
@@ -687,16 +696,6 @@
       "species": "갈색거저리"
     },
     {
-      "id": "8cf6684dabbbeb80",
-      "category": "식용곤충",
-      "title": "여주 곤충농가 ‘밀웜나라’, 전국 첫 식용곤충 생산농가 HACCP 인증",
-      "source": "문화일보",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1IamNGSm1NWWJLUC1hajg3TFdKOE5qd2tjTWYtNnljaUtTbFVmOTN2cnE3TWM0NHV5U0kyN3JNVHVsazIyY0VjRnNEbVk0WXFD?oc=5",
-      "published_ts": 1793343600,
-      "published_label": "2026.10.30",
-      "species": "갈색거저리"
-    },
-    {
       "id": "3aff8fc43e240b47",
       "category": "일반곤충",
       "title": "자연수정벌, 청송사과축제서 뒤영벌 체험·화분매개곤충 전시 운영",
@@ -731,6 +730,16 @@
       "title": "​‘식용곤충 사육도 해썹’…여주 밀웜나라, 전국 최초 생산단계 안전인증",
       "source": "경기신문",
       "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE4yMW9vUnRmcnlRLTZEZjBHUGxhMmloUFdzeWZVWXBuRnAxTDZWX0I0WGFiM1MyQ2p0UTJqWlRmSi1WMTlISXVWN2MxdGtrd0F6SXZVS21aYkhFRGZBNXFhQ1lR?oc=5",
+      "published_ts": 1793257200,
+      "published_label": "2026.10.29",
+      "species": "갈색거저리"
+    },
+    {
+      "id": "244b4c1fd76a14dd",
+      "category": "식용곤충",
+      "title": "전남광주통합특별시농업기술원, 고소애·콩 단백질로 대체육 함박스테이크 개발",
+      "source": "순천독립신문",
+      "link": "https://news.google.com/rss/articles/CBMi7gNBVV95cUxPTEJZMjdtSm00OUNLcUZkVmFSTDF1OEh1TU53Y3hTTW9qZFphM3JGNWtkZXVDdm9JLXdIelAyZXpYTmxWTW5zVzM2LUd1X1dzdENwenFYa24wbW5ad1Q0VzlwQzZhWU5lRHVBc2MzNXhMa1BlMXMzYzFjNDZEaHpPb0I2b1l4NVBQLWNrbHpWNFFoWGZfYUNYZFVRVFEtazR2dVN5VXdKRjBsa21KU1c4aTVwNXBWVEM4Mm5BcWRwMm9KTURNNVp2WGVzUms3VllzZm1FT2tZdkZ3V1JHVENubFVJTUhsLVlMUm1rU05xOHh6M1ZJTWRwU1AxMEJWd3pOdlYtVnVhdnZRNFZzQ3VaNUptZDd0cXBUTzNyUTNKRk9md211LXJTV0I5bjhVTzJvM2lOLWJZeU9ITjdnQWx6TE5ybGZ3YmRYRkpjZmxHSHBjRG80Q0VMTGQta2szenY2YzA2MjYwdWtVRGt5WHJWWnJjTlc1VFQ4Z013aUh0OTExSVBWeXNmVU5NUUhFRE9PNGpnaTJabk91SEJQWHctd01mTzhBcWJzUVBvRngtNmFzeE5jVDdxQ3pfeGtycTZoRWpVd3RWODNiZDF2YlhrOXlQenZyNkF5R1Y4VXdKQmNPbTVxSkVaX2FTNk5ldw?oc=5",
       "published_ts": 1793257200,
       "published_label": "2026.10.29",
       "species": "갈색거저리"
@@ -851,15 +860,6 @@
       "title": "축사 악취 줄이고 곤충 체험 넓힌다…여주시, 농업기술 현장 점검",
       "source": "팔당유역신문",
       "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9Kb2Zyd3JzeTVoLVU0RlBRT214dWpEdk5LT2h4Y3dhOE9ZWGE2SjM1UEw3M21lUDkyUF81b2hhR1ZoVEJoNFJOTVpQWlM1d1pUYzFLTk5XWE84eVpwVm14cDl5Z0Z0bzRGTzBr?oc=5",
-      "published_ts": 1792652400,
-      "published_label": "2026.10.22"
-    },
-    {
-      "id": "37cf4e5d55374d4b",
-      "category": "일반곤충",
-      "title": "여주시, 축산악취 저감·곤충체험 시범사업 확산 모색",
-      "source": "뉴스웍스",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE05VDZyWEhGX1FnZU1LdnFNUi1oOE9URndsQldjR2NEdW5GUnlXMlQ2MW1BNGliT3FJUnRvQW1QSEs5TkJyTlpnZERqRzlvRXNKd18zVW41amVRdDZCaTdoa2RoUGM2YUJna1d5Q2pic9IBc0FVX3lxTE9ubk1zaXNpclJTRjBXVXRaMndTalJ3NWEzTzF1OV83aHdPeDNJbnhIbU5ZU0pZajVvYVdYZjZzLTlrLWtHeHBxMXBxcG9XZmFYOGdVQ1ZySXk3WmVJc2JCaTUwSWVBalJvU3Y2QVV3ZjMzOTg?oc=5",
       "published_ts": 1792652400,
       "published_label": "2026.10.22"
     },
@@ -1078,6 +1078,16 @@
       "published_ts": 1789196400,
       "published_label": "2026.09.12",
       "species": "수벌번데기"
+    },
+    {
+      "id": "21499d266077ce59",
+      "category": "식용곤충",
+      "title": "곤충 단백질 소재 대량생산 시대 개막…‘곤충 산업 거점단지’ 1호 조성",
+      "source": "식품음료신문",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9UQ0ViMFVNcXFjWE56LW04cDFqNHlBZ1YwVmpMamlxWmNEbUk5UENXWWhDRG55OVpSN2hyYlU0VmJhUnR1Y0VrTnZTbFBUcTlFQ291bDc4QzR1bzlrYlNwQTROdzY4XzAyQkc0YVZxVQ?oc=5",
+      "published_ts": 1789110000,
+      "published_label": "2026.09.11",
+      "species": ""
     },
     {
       "id": "a75ef367ca99217e",
@@ -1362,16 +1372,6 @@
       "published_ts": 1768896000,
       "published_label": "2026.01.20",
       "species": "쌍별귀뚜라미"
-    },
-    {
-      "id": "6848a3a22bd474ee",
-      "category": "식용곤충",
-      "title": "농진청, 토종 '뚱보귀뚜라미' 상용화 속도…파충류 먹이용 쏠림 해소",
-      "source": "뉴시스",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE84NHg0SGwwa2pMdTJIZzE2Si1kOFUxUjZWTm9ybnZ0NkEySEt4andTaDhjanRzQmNxbVR3MWowMzB4WjNOdDVta0dmaVRRZ3RianJ1OEJYcEstbi1UM1FXZdIBeEFVX3lxTE5iQVE0Y2FNaVJBSUJ0MS1tOHNwR1hfak1YVl9WMGVBM1NRbmxKYmt4Wm0xMHBGMThhZi1zMnhycTdkU3loMWV5SHFXUEhEVkExTzQ2T2dISmQ0NlVmb25IaTNHQUl6ZXdjLU5lNkkzODdXRXVMTGx6OQ?oc=5",
-      "published_ts": 1768896000,
-      "published_label": "2026.01.20",
-      "species": ""
     },
     {
       "id": "40491dc5329ecc43",
