@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026.12.06 00:06",
+  "updated_at": "2026.12.06 02:06",
   "articles": [
     {
       "id": "018d5526c2cf4fa1",
@@ -365,15 +365,6 @@
       "published_label": "2026.11.10"
     },
     {
-      "id": "aefc08e52a35da8a",
-      "category": "곤충산업·정책",
-      "title": "국내 곤충산업 591억 원 규모로 성장…사료용 '동애등에' 65.3% 증가",
-      "source": "한국방송뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5wSzV5aVZMdlk5OWRWa0k1UzlPQlFvek8wNjZNSWx2bGVmektVRkdFXzFISTJHOUhLOFRSNGppZS02TzNNcndlX2ZDZVlhSXFadWt6b01vMWhSWVJiT3c?oc=5",
-      "published_ts": 1794234586,
-      "published_label": "2026.11.09"
-    },
-    {
       "id": "12dd618fd312edf3",
       "category": "곤충산업·정책",
       "title": "농식품부, 국내 곤충산업 591억 원 규모로 지속 성장··· 사료용 곤충산업 '65.3% 증가' 견인",
@@ -579,6 +570,15 @@
       "title": "생선 사료 원료로 뜬 ‘동애등에’…판매액 65.3% 뛰었다",
       "source": "뉴스후플러스",
       "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBDZTMyd3Mzbkdpb0h1VHR5S0EwakpPVU9nTUF3djFTOGFxcG5qMWRydWVDanVwTVd4cnFRX2oxWHl2WFJ3WFVSSzRNRUVzLUY1amtTNDBqUzl3WXZ2SExxdENxX3NMVTNxOUZTNmRR?oc=5",
+      "published_ts": 1794211200,
+      "published_label": "2026.11.09"
+    },
+    {
+      "id": "3532f2418eb5c7d5",
+      "category": "곤충산업·정책",
+      "title": "K-곤충산업 매출 17% 껑충… ‘그린바이오’ 지원 가속",
+      "source": "아시아투데이",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5GcW5fR1I0TmVvQnBFV3ZKQV8zZFBkWUw5STlHMnMxM1FQU0JDaFdMbEdGRGZtY2JnVkVjZVFGREx3MGN6ZnF3dmVBNVNtWjg4cWxxdVVLMk1Pa0pmdnM2TmU0UVdIM2g1R2pieVJB?oc=5",
       "published_ts": 1794211200,
       "published_label": "2026.11.09"
     },
@@ -939,6 +939,16 @@
       "published_label": "2026.10.06"
     },
     {
+      "id": "d00eb6524a6f61c1",
+      "category": "식용곤충",
+      "title": "[전문가의 눈] ‘개미사건’과 식용곤충산업",
+      "source": "농민신문",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4tZjhLcHlYTjhVbWZhXzhoaXR1MllZa1RJekw0MmVGLWJ2M0FtZGMxcXVycWtTQjVuclBtenRKOXQzakdJSFVlUnVMRmNYMWZReDlmV205dnBrQQ?oc=5",
+      "published_ts": 1791270000,
+      "published_label": "2026.10.06",
+      "species": ""
+    },
+    {
       "id": "ba9b14170d67a459",
       "category": "일반곤충",
       "title": "강원특별자치도 자연환경연구공원, 17일 곤충체험 행사 개최",
@@ -1068,16 +1078,6 @@
       "published_ts": 1789196400,
       "published_label": "2026.09.12",
       "species": "수벌번데기"
-    },
-    {
-      "id": "21499d266077ce59",
-      "category": "식용곤충",
-      "title": "곤충 단백질 소재 대량생산 시대 개막…‘곤충 산업 거점단지’ 1호 조성",
-      "source": "식품음료신문",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9UQ0ViMFVNcXFjWE56LW04cDFqNHlBZ1YwVmpMamlxWmNEbUk5UENXWWhDRG55OVpSN2hyYlU0VmJhUnR1Y0VrTnZTbFBUcTlFQ291bDc4QzR1bzlrYlNwQTROdzY4XzAyQkc0YVZxVQ?oc=5",
-      "published_ts": 1789110000,
-      "published_label": "2026.09.11",
-      "species": ""
     },
     {
       "id": "a75ef367ca99217e",
