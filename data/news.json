@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026.12.05 12:06",
+  "updated_at": "2026.12.05 14:07",
   "articles": [
     {
       "id": "bb7bc5b7422bb971",
@@ -214,16 +214,6 @@
       "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB0WTFaZzl6eFlBeUN4UXBaWmg3Z3ZhNU9fUnVibjhhTlZKTnY2emhwVlJKRzVhcWZBdmFDV2J1a3IzeDhMT1B3T3RVZTY2UWxjaDg1RnhQTUsyM3NWdW1CRUIzNUZYUEdhcC1TUEJ3?oc=5",
       "published_ts": 1794556800,
       "published_label": "2026.11.13"
-    },
-    {
-      "id": "a90d74485946df56",
-      "category": "식용곤충",
-      "title": "산·학·연·관 협력 '곤충 단백질' 기능성 소재 발굴·제품화·수출 잇는다",
-      "source": "메가충청뉴스",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA3aUx5UV9aWmdLLUtZUjlodDlZTUxwN0djOWFnNkNnczR4djVpWHdrQWE2OWxKbVNtaVVxU0VxLWZGLWFyTUZMekR4QzhmVHNVV3RYUURMaVJHZG1weVZIT1NVUVlHQTBwblVodw?oc=5",
-      "published_ts": 1794539340,
-      "published_label": "2026.11.13",
-      "species": ""
     },
     {
       "id": "b95a140d84c9957f",
@@ -855,16 +845,6 @@
       "published_label": "2026.10.22"
     },
     {
-      "id": "df0e98debb006c14",
-      "category": "식용곤충",
-      "title": "동아보건대, 식용곤충으로 미래 먹거리 산업 알린다",
-      "source": "호남교육신문",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1uLVZ4TEl3WnpHNEN5MEdJMEoxRVdBY0dkUmNObzZvQ2hnY3JYbUlIWjRfOHRBMGpiNF9xRko3Qng5dHoyME9FLS10RG5OLTB0eks4MkhuU2RkbFJVbkQ1ZEtHbl91cmllLUxjVA?oc=5",
-      "published_ts": 1792566000,
-      "published_label": "2026.10.21",
-      "species": ""
-    },
-    {
       "id": "6dfcf892be4e957e",
       "category": "일반곤충",
       "title": "두점박이사슴벌레 암컷 주택가서 발견",
@@ -1020,13 +1000,13 @@
       "published_label": "2026.09.28"
     },
     {
-      "id": "53ddc23f393c064b",
+      "id": "f53f1840e11a72a6",
       "category": "식용곤충",
-      "title": "한미양행, 식용곤충 첫 ‘근력 유지’ 건기식 원료 상용화…‘MQX9’로 시장 공략",
-      "source": "푸드아이콘",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8zazNZN1J3WW44OXpVMWtwbl8tX0pZZVhGOVpxcVVCZXpzMGNkcFN1QXVZT2VuNzY3bEI0ZnVDVURhYnFackY1THN3eGtPM3dURnRmWmtlRVFfN1MzLUwxZ1pvWU1tNDljUElFVA?oc=5",
-      "published_ts": 1789974000,
-      "published_label": "2026.09.21",
+      "title": "곤충으로 건강 챙긴다…식용곤충산업 성장 '시동'",
+      "source": "MTN 머니투데이방송",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFByWjNrQUVWZkVjamVzb3RtaEl1V1haZ01aak1BcUpEWkU4R3llb3ozanlsX2IyNzVBT2FNNUNLQzhlcFhKdF8yaVlINlctcTZQVklzMUNoVUFNRWdQ?oc=5",
+      "published_ts": 1790060400,
+      "published_label": "2026.09.22",
       "species": ""
     },
     {
@@ -1118,16 +1098,6 @@
       "species": ""
     },
     {
-      "id": "71f82cd477266936",
-      "category": "식용곤충",
-      "title": "식용곤충 대량 생산 첫발.. 춘천에 거점 단지 준공 > 뉴스데스크",
-      "source": "MBC 강원영동",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9BeEZ4UVdLM3VOQUtVSE1KcjdJb1pkdHpCcGplX1RoY2JlTmYxcXdyX0Y5YS1lQzM3bElVcjk0Q2pzVWNIWWppS1I5TQ?oc=5",
-      "published_ts": 1788850800,
-      "published_label": "2026.09.08",
-      "species": ""
-    },
-    {
       "id": "0fa6cec87b24532e",
       "category": "해외 동향",
       "title": "Case report: long-term clinical remission of food-responsive enteropathy in a dog fed a yellow mealworm-based diet",
@@ -1191,6 +1161,16 @@
       "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBKdnQzQ1FBaHdEb1YxQ01ZVzRvSHBtT0czWTV4YzJZNVR6VFJVbm5aTDdIWnFwSnR0czhvcllXRzZqTHd3OFE2a2VBRTF1d1UtWmlyZ1ZVRkxRYVY4QTJzbjFCZUs?oc=5",
       "published_ts": 1783926000,
       "published_label": "2026.07.13",
+      "species": ""
+    },
+    {
+      "id": "32a84353336d900c",
+      "category": "식용곤충",
+      "title": "식용곤충도 농장부터 해썹 관리…정부 첫 생산단계 인증",
+      "source": "전자신문",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1DM0lPdFlocmFOeTJhZWVjLU4ydUF4a011dlNSLVUweUlsMEZsSjVKZUVvTEpYS1JRMFpMRTU1aWw4eEFIWHE5VnZ4Mjlwdw?oc=5",
+      "published_ts": 1782716400,
+      "published_label": "2026.06.29",
       "species": ""
     },
     {
@@ -1384,6 +1364,16 @@
       "species": "쌍별귀뚜라미"
     },
     {
+      "id": "64cb6d0eacdca7b7",
+      "category": "식용곤충",
+      "title": "고단백·고무기질 ‘미래 식량’ 식용곤충",
+      "source": "대한급식신문",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE14ZXcxX25sMFhBOXczYjNfOGQ3b3JsQ2Y3dkV4NjE5N3BUS2YzQ1VVVWh0N1UtQmV3azVxeVB3a056Qk43OWFkd0E0TVZxUXQxN3dFSFVrZzFBY0VVVHpEZ2trSXRaV3lO?oc=5",
+      "published_ts": 1758610800,
+      "published_label": "2025.09.23",
+      "species": ""
+    },
+    {
       "id": "14dad21fc4590c4f",
       "category": "식용곤충",
       "title": "[녹색] 농촌진흥청, 한약재 '백강잠' 국산화 기술 기반 구축",
@@ -1422,6 +1412,16 @@
       "published_ts": 1757919600,
       "published_label": "2025.09.15",
       "species": "백강잠"
+    },
+    {
+      "id": "eaffef4664ce490a",
+      "category": "식용곤충",
+      "title": "[팩트체크] 개미는 못 먹는다고?…식용 허용되는 곤충은",
+      "source": "연합뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5ZWl9TU0JmN3RldklET01TdUhCcTJzbWdJYldXZ0ZtbHg1YlYzeXdNekozdVRXOWh6Z19MTjVjTWJhUV9XVklMbzV2VzViZzF2WFRvdTVDYlpyZVU?oc=5",
+      "published_ts": 1753686000,
+      "published_label": "2025.07.28",
+      "species": ""
     },
     {
       "id": "547fb3bdc2c92baa",
