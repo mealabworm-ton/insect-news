@@ -1,6 +1,15 @@
 {
-  "updated_at": "2026.12.05 10:06",
+  "updated_at": "2026.12.05 12:06",
   "articles": [
+    {
+      "id": "bb7bc5b7422bb971",
+      "category": "일반곤충",
+      "title": "8cm 왕사슴벌레가 무려 1억…‘돈 벌레’로 키우려면?",
+      "source": "JTBC",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBXeXRqWU00QmM0VUhqcEJVc0xKb3JvS29KR0g2dVlVZVpoZF9fUFF5WjNSbVZJSXFQdV9LRlZBb0dQbFI4aWFoQlpBdUdJVjVPVG9qUQ?oc=5",
+      "published_ts": 1796415090,
+      "published_label": "2026.12.05"
+    },
     {
       "id": "246e49d864505320",
       "category": "식용곤충",
@@ -1002,15 +1011,6 @@
       "published_label": "2026.09.28"
     },
     {
-      "id": "66f61ef9aa1825ea",
-      "category": "일반곤충",
-      "title": "영월 한반도습지 살아난다…넓적사슴벌레 200마리 방사",
-      "source": "프레시안",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5wZ1VaUG80TjVwYzZwd3pUYXh3eVlMcTRPRm1kS2NCS0FKQlM1dmRLRlhMc2lIYzlVYW51UXZXVUFWM0FnWEpPdGptZlFxeVlEbXo4VzBER2VoUk81RmppQzEzYWNwelQ2eWFz?oc=5",
-      "published_ts": 1790578800,
-      "published_label": "2026.09.28"
-    },
-    {
       "id": "3d468d1986ae6f54",
       "category": "해외 동향",
       "title": "How insect protein scale-up is reducing costs and carbon as feed adoption grows",
@@ -1384,16 +1384,6 @@
       "species": "쌍별귀뚜라미"
     },
     {
-      "id": "64cb6d0eacdca7b7",
-      "category": "식용곤충",
-      "title": "고단백·고무기질 ‘미래 식량’ 식용곤충",
-      "source": "대한급식신문",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE14ZXcxX25sMFhBOXczYjNfOGQ3b3JsQ2Y3dkV4NjE5N3BUS2YzQ1VVVWh0N1UtQmV3azVxeVB3a056Qk43OWFkd0E0TVZxUXQxN3dFSFVrZzFBY0VVVHpEZ2trSXRaV3lO?oc=5",
-      "published_ts": 1758610800,
-      "published_label": "2025.09.23",
-      "species": ""
-    },
-    {
       "id": "14dad21fc4590c4f",
       "category": "식용곤충",
       "title": "[녹색] 농촌진흥청, 한약재 '백강잠' 국산화 기술 기반 구축",
@@ -1442,6 +1432,16 @@
       "published_ts": 1745564400,
       "published_label": "2025.04.25",
       "species": "장수풍뎅이유충"
+    },
+    {
+      "id": "7b59532fd26405fe",
+      "category": "식용곤충",
+      "title": "충북농기원, 덴소바이러스 피해 농가에 쌍별귀뚜라미 보급:중수청일보",
+      "source": "중수청일보",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBWckpaY1pVaEF5QmJpVm5SX0xTQmdoTDAzME5oR0xSV2E1eWNFYTd3UVdWMnQ4bzFqWXlQZm1BYUp0bGUwcTFWUNIBZEFVX3lxTFBFcWlXR0oyc0ltS1dDa2tBV080NmgzZW5ZOUItb0ZBVHRzYXZaYTc5bktoUVIxcGtGQ1VuUldoTTk2NGdLUGlhWDlJc2FNUzktTTJucXkzcXBxblVuV0hVUGRsdEU?oc=5",
+      "published_ts": 1744786800,
+      "published_label": "2025.04.16",
+      "species": "쌍별귀뚜라미"
     },
     {
       "id": "53207012c0d3653e",
