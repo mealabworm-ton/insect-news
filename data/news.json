@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026.12.05 22:06",
+  "updated_at": "2026.12.06 00:06",
   "articles": [
     {
       "id": "018d5526c2cf4fa1",
@@ -57,21 +57,12 @@
       "published_label": "2026.11.27"
     },
     {
-      "id": "488bb4561f4009f2",
-      "category": "일반곤충",
-      "title": "시흥시 곤충전시체험관 ‘벅스리움’서 28일 ‘관상어 소비촉진 행사’ 열려",
-      "source": "ibs뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9rVUVVSWZMM0pwVnd5MkVHSDRTUWx4c05FamRZRERKdDVBanhING9YZ3dMVTlxMTRJUUZaUlN4NW5QbWZabjVoQw?oc=5",
-      "published_ts": 1795680060,
-      "published_label": "2026.11.26"
-    },
-    {
-      "id": "db94662b8528db44",
+      "id": "4fa627989340f4df",
       "category": "일반곤충",
       "title": "시흥시 곤충전시체험관 '벅스리움'서 28일 '관상어 소비촉진 행사' 열려",
-      "source": "누리일보",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9aZEdHTHhYOUczbWNDN1NKcHZTQXcxekc5RlZFTlJ4N2NZWVViYTJzcWQyTGF0NzQzSHZQQ3puMFQ4RV9zT3RFSl9Pb1ZFMnM2R09GZDdhUmxCYTRBQzN2WC1kamw?oc=5",
-      "published_ts": 1795680000,
+      "source": "뉴스파노라마",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBZa213MXlWbG0xMHFiYjhicTd1dFU4N3BMUlFoN01JREQ1d04zLUgwUnZUZmN4UVktV185MDlIV0RieHZMM0pGWmhhYjBabmd5M0ViWEtuRDFUQjUyanRIcmdZaXRaNDFLRldrN1RCWQ?oc=5",
+      "published_ts": 1795650092,
       "published_label": "2026.11.26"
     },
     {
@@ -184,15 +175,6 @@
       "published_ts": 1794729600,
       "published_label": "2026.11.15",
       "species": ""
-    },
-    {
-      "id": "3e229d3a3483471b",
-      "category": "해외 동향",
-      "title": "Deep Learning Identifies Mealworm Peptide That Combats Both Gram-Positive and Gram-Negative Bacteria",
-      "source": "Bioengineer.org",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOeTNfZU5qRVF3clg4T3dlY3I0SFkzU1U5dVM4UXEzdHRVQXozSF9NZF96dGFVRkpUekx0Q25QcEt0QXBwNktFakRsZ3FmVW9FdVM3REZqbUZ0cV91Unk4SnlueHZSYnhRUDZZZDJUS0ktV0ZrQWV6aFVNM2laYVFWRG9VbHVDNU1GYjhLaWt1ZnBLNVZSU1ZjUE5rTS0yQUtueGxQbVlSR2xKZGNTS2J6clFTSWVpbHQ4Snl5X3NSSVBVcjg?oc=5",
-      "published_ts": 1794566724,
-      "published_label": "2026.11.13"
     },
     {
       "id": "cb13a9f6a5f86485",
@@ -1002,6 +984,15 @@
       "published_label": "2026.09.30"
     },
     {
+      "id": "51f92db595773506",
+      "category": "일반곤충",
+      "title": "“넓적 사슴벌레야, 청정 영월서 행복해~” 곤충도 방사한다..살아있는 생물학습도감 되찾기[함영훈의 멋·맛·쉼]",
+      "source": "헤럴드경제",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBmVzFZdVZaeThDUkYyZWtqSU51TXpUTFNVajZZVUF1QnR1SF9UNk1TdGlkSFA1dmJ4NGJJOGpJeDBITTlXNnlHQWRJZHJ4dnNOczF5RUpB?oc=5",
+      "published_ts": 1790665200,
+      "published_label": "2026.09.29"
+    },
+    {
       "id": "d8c854749beda125",
       "category": "해외 동향",
       "title": "Innovafeed, Protix link insect protein scale to lower carbon footprint",
@@ -1172,6 +1163,15 @@
       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNOWY1LTNTZHo4Z1hnaEI1Tm5lM0dwYlpqUmxVLThKdHlDYUhvQ3pKMDk2bS1POFAzb29NZWVTSkpDcm1mc1I4TEtyYUp4Y2UtMEppcDlIN010M01xVjJRd2NsU3h1cTlrcG5mOVdhaEV4OTFSYmZOU0dkaXNuM2Jtd3ZqWFNwenFOSUlqOEhKR2FKQUphREdNWEtudjNQWVBGUUNXRGRmODZzdGRiejR5STk5eHR3dDgyZXc?oc=5",
       "published_ts": 1787295600,
       "published_label": "2026.08.21"
+    },
+    {
+      "id": "bf48b0140641c2d2",
+      "category": "해외 동향",
+      "title": "New Research Launched on Safety of Edible Insects and Other Novel Foods",
+      "source": "International Atomic Energy Agency",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSUpfN3BfOHBwX2FxYXJYTWJDNWRjSHZsNnlHNzRvSTJiWDVLZjFEaTVCTm9JdEVzaC14NWg5SHVMZ2o4eTlqY181a0hPTkU3TTZLWlB6V1hLYlRHS05EUnBuZDhZNUhwNm0yR1dhXzZkdHJmRElfLW9OaXlHdUhGd3dwSVA1SEdlRkRIM1VNTFA0T1FET25pRjJaLVRCZXp3bmJzaWJDX2tJNEk?oc=5",
+      "published_ts": 1787122800,
+      "published_label": "2026.08.19"
     },
     {
       "id": "cb824551c40dcf29",
