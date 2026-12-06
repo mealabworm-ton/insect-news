@@ -1,24 +1,15 @@
 {
-  "updated_at": "2026.12.06 22:06",
+  "updated_at": "2026.12.07 00:06",
   "articles": [
     {
-      "id": "418d58daef96830b",
+      "id": "6c6413ef72fdfd67",
       "category": "식용곤충",
-      "title": "차세대 사료 원료로 뜨는 곤충…건기식 소재로 영토 넓힌다",
+      "title": "\"이걸 어떻게 먹어?\" 손사래 쳤는데…600억 대박 난 곳",
       "source": "한국경제",
       "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5rR0FnQmFaVkN6eFU3eG0tNG5zRWJkMDNrcHRnZjNwVDZIYzlRODN3b0hSVkNISmpHcm8yQXp5LVYwUWVJRmhJWENYUjdUMVJyRXF5VXBEZUI5QQ?oc=5",
-      "published_ts": 1796546181,
+      "published_ts": 1796567580,
       "published_label": "2026.12.06",
       "species": ""
-    },
-    {
-      "id": "da39b00936b54903",
-      "category": "일반곤충",
-      "title": "무심코 지나쳤던 산속 비탈길…삽으로 파내자 놀라운 광경 펼쳐졌다 (사진)",
-      "source": "위키트리",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE50R29CTTJnTXI0UkxackhJeF9TMFltYVhWcGR3a2FnSjN6S012d0hJdkdic2xqckJ0cWNSUWMtLVFZdHkwa2ZxWm5zbk5FVjdibnpZZDhR?oc=5",
-      "published_ts": 1796475600,
-      "published_label": "2026.12.05"
     },
     {
       "id": "54c8764c7cf6cf73",
@@ -981,6 +972,15 @@
       "title": "강원특별자치도 자연환경연구공원, 17일 곤충체험 행사 개최",
       "source": "강원일보",
       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9oaTdvakxIQkQycVBmNC1MekNNQmRwRENBWWNyaW5xRjhoNE0tNG1DQTQwX0VaMEkxODRnelFrdkV5MUdXZjJZTVpWWFYyeHROWFlLY2dqUFFqTnc?oc=5",
+      "published_ts": 1791270000,
+      "published_label": "2026.10.06"
+    },
+    {
+      "id": "3cc7c6191778b8d2",
+      "category": "일반곤충",
+      "title": "강원도 자연환경연구공원서 17일 곤충체험 행사",
+      "source": "G1방송",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4zeTBiQkdZbWFIUGJMZmdhQ0pVU1I0RlY2TmZaazlEdk9wYl9ZV0QySWZsVkJmZVZwUGFmQ2pzMEtkMU1kRWpRcl8wR21ubFBNNExaUnI1UmZ1X1BrbjNkdVI3SFA?oc=5",
       "published_ts": 1791270000,
       "published_label": "2026.10.06"
     },
