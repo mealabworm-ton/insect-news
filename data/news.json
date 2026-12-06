@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026.12.07 04:06",
+  "updated_at": "2026.12.07 06:07",
   "articles": [
     {
       "id": "52c0b9814650ac5d",
@@ -10,6 +10,15 @@
       "published_ts": 1796546181,
       "published_label": "2026.12.06",
       "species": ""
+    },
+    {
+      "id": "da39b00936b54903",
+      "category": "일반곤충",
+      "title": "무심코 지나쳤던 산속 비탈길…삽으로 파내자 놀라운 광경 펼쳐졌다 (사진)",
+      "source": "위키트리",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE50R29CTTJnTXI0UkxackhJeF9TMFltYVhWcGR3a2FnSjN6S012d0hJdkdic2xqckJ0cWNSUWMtLVFZdHkwa2ZxWm5zbk5FVjdibnpZZDhR?oc=5",
+      "published_ts": 1796475600,
+      "published_label": "2026.12.05"
     },
     {
       "id": "54c8764c7cf6cf73",
@@ -365,6 +374,15 @@
       "published_label": "2026.11.10"
     },
     {
+      "id": "49669666ad27cabf",
+      "category": "곤충산업·정책",
+      "title": "[농담] 곤충은 돈이 되는데, 농가는 왜 줄어들까",
+      "source": "머니투데이",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE00eWNEdlhnTlZVTUtVLThGRGFQZnF3Nmx5SW5USlNBb01Xdy1oZW1jRDJaQ2VTNlhOaUxYVDl3UTVlWm9XZDlKeXRiYnVWbHdRQ0VsYnQ3dHBGSTR1MU1hbGZIVjg0VFdlZlFj0gFwQVVfeXFMUFpuZ0JjYVhCRlFIU18xMlVIUVhUMTZJb2lzWUF2UFBwTHJMZjlJVmxZYkw3WS1YdGtGSE45MjZlMGtmT1VQeTQ2aUlWOE1HRDBwM3k4bkpMNEcxSVB5NEotQUNGMU1sQmZDaVJiUWlXNw?oc=5",
+      "published_ts": 1794297600,
+      "published_label": "2026.11.10"
+    },
+    {
       "id": "2b29b76376fee971",
       "category": "곤충산업·정책",
       "title": "국내 곤충산업 591억 원 규모로 성장…업체당 평균 매출도 증가",
@@ -424,15 +442,6 @@
       "title": "국내 곤충산업 591억원으로 11.8% 성장…사료용 동애등에가 견인",
       "source": "푸드아이콘",
       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1aRWFsYWpmY3BGS2hoZUZYM1pybkJFM09ielphVTVPNXNyZW9VUFlRYy1BMjlkLUNWYWs4T0ZTRlFyY3hWNFJWcmxSeU5ickVMdEZjMXBkaFJzdXltRjlETmh3UG9EMzFSbkt3RQ?oc=5",
-      "published_ts": 1794211200,
-      "published_label": "2026.11.09"
-    },
-    {
-      "id": "c7995ae0f2b96e2f",
-      "category": "곤충산업·정책",
-      "title": "어분값 뛰자 동애등에 떴다…국내 곤충산업 591억 돌파",
-      "source": "부산파이낸셜뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE11WjNMY1d1bmRLblZVRU00VlU1dVFTSXFDVEpyWTdLYU9aNjIyMGhpamZVZks4YnZ6SHQ1elF1UlNERFhZOG04V01JbzJFWmNRaE0wdFdGM1RBMnVY?oc=5",
       "published_ts": 1794211200,
       "published_label": "2026.11.09"
     },
@@ -872,15 +881,6 @@
       "published_label": "2026.10.22"
     },
     {
-      "id": "37cf4e5d55374d4b",
-      "category": "일반곤충",
-      "title": "여주시, 축산악취 저감·곤충체험 시범사업 확산 모색",
-      "source": "뉴스웍스",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE05VDZyWEhGX1FnZU1LdnFNUi1oOE9URndsQldjR2NEdW5GUnlXMlQ2MW1BNGliT3FJUnRvQW1QSEs5TkJyTlpnZERqRzlvRXNKd18zVW41amVRdDZCaTdoa2RoUGM2YUJna1d5Q2pic9IBc0FVX3lxTE9ubk1zaXNpclJTRjBXVXRaMndTalJ3NWEzTzF1OV83aHdPeDNJbnhIbU5ZU0pZajVvYVdYZjZzLTlrLWtHeHBxMXBxcG9XZmFYOGdVQ1ZySXk3WmVJc2JCaTUwSWVBalJvU3Y2QVV3ZjMzOTg?oc=5",
-      "published_ts": 1792652400,
-      "published_label": "2026.10.22"
-    },
-    {
       "id": "df0e98debb006c14",
       "category": "식용곤충",
       "title": "동아보건대, 식용곤충으로 미래 먹거리 산업 알린다",
@@ -1194,16 +1194,6 @@
       "species": ""
     },
     {
-      "id": "32a84353336d900c",
-      "category": "식용곤충",
-      "title": "식용곤충도 농장부터 해썹 관리…정부 첫 생산단계 인증",
-      "source": "전자신문",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1DM0lPdFlocmFOeTJhZWVjLU4ydUF4a011dlNSLVUweUlsMEZsSjVKZUVvTEpYS1JRMFpMRTU1aWw4eEFIWHE5VnZ4Mjlwdw?oc=5",
-      "published_ts": 1782716400,
-      "published_label": "2026.06.29",
-      "species": ""
-    },
-    {
       "id": "16eac9241d017808",
       "category": "식용곤충",
       "title": "미래 식량은 소고기 대신에 곤충? 메뚜기 과자, 귀뚜라미 초콜릿, 풀무치 햄버거 먹을 수 있대요",
@@ -1372,6 +1362,16 @@
       "published_ts": 1768896000,
       "published_label": "2026.01.20",
       "species": "쌍별귀뚜라미"
+    },
+    {
+      "id": "6848a3a22bd474ee",
+      "category": "식용곤충",
+      "title": "농진청, 토종 '뚱보귀뚜라미' 상용화 속도…파충류 먹이용 쏠림 해소",
+      "source": "뉴시스",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE84NHg0SGwwa2pMdTJIZzE2Si1kOFUxUjZWTm9ybnZ0NkEySEt4andTaDhjanRzQmNxbVR3MWowMzB4WjNOdDVta0dmaVRRZ3RianJ1OEJYcEstbi1UM1FXZdIBeEFVX3lxTE5iQVE0Y2FNaVJBSUJ0MS1tOHNwR1hfak1YVl9WMGVBM1NRbmxKYmt4Wm0xMHBGMThhZi1zMnhycTdkU3loMWV5SHFXUEhEVkExTzQ2T2dISmQ0NlVmb25IaTNHQUl6ZXdjLU5lNkkzODdXRXVMTGx6OQ?oc=5",
+      "published_ts": 1768896000,
+      "published_label": "2026.01.20",
+      "species": ""
     },
     {
       "id": "40491dc5329ecc43",
