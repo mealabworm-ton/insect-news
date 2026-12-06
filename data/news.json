@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026.12.06 18:06",
+  "updated_at": "2026.12.06 20:06",
   "articles": [
     {
       "id": "418d58daef96830b",
@@ -207,16 +207,6 @@
       "species": ""
     },
     {
-      "id": "b95a140d84c9957f",
-      "category": "식용곤충",
-      "title": "'곤충 단백질' 산업화 촉진 방안 모색",
-      "source": "보건신문",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1SRlRUdmtnOFlRa21xZ0lZU0lMUDNnajYycXJZTWgtOUFjN09RVy11TjlCSEVuWXdhbjZNaVZzSmxvdV8tYXMzSm1OZi00YmdlTm0xWnRTQ0dOeEJ1OWZOdWU0WQ?oc=5",
-      "published_ts": 1794556800,
-      "published_label": "2026.11.13",
-      "species": ""
-    },
-    {
       "id": "48c3924518c8d5af",
       "category": "식용곤충",
       "title": "곤충 산업 5년간 42.8% 신장 590억 규모…식용 곤충 시장 34% 차지",
@@ -246,6 +236,16 @@
       "species": ""
     },
     {
+      "id": "b95a140d84c9957f",
+      "category": "식용곤충",
+      "title": "'곤충 단백질' 산업화 촉진 방안 모색",
+      "source": "보건신문",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFAxSG1JVnBvcjVKVVl6S2xCOXNrVldDeFJOcWhTNkdjT1pTX1RsakVIdTd5eVJXVE1rQWtrV3NGdVdZZjZXOS1nYUhmcVJVTGdJVVlYZ2Vad0M3QjRHWnNqZ3FfYw?oc=5",
+      "published_ts": 1794533460,
+      "published_label": "2026.11.13",
+      "species": ""
+    },
+    {
       "id": "dd5534c9acd1f9ae",
       "category": "식용곤충",
       "title": "곤충 단백질, 환자용 식품 소재로…농진청, 제품화·수출 기반 구축",
@@ -265,22 +265,22 @@
       "published_label": "2026.11.12"
     },
     {
-      "id": "a746824569b55e4b",
-      "category": "식용곤충",
-      "title": "[FI 창간9주년특집ⅢㅣK-푸드, 성장의 내실을 묻다] 식용곤충을 기능성 원료로…한미양행, ‘고객 맞춤형 건기식’으로 수출 확장",
-      "source": "푸드아이콘",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBiZWFYdXZuZ2t5WGxNQV94S2drYWJRc1lvR2ZPVjliRnBiOGdiblQxM3NKRWZZMzFEZk85bjl4d0w5YjVsaUw5RXdNQS1mSU55emREbzlxeEFGcUxySXRfS0c4RFhJclhrVWNKag?oc=5",
-      "published_ts": 1794470400,
-      "published_label": "2026.11.12",
-      "species": ""
-    },
-    {
       "id": "7a8db99b6bcb742f",
       "category": "식용곤충",
       "title": "농진청, ‘곤충 단백질’로 특수의료용도식품 시장 공략",
       "source": "농축유통신문",
       "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1BWE5Iemc4SGZWTzlYMjcxNHhHNGFaS2d2N2xZSnpkU1IzVnNmWmRmb2p0NmJaZVVFMkJZT0stY01LZkpmM2EySGYyVk54SFE4OUNJTEp6V1VZWldwQ3lkWU0wUzQwbnRMYWc?oc=5",
       "published_ts": 1794470400,
+      "published_label": "2026.11.12",
+      "species": ""
+    },
+    {
+      "id": "a746824569b55e4b",
+      "category": "식용곤충",
+      "title": "[FI 창간9주년특집ⅢㅣK-푸드, 성장의 내실을 묻다] 식용곤충을 기능성 원료로…한미양행, ‘고객 맞춤형 건기식’으로 수출 확장",
+      "source": "푸드아이콘",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBiZWFYdXZuZ2t5WGxNQV94S2drYWJRc1lvR2ZPVjliRnBiOGdiblQxM3NKRWZZMzFEZk85bjl4d0w5YjVsaUw5RXdNQS1mSU55emREbzlxeEFGcUxySXRfS0c4RFhJclhrVWNKag?oc=5",
+      "published_ts": 1794466380,
       "published_label": "2026.11.12",
       "species": ""
     },
@@ -745,6 +745,16 @@
       "species": "갈색거저리"
     },
     {
+      "id": "244b4c1fd76a14dd",
+      "category": "식용곤충",
+      "title": "전남광주통합특별시농업기술원, 고소애·콩 단백질로 대체육 함박스테이크 개발",
+      "source": "순천독립신문",
+      "link": "https://news.google.com/rss/articles/CBMi7gNBVV95cUxPTEJZMjdtSm00OUNLcUZkVmFSTDF1OEh1TU53Y3hTTW9qZFphM3JGNWtkZXVDdm9JLXdIelAyZXpYTmxWTW5zVzM2LUd1X1dzdENwenFYa24wbW5ad1Q0VzlwQzZhWU5lRHVBc2MzNXhMa1BlMXMzYzFjNDZEaHpPb0I2b1l4NVBQLWNrbHpWNFFoWGZfYUNYZFVRVFEtazR2dVN5VXdKRjBsa21KU1c4aTVwNXBWVEM4Mm5BcWRwMm9KTURNNVp2WGVzUms3VllzZm1FT2tZdkZ3V1JHVENubFVJTUhsLVlMUm1rU05xOHh6M1ZJTWRwU1AxMEJWd3pOdlYtVnVhdnZRNFZzQ3VaNUptZDd0cXBUTzNyUTNKRk9md211LXJTV0I5bjhVTzJvM2lOLWJZeU9ITjdnQWx6TE5ybGZ3YmRYRkpjZmxHSHBjRG80Q0VMTGQta2szenY2YzA2MjYwdWtVRGt5WHJWWnJjTlc1VFQ4Z013aUh0OTExSVBWeXNmVU5NUUhFRE9PNGpnaTJabk91SEJQWHctd01mTzhBcWJzUVBvRngtNmFzeE5jVDdxQ3pfeGtycTZoRWpVd3RWODNiZDF2YlhrOXlQenZyNkF5R1Y4VXdKQmNPbTVxSkVaX2FTNk5ldw?oc=5",
+      "published_ts": 1793257200,
+      "published_label": "2026.10.29",
+      "species": "갈색거저리"
+    },
+    {
       "id": "9cd9a95e3402c757",
       "category": "해외 동향",
       "title": "Volare completes insect protein production facility",
@@ -948,16 +958,6 @@
       "species": "수벌번데기"
     },
     {
-      "id": "0e2e46ba04879fc6",
-      "category": "식용곤충",
-      "title": "눈썰미 아닌 AI 눈으로… 밀웜 성장 ㎜단위 관리",
-      "source": "조선일보",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOVHpyVVYxNF9IYXo4TXFPaFJsajFoV0UwdHpaQ3VfQ19xTk9VOGxnQ1JGRndHUDdsc1c3TGpGa2diWng3aDRtYWRfMWJmeEFHX2xtajM1YTEtWUhVMC1LOUs4OHZfQ0tnYWlYVXJpVTlBd1dQejJfcFBOUVRrWW5ueU9ySQ?oc=5",
-      "published_ts": 1791356400,
-      "published_label": "2026.10.07",
-      "species": "갈색거저리"
-    },
-    {
       "id": "fccda1f14027cacc",
       "category": "일반곤충",
       "title": "강원도 자연환경연구공원서 17일 '곤충체험'…생물다양성 이해",
@@ -1117,16 +1117,6 @@
       "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE4wVHhBZTJNSkQxU2hOMS1xUHhsODVnU3pGX2czNGZRUV9qZExhd3FPN3RTRFpsNmN1ZjBJOHNMSlB1bkNKOUk3eGNQc3JUQlpBdHNqYlFoUWRxeFJMYndCVktlaXhYeHJmS2ZEOUk0YUszNnlfaW85NXNn?oc=5",
       "published_ts": 1789023600,
       "published_label": "2026.09.10"
-    },
-    {
-      "id": "b733817dfc0befab",
-      "category": "식용곤충",
-      "title": "“식용곤충 연간 1000ｔ생산”…국내 1호 곤충산업 거점단지 춘천에 들어서",
-      "source": "농민신문",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE93RTRSc0psd0FNakxYMGNBZVA4TmExUmxyVG5kYjJrVFRSc3JwN3pySjBRb1l0c0lmU2tDTmYxM3pMbi1wQm9EUldEaDdiSDJfVmxKelliQmNoQQ?oc=5",
-      "published_ts": 1788937200,
-      "published_label": "2026.09.09",
-      "species": ""
     },
     {
       "id": "71f82cd477266936",
@@ -1361,6 +1351,16 @@
       "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1ab3N2YzJiSlpja2RudTJGZ3VNYUlpT3VDNHBjWDBod1hvaDRDb09xcUczNDBJemJsWENiU2NwcGw4aUJQcHM5NmRLQ25mb1RsRUJ4TkJCcDFNUU9SeTdhbThiZENqcjNEaVpmblYtYzZvZw?oc=5",
       "published_ts": 1769155200,
       "published_label": "2026.01.23",
+      "species": ""
+    },
+    {
+      "id": "fdcf05167fbebc36",
+      "category": "식용곤충",
+      "title": "농진청, 뚱보귀뚜라미 발굴…파충류 먹이 귀뚜라미 편중 완화 추진",
+      "source": "네이트",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBjb2ZmNnJrZTRhLWNKU3I1NEV2b1lZc1NmUnZQUDNSQWQxNGNmaERBcjljQ1F6cElXUlJ6VGZUQ1BMWEw2R0hZblBNS20ycTdDQWNV?oc=5",
+      "published_ts": 1768896000,
+      "published_label": "2026.01.20",
       "species": ""
     },
     {
