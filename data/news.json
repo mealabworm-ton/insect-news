@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026.12.06 08:07",
+  "updated_at": "2026.12.06 10:06",
   "articles": [
     {
       "id": "018d5526c2cf4fa1",
@@ -1454,16 +1454,6 @@
       "species": "쌍별귀뚜라미"
     },
     {
-      "id": "dfc6546b3015e871",
-      "category": "식용곤충",
-      "title": "가을의 전객, 메뚜기가 사라졌습니다",
-      "source": "OhmyNews",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5mMmh1dmp3UGRBRFM0V3JZTFd3d21Qb1E1V0dGOHp0UDdyelZRYzRQTWd1UmdEbmdGWDdxaXN3X0FUYWYxU3pHQjlEb3JyazRCUXl4d1VDRUVLOWpVekUyTFNfaGNvbzc5R1piRVpzWWdQYjlYSkFZ?oc=5",
-      "published_ts": 1728543600,
-      "published_label": "2024.10.10",
-      "species": "메뚜기"
-    },
-    {
       "id": "5f209e738df48949",
       "category": "식용곤충",
       "title": "㈜239바이오, 식용곤충 쌍별귀뚜라미를 대중음식 파스타와 떡갈비 소재로 탄생시켜",
@@ -1512,6 +1502,16 @@
       "published_ts": 1593759600,
       "published_label": "2020.07.03",
       "species": "누에번데기"
+    },
+    {
+      "id": "a1fb16cd991bf32b",
+      "category": "식용곤충",
+      "title": "“벼메뚜기, 자연과 비슷한 환경서 튼실하게 키워 인기 만점”",
+      "source": "농민신문",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBESElGSmVWcElmd3U2dU9qNGs2SUpEZktkakJrNklNZ19VeGNMVGQ2Y3JMNGN5VFBDRHFFY1dEVGZuM1RZQjNkOXdEbFRlakVObEhwSXNwNjFldw?oc=5",
+      "published_ts": 1591858800,
+      "published_label": "2020.06.11",
+      "species": "메뚜기"
     }
   ]
 }
