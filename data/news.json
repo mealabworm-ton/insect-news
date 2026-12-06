@@ -1,6 +1,16 @@
 {
-  "updated_at": "2026.12.06 16:06",
+  "updated_at": "2026.12.06 18:06",
   "articles": [
+    {
+      "id": "418d58daef96830b",
+      "category": "식용곤충",
+      "title": "차세대 사료 원료로 뜨는 곤충…건기식 소재로 영토 넓힌다",
+      "source": "한국경제",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5rR0FnQmFaVkN6eFU3eG0tNG5zRWJkMDNrcHRnZjNwVDZIYzlRODN3b0hSVkNISmpHcm8yQXp5LVYwUWVJRmhJWENYUjdUMVJyRXF5VXBEZUI5QQ?oc=5",
+      "published_ts": 1796546181,
+      "published_label": "2026.12.06",
+      "species": ""
+    },
     {
       "id": "54c8764c7cf6cf73",
       "category": "일반곤충",
@@ -8,15 +18,6 @@
       "source": "영암열린신문",
       "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9vUHBXRHVBQmxpUGJ2M2RubU9sLWNEVzN1eFI2UFlTM2F1YkFRdjdMcXpzaVRMNERrUUpNLWJaVlNPbVhZcFJybmlZbzB4ZWhhVDZwUHZxMjZCaDFVVDM0?oc=5",
       "published_ts": 1796473049,
-      "published_label": "2026.12.05"
-    },
-    {
-      "id": "6e0e84736b04751b",
-      "category": "일반곤충",
-      "title": "청암엔 곤충젤리 사슴벌레 장수풍뎅이, 혼합형, 60개, 1개",
-      "source": "toss.im",
-      "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE5qMVZkS1F1NkZvdmkzeDlISEM4S0o5bTE2dTBoUnhMY1hJcmlGM0NoMXRXWGJwVlBIT056QUxmVlo?oc=5",
-      "published_ts": 1796435812,
       "published_label": "2026.12.05"
     },
     {
@@ -374,12 +375,12 @@
       "published_label": "2026.11.10"
     },
     {
-      "id": "82c5eab49d18cbb5",
+      "id": "12dd618fd312edf3",
       "category": "곤충산업·정책",
       "title": "농식품부, 국내 곤충산업 591억 원 규모로 지속 성장··· 사료용 곤충산업 '65.3% 증가' 견인",
-      "source": "https://www.climatepol.com/",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1GOWtQTURYUmVDLVdtUV95NEhyeTd3OFFvZVh4UzhsYmNya1lGbFpCVUZseC12cXNvampPd3h2RU1MS0lLWnRXU0tTT2FoWE5MZThQRVVoZVdSRXAwV2pTaEFDT0tZcmxJY1Rxeg?oc=5",
-      "published_ts": 1794223680,
+      "source": "ototv.co.kr",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE82SlBZSW9FYW15Rk5VUkpEaWExdTl5QjN6aEtyTEM0V0RYRXJyVDhVX3lHazVDSmxBYndCeVBCbHR3WnJiQkNmRldraTJYLVhjRnp1LVA4RDM0WVE?oc=5",
+      "published_ts": 1794225009,
       "published_label": "2026.11.09"
     },
     {
@@ -437,6 +438,15 @@
       "published_label": "2026.11.09"
     },
     {
+      "id": "b71dc4df710ec76c",
+      "category": "곤충산업·정책",
+      "title": "국내 곤충산업 591억 원 규모…동애등에 판매액 65.3% 급증",
+      "source": "대한일보",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBUUmU5c2hBbFB0UENmaWc3NDQzdDFPSXU4T2FMcmVaT28tYV82a3E0cmJJMlk5WUROdzhmeDE2LTdGTVIwXzM2UnhJWWxYVE0yandHMjNxMjRDaEI0eE5teEt1ZWNxN3Z2bWFXTmV0UQ?oc=5",
+      "published_ts": 1794211200,
+      "published_label": "2026.11.09"
+    },
+    {
       "id": "b4f979d087798eac",
       "category": "식용곤충",
       "title": "‘윽’ 이걸 누가 먹나했는데 놀라운 반전···‘고단백’ 식용 곤충, 국내 판매액 ‘591억원’ 5년새 43% 성장",
@@ -447,11 +457,11 @@
       "species": ""
     },
     {
-      "id": "adf2f117cfeb6d41",
+      "id": "b05d2bfe344aa9a9",
       "category": "곤충산업·정책",
       "title": "곤충산업, 591억 규모로 성장…사료용 분야 65.3%↑",
-      "source": "파이낸셜뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0xWHhmVXlYa0RseUhZTGFIRDVDSk9mWVZPWmlOREs2ZWRJemxsSWFoclR2Z0J1T0otQnNXdVBGa0R2THNJZnVGQnFCb3V5anRmVkx3c2tpQldvZw?oc=5",
+      "source": "뉴시스",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBTRDV5MWx4RnBicWozR1hDVTFHTFQ3ZEdyWXV4Z0xYZ0lqSFhCREtJVEx1U25VMmFrbEhUaTZWV0ZmOFBrYmVCNjRPNnhzZEFzQWpBMzdYSVZvRV9rb2VPNdIBeEFVX3lxTE5TZ0tMblJrS2dyM0ltQjR1NlRSRWc2aFRSNWRDN1FrREhXZEZYSk1Rb0JWZ2NzbFpuVTZVeEM3LTRNNDVFX0lUeW5yZU9qMkVoUGdXb3R4Y29rZFd6bVJXVFdrSE5RbkhzcC1UTWFLdFVYM2FtbkI4WQ?oc=5",
       "published_ts": 1794211200,
       "published_label": "2026.11.09"
     },
@@ -588,15 +598,6 @@
       "title": "생선 사료 원료로 뜬 ‘동애등에’…판매액 65.3% 뛰었다",
       "source": "뉴스후플러스",
       "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBDZTMyd3Mzbkdpb0h1VHR5S0EwakpPVU9nTUF3djFTOGFxcG5qMWRydWVDanVwTVd4cnFRX2oxWHl2WFJ3WFVSSzRNRUVzLUY1amtTNDBqUzl3WXZ2SExxdENxX3NMVTNxOUZTNmRR?oc=5",
-      "published_ts": 1794211200,
-      "published_label": "2026.11.09"
-    },
-    {
-      "id": "3532f2418eb5c7d5",
-      "category": "곤충산업·정책",
-      "title": "K-곤충산업 매출 17% 껑충… ‘그린바이오’ 지원 가속",
-      "source": "아시아투데이",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5GcW5fR1I0TmVvQnBFV3ZKQV8zZFBkWUw5STlHMnMxM1FQU0JDaFdMbEdGRGZtY2JnVkVjZVFGREx3MGN6ZnF3dmVBNVNtWjg4cWxxdVVLMk1Pa0pmdnM2TmU0UVdIM2g1R2pieVJB?oc=5",
       "published_ts": 1794211200,
       "published_label": "2026.11.09"
     },
@@ -859,6 +860,15 @@
       "title": "축사 악취 줄이고 곤충 체험 넓힌다…여주시, 농업기술 현장 점검",
       "source": "팔당유역신문",
       "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9Kb2Zyd3JzeTVoLVU0RlBRT214dWpEdk5LT2h4Y3dhOE9ZWGE2SjM1UEw3M21lUDkyUF81b2hhR1ZoVEJoNFJOTVpQWlM1d1pUYzFLTk5XWE84eVpwVm14cDl5Z0Z0bzRGTzBr?oc=5",
+      "published_ts": 1792652400,
+      "published_label": "2026.10.22"
+    },
+    {
+      "id": "37cf4e5d55374d4b",
+      "category": "일반곤충",
+      "title": "여주시, 축산악취 저감·곤충체험 시범사업 확산 모색",
+      "source": "뉴스웍스",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE05VDZyWEhGX1FnZU1LdnFNUi1oOE9URndsQldjR2NEdW5GUnlXMlQ2MW1BNGliT3FJUnRvQW1QSEs5TkJyTlpnZERqRzlvRXNKd18zVW41amVRdDZCaTdoa2RoUGM2YUJna1d5Q2pic9IBc0FVX3lxTE9ubk1zaXNpclJTRjBXVXRaMndTalJ3NWEzTzF1OV83aHdPeDNJbnhIbU5ZU0pZajVvYVdYZjZzLTlrLWtHeHBxMXBxcG9XZmFYOGdVQ1ZySXk3WmVJc2JCaTUwSWVBalJvU3Y2QVV3ZjMzOTg?oc=5",
       "published_ts": 1792652400,
       "published_label": "2026.10.22"
     },
@@ -1351,16 +1361,6 @@
       "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1ab3N2YzJiSlpja2RudTJGZ3VNYUlpT3VDNHBjWDBod1hvaDRDb09xcUczNDBJemJsWENiU2NwcGw4aUJQcHM5NmRLQ25mb1RsRUJ4TkJCcDFNUU9SeTdhbThiZENqcjNEaVpmblYtYzZvZw?oc=5",
       "published_ts": 1769155200,
       "published_label": "2026.01.23",
-      "species": ""
-    },
-    {
-      "id": "fdcf05167fbebc36",
-      "category": "식용곤충",
-      "title": "농진청, 뚱보귀뚜라미 발굴…파충류 먹이 귀뚜라미 편중 완화 추진",
-      "source": "네이트",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBjb2ZmNnJrZTRhLWNKU3I1NEV2b1lZc1NmUnZQUDNSQWQxNGNmaERBcjljQ1F6cElXUlJ6VGZUQ1BMWEw2R0hZblBNS20ycTdDQWNV?oc=5",
-      "published_ts": 1768896000,
-      "published_label": "2026.01.20",
       "species": ""
     },
     {
