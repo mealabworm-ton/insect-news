@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026.12.07 14:10",
+  "updated_at": "2026.12.07 16:08",
   "articles": [
     {
       "id": "b142f1a303cffa62",
@@ -25,7 +25,7 @@
       "category": "식용곤충",
       "title": "[약식동원] 단백질 공급원으로 재평가 벼메뚜기",
       "source": "약업닷컴",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNbjd4dWZpOWRwb1E5M3RXUjRncGZEazZZaG85VjlrdkFGUnRtbE9ZV1VTeXVNTTRKM3VWNUJENHl5bC1BUV9OVTk5ZVNGRXBXYjhMTDl2M3BKd0RqRHpRV25iWkhuRHE1bDZ4U3BJeDA2YUFVWHVybUg0ZkxLaG1hbkJvWE5OS3cyQTQwczNXX2Q2a28?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1BejZ1NG9NR0s5RjA5WU82Z0lFRWtSSnNURXBsOVFKTm1RUHNsT29FcVlDR0t2RG43ak90QkhsdW0xdllqSGJQczZmTjNfdjc1WWRNSDRpUDdoZWIxbHNpQnY3YV9XZFdxOVdqZjFSSmlUSDZRV1Z3YW4taw?oc=5",
       "published_ts": 1796599260,
       "published_label": "2026.12.07",
       "species": "메뚜기"
@@ -130,15 +130,6 @@
       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOSWYxMlR5blB2U0U3SzFQUnBwemRSMndJd1lpaDRmSFB5MkpoYTBQN0s1azlhSERQNVlIRWpFbzZwb1k0c0kzZ2dzX0JNYmJvR0xEaW1YcDZ0QmZDZFFiOVF2TldFRUNwZnM2Ujd5TmNHa3E4elBKQThlZWlsY1BLR01iQ2t2ckp2MGlTZVpDT2ktZw?oc=5",
       "published_ts": 1795507200,
       "published_label": "2026.11.24"
-    },
-    {
-      "id": "22ea70774ca8fe87",
-      "category": "곤충산업·정책",
-      "title": "사료용 곤충 판매 65.3% 증가…어분 대체재로 주목",
-      "source": "쿠키뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9MdW1YNVY3OENLcTRVTGR5UDc0Y1BOMWswcERQM1FwTmNSR0JDTUE0LXVyZEhHcWNXVWhiV19ER3hmbUNMaDJTeHpxMXNob29vZm9BSmN1bjM2VURCTmRaNHNlTQ?oc=5",
-      "published_ts": 1795336538,
-      "published_label": "2026.11.22"
     },
     {
       "id": "0f2aea88a425c915",
@@ -411,15 +402,6 @@
       "published_label": "2026.11.10"
     },
     {
-      "id": "12dd618fd312edf3",
-      "category": "곤충산업·정책",
-      "title": "농식품부, 국내 곤충산업 591억 원 규모로 지속 성장··· 사료용 곤충산업 '65.3% 증가' 견인",
-      "source": "ototv.co.kr",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE82SlBZSW9FYW15Rk5VUkpEaWExdTl5QjN6aEtyTEM0V0RYRXJyVDhVX3lHazVDSmxBYndCeVBCbHR3WnJiQkNmRldraTJYLVhjRnp1LVA4RDM0WVE?oc=5",
-      "published_ts": 1794225009,
-      "published_label": "2026.11.09"
-    },
-    {
       "id": "a5f6d76fd48b43d5",
       "category": "곤충산업·정책",
       "title": "국내 곤충산업 591억 원 규모로 성장…사료용 `동애등에` 65.3% 증가",
@@ -516,6 +498,15 @@
       "title": "591억 원으로 커진 곤충산업…식용·사료용이 62%",
       "source": "데이터뉴스",
       "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1PRjk2OUY5WWxhV3J4blFWX3VNeDg2N3BQSDdTX2I0QXJTYU94WTdDVFBuTkluQldUNElJVUF4WjZ4cXNkM2pfaUJTMElST2lVb3lWUlFFVjVldldWRHB2ZlhNYTQ?oc=5",
+      "published_ts": 1794211200,
+      "published_label": "2026.11.09"
+    },
+    {
+      "id": "73808e286240deda",
+      "category": "곤충산업·정책",
+      "title": "농식품부, 국내 곤충산업 591억 원 규모로 지속 성장··· 사료용 곤충산업 '65.3% 증가' 견인",
+      "source": "코리아방송",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBwQ1lDeDl2MlQwSXYyM0tWb0FNZ0RGSWVIX0JWSXRFNE55dzJrZThOS0ppZm9fSjRYV2JOOXN2UWJTT2l1eUxwbWg2NTJIQ2NIcjBsR3NSWkJ6aXZQbEJsb0V2RGg3Sjg?oc=5",
       "published_ts": 1794211200,
       "published_label": "2026.11.09"
     },
@@ -625,6 +616,33 @@
       "title": "생선 사료 원료로 뜬 ‘동애등에’…판매액 65.3% 뛰었다",
       "source": "뉴스후플러스",
       "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBDZTMyd3Mzbkdpb0h1VHR5S0EwakpPVU9nTUF3djFTOGFxcG5qMWRydWVDanVwTVd4cnFRX2oxWHl2WFJ3WFVSSzRNRUVzLUY1amtTNDBqUzl3WXZ2SExxdENxX3NMVTNxOUZTNmRR?oc=5",
+      "published_ts": 1794211200,
+      "published_label": "2026.11.09"
+    },
+    {
+      "id": "34382957cb133e97",
+      "category": "곤충산업·정책",
+      "title": "지난해 국내 곤충시장 591억…전년비 11.8%↑",
+      "source": "뉴스웍스",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1QOXlPVVVHbXBFc080SUxQUy1yaXZCUmJKNnY5dHBqcnpUb1ltX01MaWFsbVg5WmI2SENZeUI3M2FXMnV6Q1cyYnlrYjMzTjNxckJjU3NqNldBWW1sQlhLMjVOWW5PLUpaaHBqLUpuTdIBc0FVX3lxTE5XLWNQRk44aVdDbnU3aFVDV3VsYUxjRUJjU2ZOMzZ2UDlxQ2RtbXpDVnhiNEItellIcGVSOFEwV0ZSdTNycHVMWW5GUXQybzZMMnQ0UHdRVGtjMV83YklHSnlmZE1Tb0hzVUpXbkdCR0ZzYUU?oc=5",
+      "published_ts": 1794211200,
+      "published_label": "2026.11.09"
+    },
+    {
+      "id": "2f54393a8ffeb245",
+      "category": "곤충산업·정책",
+      "title": "곤충산업 591억 원으로 커졌다…업체 줄었지만 평균 매출 16.7%↑",
+      "source": "연합투데이",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8zMlBZb1FxLUhURUhKOEV2SkRrdk1KbThERVF0LTNvRW8ybmFWdGpSdnNrSHZIVWgzamNEbzNrc1N5bVpWWFJKYXRwa1BlWWwyNmsxeERmcEpwWlQ3NWZIOGxNVTZuNExjV0k00gFvQVVfeXFMTW9ZaHFHM3BCSnY3clVfZVRpZmlxclN4eWI1TnRPalY3bnBwNks2ZV8xVXc0SWxnUWk3cUpYbTlkWnVqLXNrVTZWbWF0cnJmUzF4REZ1YzNvemNWRm4xM01ZQXB6MXdCWktrYUU4U1ZZ?oc=5",
+      "published_ts": 1794211200,
+      "published_label": "2026.11.09"
+    },
+    {
+      "id": "2e39af28458e6c45",
+      "category": "곤충산업·정책",
+      "title": "곤충산업 591억원으로 커졌다…사료용 `동애등에` 65% 급증",
+      "source": "매일신문",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1YRTNOS01XNzg1bUFUMnpCUFdVekpqM2FZakNXSDlSYmx2eGpZZHR2cEdtZVZSZTNYaGZnT3UwMkR6ZGItemF3cWRCMTJNdkdUck8xVXhXb0FEbm1tVVV0TUhR?oc=5",
       "published_ts": 1794211200,
       "published_label": "2026.11.09"
     },
@@ -1214,16 +1232,6 @@
       "species": "풀무치"
     },
     {
-      "id": "2a400451feea6ff7",
-      "category": "식용곤충",
-      "title": "“엄마, 오늘은 영양 간식 메뚜기 마카롱 먹을래요”",
-      "source": "소년한국일보",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBlX3VCUzdrSTNBeWJJLXhPM0ttTVBrdGZnX0ZDMlBjZVJ3RVJRTjg3U3RtLTFOdVQzaV9LeXhrWVNGRHZoUU1RdWRfM0pOcTBFTUx6V241Y0RLcWxiU2xjRFRjUFExaVFCdTl1bdIBcEFVX3lxTE5mUmhha0theWJwYVB3aldVX0FPUXYxeXpSVzZfalBNdG1KUF9nSUFmSGlHY0tlSVNkQURRWW1jbmt1VXE0Mk52OFVsVnZueXN6UUx5dXRVX0hZU0ItTnZFRkM1dXUzZUtPeDU1Rmx2Ukc?oc=5",
-      "published_ts": 1781074800,
-      "published_label": "2026.06.10",
-      "species": "메뚜기"
-    },
-    {
       "id": "59ce0b7446c27c7b",
       "category": "식용곤충",
       "title": "식용곤충, 미래식량 넘어 메디푸드로",
@@ -1234,26 +1242,6 @@
       "species": ""
     },
     {
-      "id": "ba8cee3ab065a791",
-      "category": "식용곤충",
-      "title": "풀무치, 국내 10번째 식용곤충 됐다…일반식품 원료 공식 등재",
-      "source": "스타트업엔(StartupN)",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9RamlhTVpjNDY1b2hjZm02QXJwVFlVRnZrTVRLVHdVUGZ3QUR6V3BNb2tpTlk5dkV1RGV4QmFQQ0dmTWhZLUFpZmVnQXBPVElYa24zRmhzXzVPUktSbE82aWZQQm1Hcy1I0gFsQVVfeXFMTTAwWUxta3YtOXRqSzNKbWVKQ0Q4LXlzeGU2cy1xd3U0R3lING5KYTBLOUZqQ1VUc2Myb2FEcmloa0JGUFYzbDgzY2FNUkRjbFlzbnFzandrekdNU0UwYmRZZjMxYUVHYTRNeUhQ?oc=5",
-      "published_ts": 1780556400,
-      "published_label": "2026.06.04",
-      "species": "풀무치"
-    },
-    {
-      "id": "84fcb7a2a37e21a8",
-      "category": "식용곤충",
-      "title": "식용곤충 '풀무치' 초콜릿·과자 원료 된다",
-      "source": "세이프타임즈",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBjdFNQblpMQVg5NVoyQVN1THhCNENUblFtOTFLV0NZSE9tVlZ5MnYtTnExVzAzSFRGaEl1blI0RHNudFJleFZYVWdBZFNhN3o0TGMzaUliazNKdjJ0Q1B0VDE5TWs2YkttSTdSS0NYc9IBc0FVX3lxTE9WbF9fU3hmcFlSLUx0c2ItZTNSM1pYMWlJU2FLNEFRVlhhZHFJbUdkclFoeHQyRlhWZldnR3VOTUJKdGsyMUhTaVZVMWV0N1BHNWR6azBIaUxETmctS1FDU2x2OV9MUVlzZ3JWS0hHMzRKZXc?oc=5",
-      "published_ts": 1780556400,
-      "published_label": "2026.06.04",
-      "species": "풀무치"
-    },
-    {
       "id": "01364399b6a01e45",
       "category": "식용곤충",
       "title": "‘풀무치 과자’도 나오나… 국내 10번째 식용곤충 등재",
@@ -1261,46 +1249,6 @@
       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPQjd6VUFxTWtQdThXWkdyWTJKclRpZld1dWZJM2wxcnV5Qnk3a3VyMWdEMTNpWkJxbGZ6SDVPN05mNkVHR0pVRFI5WEZtNGEtNTN5eG9ObjNfcnNnYVNqWkhmeVBWV1ZxbUdZeUk5UUNpTVR0azhWQnluZjZHNjl3VzJ5YUduTHJDXzNDUHcxTQ?oc=5",
       "published_ts": 1780556400,
       "published_label": "2026.06.04",
-      "species": "풀무치"
-    },
-    {
-      "id": "dd0738eb18bb6e00",
-      "category": "식용곤충",
-      "title": "풀무치, 국내 10번째 식용곤충 식품원료 등재…곤충산업 활성화 기대",
-      "source": "medicalworldnews.co.kr",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9qRWVuc3hiTFlHcFNsT19lS1Y1ck5qbzBKNmdHM2I4ZkNrQ1l1dHVOWk4wbVB6MEN0TEhoTXdyYVpoU2xfSV9FTmFLM2ZlcGgwQ0F1OEg5MkJidTRLcWNWUGxMOVM0Q1E?oc=5",
-      "published_ts": 1780470000,
-      "published_label": "2026.06.03",
-      "species": "풀무치"
-    },
-    {
-      "id": "f8896e6f64c45992",
-      "category": "식용곤충",
-      "title": "'풀무치' 일반식품 원료 등재…10번째 식용곤충 됐다",
-      "source": "푸드투데이",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE55RlZjNVJzZkxEOFhlc0VRTHNiandqS1Jqc3NhT3VKZGJiT09OTzMweEpQMDZtUC0tRmltUTU4TzVEZnBNZHV0cTl6dnhValBkcVBKX1lhRGthYThVWjVqUTdTQ1Rhdw?oc=5",
-      "published_ts": 1780383600,
-      "published_label": "2026.06.02",
-      "species": "풀무치"
-    },
-    {
-      "id": "c88aea3937194f8e",
-      "category": "식용곤충",
-      "title": "‘풀무치 초콜릿’ 나오나…메뚜기·귀뚜라미 이어 ‘식품원료’로 인정",
-      "source": "한겨레",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBzTUlOeXRvdWxpU3BPMVVnbXRoSHllOVA0ZElWX3h0WTRoZjEzSmRFSzJaSG1ZNElabENRbnp0NVM3Y1VDd3JYd25Ub3FSd001TGx3OEFQekR6OWxweUlYRmZsbGdxZw?oc=5",
-      "published_ts": 1780383600,
-      "published_label": "2026.06.02",
-      "species": "풀무치"
-    },
-    {
-      "id": "c8801b5f6f389e8a",
-      "category": "식용곤충",
-      "title": "‘풀무치’ 국내 10번째 식용곤충 등재",
-      "source": "세계일보",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9hQmxrNGNsdEh3VUkya1Y4MWJUU2V0cFh0QjFfTHNCLTRLTElfTjlOeV9uZVF1WjB6OTZOajNMUWdza2x4WkxHNmdJWGJiNzFXaFJKem1TbXbSAVRBVV95cUxNUzM1SVdtdVhZVHBVYUQ1OFVNcExHSGxjRno0T0g1dXFNb21tcWZkU2prd1pKOHhuSVhMbW9FV3BMX1B3R0NueFFUN2hhM1VLd0ZFbFI?oc=5",
-      "published_ts": 1780383600,
-      "published_label": "2026.06.02",
       "species": "풀무치"
     },
     {
@@ -1394,6 +1342,16 @@
       "species": "쌍별귀뚜라미"
     },
     {
+      "id": "64cb6d0eacdca7b7",
+      "category": "식용곤충",
+      "title": "고단백·고무기질 ‘미래 식량’ 식용곤충",
+      "source": "대한급식신문",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE14ZXcxX25sMFhBOXczYjNfOGQ3b3JsQ2Y3dkV4NjE5N3BUS2YzQ1VVVWh0N1UtQmV3azVxeVB3a056Qk43OWFkd0E0TVZxUXQxN3dFSFVrZzFBY0VVVHpEZ2trSXRaV3lO?oc=5",
+      "published_ts": 1758610800,
+      "published_label": "2025.09.23",
+      "species": ""
+    },
+    {
       "id": "14dad21fc4590c4f",
       "category": "식용곤충",
       "title": "[녹색] 농촌진흥청, 한약재 '백강잠' 국산화 기술 기반 구축",
@@ -1432,6 +1390,16 @@
       "published_ts": 1757919600,
       "published_label": "2025.09.15",
       "species": "백강잠"
+    },
+    {
+      "id": "eaffef4664ce490a",
+      "category": "식용곤충",
+      "title": "[팩트체크] 개미는 못 먹는다고?…식용 허용되는 곤충은",
+      "source": "연합뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5ZWl9TU0JmN3RldklET01TdUhCcTJzbWdJYldXZ0ZtbHg1YlYzeXdNekozdVRXOWh6Z19MTjVjTWJhUV9XVklMbzV2VzViZzF2WFRvdTVDYlpyZVU?oc=5",
+      "published_ts": 1753686000,
+      "published_label": "2025.07.28",
+      "species": ""
     },
     {
       "id": "547fb3bdc2c92baa",
@@ -1474,14 +1442,14 @@
       "species": "쌍별귀뚜라미"
     },
     {
-      "id": "9973e1b33634199d",
+      "id": "bb716c587391516d",
       "category": "식용곤충",
-      "title": "영화 ‘내 나이가 어때서’ 배우 장수애, ‘제2회 국제스타영화제’ 여우조연상",
-      "source": "영등포신문",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBzaURoUzhVZjI0TUNwczVtcE9XNHJwdnl5QXQ4MDEyQUFncHFIVm9aR053QlZTb2RUMmN2VDZDM1JGM0hjMFpTb1dsV3dabnhmY3B0NG5OLXpDSWsx?oc=5",
-      "published_ts": 1710918000,
-      "published_label": "2024.03.20",
-      "species": "장수풍뎅이유충"
+      "title": "'동애등에', 정식 가축 되었다",
+      "source": "돼지와사람",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE15ZENGY1dPTlVJdDRCZkk0MW9jaHR4TWFLWFhhc25rVTJGSng0a0c2S3JObVhvZnM2OHNMdnd3Q19EZ2xPdmtrVGQ3bFNkM3NDMUVmRTRBQV9BS1lyczhOLW1HYmU?oc=5",
+      "published_ts": 1693897200,
+      "published_label": "2023.09.05",
+      "species": ""
     },
     {
       "id": "5057d6bac568fb3e",
@@ -1504,6 +1472,26 @@
       "species": "아메리카왕거저리"
     },
     {
+      "id": "ac20717460875fba",
+      "category": "식용곤충",
+      "title": "양봉으로 얻는 건 ‘꿀’만이 아니다",
+      "source": "대한급식신문",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB6aU9YamgzdERXbHFaQjRLS2l5Zkxjbk1QTFdfV1FrNmR6eUp4WFUtenhEdU1PWWZUVmxSaVFGUS1OR3dEYktRd2dIZW9HcERVTWx3ck0wQ3JEVXdfY081R19jT3RtQm55?oc=5",
+      "published_ts": 1671955200,
+      "published_label": "2022.12.25",
+      "species": ""
+    },
+    {
+      "id": "861552aca8834630",
+      "category": "식용곤충",
+      "title": "경남농업기술원, 장수풍뎅이 유충 다이어트 소재 특허",
+      "source": "국제신문",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQbFZuS1pwY0Z3ZzRDMXVwd00xbmhqRk0tZmRuSmFQNzdJaWJGd2hCaGN5TWZMbTZGQnd3OTBGdzJKQ2Z1NnVvU0lRNFlORGY0dG4wYVpOeldqODR5Y0toS2tVVGJDU2FzYS1LbGpGVjNfSmZRRzcxcUNISUtDZUthSGF5UlVodGhFa1p6OTN3?oc=5",
+      "published_ts": 1629788400,
+      "published_label": "2021.08.24",
+      "species": "장수풍뎅이유충"
+    },
+    {
       "id": "3ee4e41177ce8ef2",
       "category": "식용곤충",
       "title": "가장 많이 먹어본 식용 곤충은 ‘누에번데기’",
@@ -1512,6 +1500,16 @@
       "published_ts": 1593759600,
       "published_label": "2020.07.03",
       "species": "누에번데기"
+    },
+    {
+      "id": "a1fb16cd991bf32b",
+      "category": "식용곤충",
+      "title": "“벼메뚜기, 자연과 비슷한 환경서 튼실하게 키워 인기 만점”",
+      "source": "농민신문",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBESElGSmVWcElmd3U2dU9qNGs2SUpEZktkakJrNklNZ19VeGNMVGQ2Y3JMNGN5VFBDRHFFY1dEVGZuM1RZQjNkOXdEbFRlakVObEhwSXNwNjFldw?oc=5",
+      "published_ts": 1591858800,
+      "published_label": "2020.06.11",
+      "species": "메뚜기"
     }
   ]
 }
