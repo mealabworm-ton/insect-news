@@ -1,6 +1,25 @@
 {
-  "updated_at": "2026.12.07 08:06",
+  "updated_at": "2026.12.07 10:06",
   "articles": [
+    {
+      "id": "2490e0cfe9e45f0f",
+      "category": "식용곤충",
+      "title": "[약식동원] 단백질 공급원으로 재평가 벼메뚜기",
+      "source": "약업닷컴",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNbjd4dWZpOWRwb1E5M3RXUjRncGZEazZZaG85VjlrdkFGUnRtbE9ZV1VTeXVNTTRKM3VWNUJENHl5bC1BUV9OVTk5ZVNGRXBXYjhMTDl2M3BKd0RqRHpRV25iWkhuRHE1bDZ4U3BJeDA2YUFVWHVybUg0ZkxLaG1hbkJvWE5OS3cyQTQwczNXX2Q2a28?oc=5",
+      "published_ts": 1796599260,
+      "published_label": "2026.12.07",
+      "species": "메뚜기"
+    },
+    {
+      "id": "bb7bc5b7422bb971",
+      "category": "일반곤충",
+      "title": "8cm 왕사슴벌레가 무려 1억…‘돈 벌레’로 키우려면?",
+      "source": "JTBC",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBXeXRqWU00QmM0VUhqcEJVc0xKb3JvS29KR0g2dVlVZVpoZF9fUFF5WjNSbVZJSXFQdV9LRlZBb0dQbFI4aWFoQlpBdUdJVjVPVG9qUQ?oc=5",
+      "published_ts": 1796568823,
+      "published_label": "2026.12.06"
+    },
     {
       "id": "52c0b9814650ac5d",
       "category": "식용곤충",
@@ -45,15 +64,6 @@
       "source": "경북뉴스",
       "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1VcF9fSVRlcmpPVVlpTzdmQnM5cW9jT1FNSV82WDVSNkxzWE91aUJXTDItWHNsYXZPZkZaR0x5QkRiNkV2Y2xfeFB0XzRlNDdXLTlVQmtoRnYzT0pa?oc=5",
       "published_ts": 1796433873,
-      "published_label": "2026.12.05"
-    },
-    {
-      "id": "bb7bc5b7422bb971",
-      "category": "일반곤충",
-      "title": "8cm 왕사슴벌레가 무려 1억…‘돈 벌레’로 키우려면?",
-      "source": "JTBC",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBXeXRqWU00QmM0VUhqcEJVc0xKb3JvS29KR0g2dVlVZVpoZF9fUFF5WjNSbVZJSXFQdV9LRlZBb0dQbFI4aWFoQlpBdUdJVjVPVG9qUQ?oc=5",
-      "published_ts": 1796415090,
       "published_label": "2026.12.05"
     },
     {
@@ -401,12 +411,12 @@
       "published_label": "2026.11.10"
     },
     {
-      "id": "12dd618fd312edf3",
+      "id": "82c5eab49d18cbb5",
       "category": "곤충산업·정책",
       "title": "농식품부, 국내 곤충산업 591억 원 규모로 지속 성장··· 사료용 곤충산업 '65.3% 증가' 견인",
-      "source": "ototv.co.kr",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE82SlBZSW9FYW15Rk5VUkpEaWExdTl5QjN6aEtyTEM0V0RYRXJyVDhVX3lHazVDSmxBYndCeVBCbHR3WnJiQkNmRldraTJYLVhjRnp1LVA4RDM0WVE?oc=5",
-      "published_ts": 1794225009,
+      "source": "https://www.climatepol.com/",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1GOWtQTURYUmVDLVdtUV95NEhyeTd3OFFvZVh4UzhsYmNya1lGbFpCVUZseC12cXNvampPd3h2RU1MS0lLWnRXU0tTT2FoWE5MZThQRVVoZVdSRXAwV2pTaEFDT0tZcmxJY1Rxeg?oc=5",
+      "published_ts": 1794223680,
       "published_label": "2026.11.09"
     },
     {
@@ -1452,16 +1462,6 @@
       "published_ts": 1744786800,
       "published_label": "2025.04.16",
       "species": "쌍별귀뚜라미"
-    },
-    {
-      "id": "dfc6546b3015e871",
-      "category": "식용곤충",
-      "title": "가을의 전객, 메뚜기가 사라졌습니다",
-      "source": "OhmyNews",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5mMmh1dmp3UGRBRFM0V3JZTFd3d21Qb1E1V0dGOHp0UDdyelZRYzRQTWd1UmdEbmdGWDdxaXN3X0FUYWYxU3pHQjlEb3JyazRCUXl4d1VDRUVLOWpVekUyTFNfaGNvbzc5R1piRVpzWWdQYjlYSkFZ?oc=5",
-      "published_ts": 1728543600,
-      "published_label": "2024.10.10",
-      "species": "메뚜기"
     },
     {
       "id": "5f209e738df48949",
