@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026.12.07 18:08",
+  "updated_at": "2026.12.07 20:09",
   "articles": [
     {
       "id": "b142f1a303cffa62",
@@ -25,7 +25,7 @@
       "category": "식용곤충",
       "title": "[약식동원] 단백질 공급원으로 재평가 벼메뚜기",
       "source": "약업닷컴",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxORXBwUU12Q0ZNaHNnVFY3WHJyTTJmVEE5ZFZXWjJ3YmNuMXZLOTY3MXRLSVhEa0tTUnExdjk5Z1RBUmhTdnJTc0R0OVZReEtVWVhqUEV3OTk3NHFXRXdTSmdZUmFiMXBMa1hGTHg5X1lneXlXMldsOWhKOFNuWEFDNlc4RFIxZXZwcWh3NlRhRQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1BejZ1NG9NR0s5RjA5WU82Z0lFRWtSSnNURXBsOVFKTm1RUHNsT29FcVlDR0t2RG43ak90QkhsdW0xdllqSGJQczZmTjNfdjc1WWRNSDRpUDdoZWIxbHNpQnY3YV9XZFdxOVdqZjFSSmlUSDZRV1Z3YW4taw?oc=5",
       "published_ts": 1796599260,
       "published_label": "2026.12.07",
       "species": "메뚜기"
@@ -179,6 +179,15 @@
       "published_label": "2026.11.18"
     },
     {
+      "id": "065cc283ff182684",
+      "category": "해외 동향",
+      "title": "New insect protein plant opens in Finland",
+      "source": "Fish Farmer",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNdXViRmFxLVdaWHNjckhxdTJtTjJENEE3aXdkcU9yUlRPM3RlekdFRFdjNE9kNU5QcEFmN0dIVlhRN3k1TmMwd2JrWE1LS3VwdlpwVDR6ZEVubl9sWVpCa0tGSjVBc0JYeVFMQ3JOOWV5YmlTTEpMemFER0ZEVldING9PR1lrSjIya2JkdlR5NC11eDZYR3dqem9DNzZ4c2gtZFE?oc=5",
+      "published_ts": 1794988800,
+      "published_label": "2026.11.18"
+    },
+    {
       "id": "c29c4952474f50ce",
       "category": "일반곤충",
       "title": "충북아쿠아리움, 제1회 '알록달록 가을 곤충 그림전'…19일부터 2027년 1월 31일까지",
@@ -282,16 +291,6 @@
       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1BSFhQTTlvSHVxelF2a2VRd3ZST1hpd1IydFVFak1rUk1hRm02MGJUSkhYUkt5SlQxS0pvZmJRalFEUlRSX3VWWTA2UDA2UFVNLWtHQjB6aFlqWWgwX1k2MHdBRmlNeFZYX2hqRw?oc=5",
       "published_ts": 1794470400,
       "published_label": "2026.11.12"
-    },
-    {
-      "id": "a746824569b55e4b",
-      "category": "식용곤충",
-      "title": "[FI 창간9주년특집ⅢㅣK-푸드, 성장의 내실을 묻다] 식용곤충을 기능성 원료로…한미양행, ‘고객 맞춤형 건기식’으로 수출 확장",
-      "source": "푸드아이콘",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBiZWFYdXZuZ2t5WGxNQV94S2drYWJRc1lvR2ZPVjliRnBiOGdiblQxM3NKRWZZMzFEZk85bjl4d0w5YjVsaUw5RXdNQS1mSU55emREbzlxeEFGcUxySXRfS0c4RFhJclhrVWNKag?oc=5",
-      "published_ts": 1794470400,
-      "published_label": "2026.11.12",
-      "species": ""
     },
     {
       "id": "7a8db99b6bcb742f",
@@ -920,16 +919,6 @@
       "published_label": "2026.10.18"
     },
     {
-      "id": "a3d1f96ee59649d0",
-      "category": "식용곤충",
-      "title": "해썹인증원, 식용곤충 안전관리 인증 성과로 ESG 혁신정책 우수상",
-      "source": "푸드투데이",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1uSHhaTzB0aW5XZ3k1WkNSMjJDQkxoQ0paUl93U0dBZ25BM3dlUVg3N2ZhbWRNdFNqUDRFd2VnRldqMHV0a0lRM3htQzhCUXQ2bEZ3bFpyLVZEUzlianRwdE1fdTRNdw?oc=5",
-      "published_ts": 1792134000,
-      "published_label": "2026.10.16",
-      "species": ""
-    },
-    {
       "id": "df29e4aa566771ab",
       "category": "일반곤충",
       "title": "[독자 한마당/동시] 넓적사슴벌레",
@@ -1069,6 +1058,16 @@
       "published_label": "2026.09.28"
     },
     {
+      "id": "53ddc23f393c064b",
+      "category": "식용곤충",
+      "title": "한미양행, 식용곤충 첫 ‘근력 유지’ 건기식 원료 상용화…‘MQX9’로 시장 공략",
+      "source": "푸드아이콘",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8zazNZN1J3WW44OXpVMWtwbl8tX0pZZVhGOVpxcVVCZXpzMGNkcFN1QXVZT2VuNzY3bEI0ZnVDVURhYnFackY1THN3eGtPM3dURnRmWmtlRVFfN1MzLUwxZ1pvWU1tNDljUElFVA?oc=5",
+      "published_ts": 1789974000,
+      "published_label": "2026.09.21",
+      "species": ""
+    },
+    {
       "id": "0125a639d8a17a5b",
       "category": "해외 동향",
       "title": "Edible insects: Cooking does not eliminate potential allergens",
@@ -1116,6 +1115,16 @@
       "published_ts": 1789196400,
       "published_label": "2026.09.12",
       "species": "수벌번데기"
+    },
+    {
+      "id": "21499d266077ce59",
+      "category": "식용곤충",
+      "title": "곤충 단백질 소재 대량생산 시대 개막…‘곤충 산업 거점단지’ 1호 조성",
+      "source": "식품음료신문",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9UQ0ViMFVNcXFjWE56LW04cDFqNHlBZ1YwVmpMamlxWmNEbUk5UENXWWhDRG55OVpSN2hyYlU0VmJhUnR1Y0VrTnZTbFBUcTlFQ291bDc4QzR1bzlrYlNwQTROdzY4XzAyQkc0YVZxVQ?oc=5",
+      "published_ts": 1789110000,
+      "published_label": "2026.09.11",
+      "species": ""
     },
     {
       "id": "a75ef367ca99217e",
@@ -1173,15 +1182,6 @@
       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUW9KUXk0NHVyYkphU2hCUlFjYnhkRnczbkVtb2tocHpXRVlaLUNOUWJ3dkxaX1Q2bnc3VVZQMlNtOEUyUmJrYjl0RDRGaEdDWkhqM1paTTBQX3oxYkRUTWlJY1B6VkhNU3FPQzk1aFlBTGVaeHhvMnNOTy02LTZDX3dSR0I3QjRwUmRYNURuSGNFSkNMa2MxeWZBcHFJdWowZWhwS3JQS3hLYm9UV0h6ODd2TkowYm14UHZV?oc=5",
       "published_ts": 1788418800,
       "published_label": "2026.09.03"
-    },
-    {
-      "id": "089d45c72acda19e",
-      "category": "해외 동향",
-      "title": "Beta Bugs boosts insect protein ambitions with new funding and partnership",
-      "source": "All about feed",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUWlJdVVoOWRyaEhaN2hXQWdQYl8yNlo1REQ4RGpUWHNRQUdzY1lmWHRQZ3lGU2N3Y2MwRFNDUlY0ZlZGb2pBaHh0VkZxVlhtYmhMSi1KNkZMejk3QlRXU2RUQmdzWENmcHVBSkIwSUV1LWZIRm9hM053bWF3TGpyU0tHaHp1TmZvZ2RHTm9hSmxDY3VsTmx4eDE1aE01WUpLZjdORDNoVmtDOHBBOEE?oc=5",
-      "published_ts": 1787641200,
-      "published_label": "2026.08.25"
     },
     {
       "id": "cb824551c40dcf29",
@@ -1374,16 +1374,6 @@
       "species": "쌍별귀뚜라미"
     },
     {
-      "id": "6848a3a22bd474ee",
-      "category": "식용곤충",
-      "title": "농진청, 토종 '뚱보귀뚜라미' 상용화 속도…파충류 먹이용 쏠림 해소",
-      "source": "뉴시스",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE84NHg0SGwwa2pMdTJIZzE2Si1kOFUxUjZWTm9ybnZ0NkEySEt4andTaDhjanRzQmNxbVR3MWowMzB4WjNOdDVta0dmaVRRZ3RianJ1OEJYcEstbi1UM1FXZdIBeEFVX3lxTE5iQVE0Y2FNaVJBSUJ0MS1tOHNwR1hfak1YVl9WMGVBM1NRbmxKYmt4Wm0xMHBGMThhZi1zMnhycTdkU3loMWV5SHFXUEhEVkExTzQ2T2dISmQ0NlVmb25IaTNHQUl6ZXdjLU5lNkkzODdXRXVMTGx6OQ?oc=5",
-      "published_ts": 1768896000,
-      "published_label": "2026.01.20",
-      "species": ""
-    },
-    {
       "id": "40491dc5329ecc43",
       "category": "식용곤충",
       "title": "농진청, 토종 ‘뚱보귀뚜라미’ 사육 길 열었다... 질병 취약한 쌍별귀뚜라미 대안",
@@ -1464,6 +1454,16 @@
       "species": "쌍별귀뚜라미"
     },
     {
+      "id": "dfc6546b3015e871",
+      "category": "식용곤충",
+      "title": "가을의 전객, 메뚜기가 사라졌습니다",
+      "source": "OhmyNews",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5mMmh1dmp3UGRBRFM0V3JZTFd3d21Qb1E1V0dGOHp0UDdyelZRYzRQTWd1UmdEbmdGWDdxaXN3X0FUYWYxU3pHQjlEb3JyazRCUXl4d1VDRUVLOWpVekUyTFNfaGNvbzc5R1piRVpzWWdQYjlYSkFZ?oc=5",
+      "published_ts": 1728543600,
+      "published_label": "2024.10.10",
+      "species": "메뚜기"
+    },
+    {
       "id": "5f209e738df48949",
       "category": "식용곤충",
       "title": "㈜239바이오, 식용곤충 쌍별귀뚜라미를 대중음식 파스타와 떡갈비 소재로 탄생시켜",
@@ -1472,6 +1472,16 @@
       "published_ts": 1728025200,
       "published_label": "2024.10.04",
       "species": "쌍별귀뚜라미"
+    },
+    {
+      "id": "9973e1b33634199d",
+      "category": "식용곤충",
+      "title": "영화 ‘내 나이가 어때서’ 배우 장수애, ‘제2회 국제스타영화제’ 여우조연상",
+      "source": "영등포신문",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBzaURoUzhVZjI0TUNwczVtcE9XNHJwdnl5QXQ4MDEyQUFncHFIVm9aR053QlZTb2RUMmN2VDZDM1JGM0hjMFpTb1dsV3dabnhmY3B0NG5OLXpDSWsx?oc=5",
+      "published_ts": 1710918000,
+      "published_label": "2024.03.20",
+      "species": "장수풍뎅이유충"
     },
     {
       "id": "5057d6bac568fb3e",
@@ -1492,16 +1502,6 @@
       "published_ts": 1691305200,
       "published_label": "2023.08.06",
       "species": "아메리카왕거저리"
-    },
-    {
-      "id": "861552aca8834630",
-      "category": "식용곤충",
-      "title": "경남농업기술원, 장수풍뎅이 유충 다이어트 소재 특허",
-      "source": "국제신문",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQbFZuS1pwY0Z3ZzRDMXVwd00xbmhqRk0tZmRuSmFQNzdJaWJGd2hCaGN5TWZMbTZGQnd3OTBGdzJKQ2Z1NnVvU0lRNFlORGY0dG4wYVpOeldqODR5Y0toS2tVVGJDU2FzYS1LbGpGVjNfSmZRRzcxcUNISUtDZUthSGF5UlVodGhFa1p6OTN3?oc=5",
-      "published_ts": 1629788400,
-      "published_label": "2021.08.24",
-      "species": "장수풍뎅이유충"
     },
     {
       "id": "3ee4e41177ce8ef2",
