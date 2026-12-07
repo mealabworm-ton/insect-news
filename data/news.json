@@ -1,6 +1,15 @@
 {
-  "updated_at": "2026.12.08 04:09",
+  "updated_at": "2026.12.08 06:07",
   "articles": [
+    {
+      "id": "e451f66a8b78eca7",
+      "category": "일반곤충",
+      "title": "부안누에타운, 14년 곤충 전시 역사를 한자리에… 제25회 특별전 ‘다시 만나는 곤충들’ 개최 !",
+      "source": "아시아통신",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA4S1ZXZ1N5X1o0YndOXzVxb2FiSTM3eUJQSkRCOTZGTVlGbXBWYWtyZGFJTDVCN3A4eC16ZW4zMGJ6UE0xM1Z3UmtmM3RIcE1GQUw5bWtTeTJQSFE?oc=5",
+      "published_ts": 1796653197,
+      "published_label": "2026.12.07"
+    },
     {
       "id": "b142f1a303cffa62",
       "category": "해외 동향",
@@ -392,15 +401,6 @@
       "published_label": "2026.11.10"
     },
     {
-      "id": "12dd618fd312edf3",
-      "category": "곤충산업·정책",
-      "title": "농식품부, 국내 곤충산업 591억 원 규모로 지속 성장··· 사료용 곤충산업 '65.3% 증가' 견인",
-      "source": "ototv.co.kr",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE82SlBZSW9FYW15Rk5VUkpEaWExdTl5QjN6aEtyTEM0V0RYRXJyVDhVX3lHazVDSmxBYndCeVBCbHR3WnJiQkNmRldraTJYLVhjRnp1LVA4RDM0WVE?oc=5",
-      "published_ts": 1794225009,
-      "published_label": "2026.11.09"
-    },
-    {
       "id": "a5f6d76fd48b43d5",
       "category": "곤충산업·정책",
       "title": "국내 곤충산업 591억 원 규모로 성장…사료용 `동애등에` 65.3% 증가",
@@ -497,6 +497,25 @@
       "title": "591억 원으로 커진 곤충산업…식용·사료용이 62%",
       "source": "데이터뉴스",
       "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1PRjk2OUY5WWxhV3J4blFWX3VNeDg2N3BQSDdTX2I0QXJTYU94WTdDVFBuTkluQldUNElJVUF4WjZ4cXNkM2pfaUJTMElST2lVb3lWUlFFVjVldldWRHB2ZlhNYTQ?oc=5",
+      "published_ts": 1794211200,
+      "published_label": "2026.11.09"
+    },
+    {
+      "id": "82c3e15ff197b51e",
+      "category": "식용곤충",
+      "title": "작년 곤충산업 591억원…사료용 ‘동애등에’ 식용 ‘고소애’ 성장세",
+      "source": "부산일보",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9OMlRkRXJNaW1hZkFjcllSRHVnclAyTndIYWgzdzRHVnRsWmJCWkZhVDBCWVZYT1BCc3VuYkJVVlBUMElvRjZneU43LXAxeHFBQ0F4RzhFYnNyMUJtQ1l3T3ZMM1QxNkFzSkFWejVXWUhSbjd6?oc=5",
+      "published_ts": 1794211200,
+      "published_label": "2026.11.09",
+      "species": "갈색거저리"
+    },
+    {
+      "id": "73808e286240deda",
+      "category": "곤충산업·정책",
+      "title": "농식품부, 국내 곤충산업 591억 원 규모로 지속 성장··· 사료용 곤충산업 '65.3% 증가' 견인",
+      "source": "코리아방송",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBwQ1lDeDl2MlQwSXYyM0tWb0FNZ0RGSWVIX0JWSXRFNE55dzJrZThOS0ppZm9fSjRYV2JOOXN2UWJTT2l1eUxwbWg2NTJIQ2NIcjBsR3NSWkJ6aXZQbEJsb0V2RGg3Sjg?oc=5",
       "published_ts": 1794211200,
       "published_label": "2026.11.09"
     },
@@ -625,16 +644,6 @@
       "source": "경기일보",
       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBjWDVucEw0WkQ0TTRzb2hiUlRLVV9wR3ljR3ZiYm9GQ2c4YmctNU0zTEVJbk11NUNnN1hyNjR2WHo3am42NENzUzJfTllFVFdKN1NXcFZpTGZBS0U?oc=5",
       "published_ts": 1794211200,
-      "published_label": "2026.11.09",
-      "species": "갈색거저리"
-    },
-    {
-      "id": "82c3e15ff197b51e",
-      "category": "식용곤충",
-      "title": "작년 곤충산업 591억원…사료용 ‘동애등에’ 식용 ‘고소애’ 성장세",
-      "source": "부산일보",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9OMlRkRXJNaW1hZkFjcllSRHVnclAyTndIYWgzdzRHVnRsWmJCWkZhVDBCWVZYT1BCc3VuYkJVVlBUMElvRjZneU43LXAxeHFBQ0F4RzhFYnNyMUJtQ1l3T3ZMM1QxNkFzSkFWejVXWUhSbjd6?oc=5",
-      "published_ts": 1794190537,
       "published_label": "2026.11.09",
       "species": "갈색거저리"
     },
@@ -993,15 +1002,6 @@
       "published_ts": 1791270000,
       "published_label": "2026.10.06",
       "species": ""
-    },
-    {
-      "id": "ba9b14170d67a459",
-      "category": "일반곤충",
-      "title": "강원특별자치도 자연환경연구공원, 17일 곤충체험 행사 개최",
-      "source": "강원일보",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9oaTdvakxIQkQycVBmNC1MekNNQmRwRENBWWNyaW5xRjhoNE0tNG1DQTQwX0VaMEkxODRnelFrdkV5MUdXZjJZTVpWWFYyeHROWFlLY2dqUFFqTnc?oc=5",
-      "published_ts": 1791270000,
-      "published_label": "2026.10.06"
     },
     {
       "id": "f51b7ee4debb3b0f",
@@ -1364,10 +1364,10 @@
       "species": ""
     },
     {
-      "id": "9e684a9e4bbae0da",
+      "id": "6495f034d124d184",
       "category": "식용곤충",
       "title": "농진청, 쌍별귀뚜라미 대체할 국내 서식종 ‘뚱보귀뚜라미’ 발굴",
-      "source": "BBS 불교방송",
+      "source": "BBS불교방송",
       "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5hQmRCMVU2eEJaaXNNaHVob1p3X2ZqOF9PUGltV1FoVnFrN3pwV0hoX2ZBbE1kN3ZxNzdsbEtUSHVIYlNydzU1TXlVSnBfbmY0RXV5X0JCQ19WUHJuWjZIUnYxNWl2Z014ZEpR?oc=5",
       "published_ts": 1768896000,
       "published_label": "2026.01.20",
