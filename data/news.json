@@ -1,6 +1,25 @@
 {
-  "updated_at": "2026.12.07 10:06",
+  "updated_at": "2026.12.07 12:06",
   "articles": [
+    {
+      "id": "b142f1a303cffa62",
+      "category": "해외 동향",
+      "title": "Entumoro Turns Food Waste Into Fish Feed With Insect Protein",
+      "source": "매일경제",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1vdXRmYzVfSzk1M1B1TVA1OHc2a3o0WkRPRWFLcG5lSHJ0NWxOclhYQzRsUHNKejVscUI2QjdpTlYtckdqS0I3WFQ3eVJoTHd3QnZR?oc=5",
+      "published_ts": 1796609612,
+      "published_label": "2026.12.07"
+    },
+    {
+      "id": "9dfe8e16ed9a21fb",
+      "category": "식용곤충",
+      "title": "음식물 폐기물을 양어사료로…엔투모로, 곤충 단백질로 사료 시장 바꾼다",
+      "source": "매일경제",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE11c0hjS0tTSHJBaWxWV2VpeUUxWlBxS2FqTDZhT3E4YmxMYXhTY2ZIbzU2S3A4R1ZSMzRmekowbjFSM2JIT0p6eVNLMGpnM0I2ZWVqdFVB?oc=5",
+      "published_ts": 1796609612,
+      "published_label": "2026.12.07",
+      "species": ""
+    },
     {
       "id": "2490e0cfe9e45f0f",
       "category": "식용곤충",
@@ -281,16 +300,6 @@
       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1BSFhQTTlvSHVxelF2a2VRd3ZST1hpd1IydFVFak1rUk1hRm02MGJUSkhYUkt5SlQxS0pvZmJRalFEUlRSX3VWWTA2UDA2UFVNLWtHQjB6aFlqWWgwX1k2MHdBRmlNeFZYX2hqRw?oc=5",
       "published_ts": 1794470400,
       "published_label": "2026.11.12"
-    },
-    {
-      "id": "a746824569b55e4b",
-      "category": "식용곤충",
-      "title": "[FI 창간9주년특집ⅢㅣK-푸드, 성장의 내실을 묻다] 식용곤충을 기능성 원료로…한미양행, ‘고객 맞춤형 건기식’으로 수출 확장",
-      "source": "푸드아이콘",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBiZWFYdXZuZ2t5WGxNQV94S2drYWJRc1lvR2ZPVjliRnBiOGdiblQxM3NKRWZZMzFEZk85bjl4d0w5YjVsaUw5RXdNQS1mSU55emREbzlxeEFGcUxySXRfS0c4RFhJclhrVWNKag?oc=5",
-      "published_ts": 1794470400,
-      "published_label": "2026.11.12",
-      "species": ""
     },
     {
       "id": "7a8db99b6bcb742f",
@@ -1004,6 +1013,15 @@
       "published_label": "2026.10.01"
     },
     {
+      "id": "a3b0d1c922247362",
+      "category": "해외 동향",
+      "title": "Insect protein",
+      "source": "BusinessWorld",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBNamlqcGtud09yeHU0RVFxSWlfME9jbHowY0tQQ2VPVTdZQ29BQ3B6aVQ2cURlTGZxaEV3RFNKMGtpUWlLdzYybWoyazg5dWVNSlZKOUVfWGpYMVU3MzlJOGh4bWhnVTFOQXh3enJBVUtpcUlH?oc=5",
+      "published_ts": 1790838000,
+      "published_label": "2026.10.01"
+    },
+    {
       "id": "9b6d34d3ea6a253f",
       "category": "해외 동향",
       "title": "SAFRIC 2026: Insectafriq to host the first African Edible Insects Fair in Abidjan on 4–5 December",
@@ -1164,24 +1182,6 @@
       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUW9KUXk0NHVyYkphU2hCUlFjYnhkRnczbkVtb2tocHpXRVlaLUNOUWJ3dkxaX1Q2bnc3VVZQMlNtOEUyUmJrYjl0RDRGaEdDWkhqM1paTTBQX3oxYkRUTWlJY1B6VkhNU3FPQzk1aFlBTGVaeHhvMnNOTy02LTZDX3dSR0I3QjRwUmRYNURuSGNFSkNMa2MxeWZBcHFJdWowZWhwS3JQS3hLYm9UV0h6ODd2TkowYm14UHZV?oc=5",
       "published_ts": 1788418800,
       "published_label": "2026.09.03"
-    },
-    {
-      "id": "089d45c72acda19e",
-      "category": "해외 동향",
-      "title": "Beta Bugs boosts insect protein ambitions with new funding and partnership",
-      "source": "All about feed",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUWlJdVVoOWRyaEhaN2hXQWdQYl8yNlo1REQ4RGpUWHNRQUdzY1lmWHRQZ3lGU2N3Y2MwRFNDUlY0ZlZGb2pBaHh0VkZxVlhtYmhMSi1KNkZMejk3QlRXU2RUQmdzWENmcHVBSkIwSUV1LWZIRm9hM053bWF3TGpyU0tHaHp1TmZvZ2RHTm9hSmxDY3VsTmx4eDE1aE01WUpLZjdORDNoVmtDOHBBOEE?oc=5",
-      "published_ts": 1787641200,
-      "published_label": "2026.08.25"
-    },
-    {
-      "id": "0a0828b8864404df",
-      "category": "해외 동향",
-      "title": "IAEA research project to develop hazard detection for edible insects",
-      "source": "American Nuclear Society -- ANS",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNOWY1LTNTZHo4Z1hnaEI1Tm5lM0dwYlpqUmxVLThKdHlDYUhvQ3pKMDk2bS1POFAzb29NZWVTSkpDcm1mc1I4TEtyYUp4Y2UtMEppcDlIN010M01xVjJRd2NsU3h1cTlrcG5mOVdhaEV4OTFSYmZOU0dkaXNuM2Jtd3ZqWFNwenFOSUlqOEhKR2FKQUphREdNWEtudjNQWVBGUUNXRGRmODZzdGRiejR5STk5eHR3dDgyZXc?oc=5",
-      "published_ts": 1787295600,
-      "published_label": "2026.08.21"
     },
     {
       "id": "cb824551c40dcf29",
