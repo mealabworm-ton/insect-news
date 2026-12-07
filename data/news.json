@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026.12.08 00:06",
+  "updated_at": "2026.12.08 02:08",
   "articles": [
     {
       "id": "b142f1a303cffa62",
@@ -274,16 +274,6 @@
       "published_label": "2026.11.12"
     },
     {
-      "id": "a746824569b55e4b",
-      "category": "식용곤충",
-      "title": "[FI 창간9주년특집ⅢㅣK-푸드, 성장의 내실을 묻다] 식용곤충을 기능성 원료로…한미양행, ‘고객 맞춤형 건기식’으로 수출 확장",
-      "source": "푸드아이콘",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBiZWFYdXZuZ2t5WGxNQV94S2drYWJRc1lvR2ZPVjliRnBiOGdiblQxM3NKRWZZMzFEZk85bjl4d0w5YjVsaUw5RXdNQS1mSU55emREbzlxeEFGcUxySXRfS0c4RFhJclhrVWNKag?oc=5",
-      "published_ts": 1794470400,
-      "published_label": "2026.11.12",
-      "species": ""
-    },
-    {
       "id": "7a8db99b6bcb742f",
       "category": "식용곤충",
       "title": "농진청, ‘곤충 단백질’로 특수의료용도식품 시장 공략",
@@ -511,16 +501,6 @@
       "published_label": "2026.11.09"
     },
     {
-      "id": "82c3e15ff197b51e",
-      "category": "식용곤충",
-      "title": "작년 곤충산업 591억원…사료용 ‘동애등에’ 식용 ‘고소애’ 성장세",
-      "source": "부산일보",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9OMlRkRXJNaW1hZkFjcllSRHVnclAyTndIYWgzdzRHVnRsWmJCWkZhVDBCWVZYT1BCc3VuYkJVVlBUMElvRjZneU43LXAxeHFBQ0F4RzhFYnNyMUJtQ1l3T3ZMM1QxNkFzSkFWejVXWUhSbjd6?oc=5",
-      "published_ts": 1794211200,
-      "published_label": "2026.11.09",
-      "species": "갈색거저리"
-    },
-    {
       "id": "6f65ad2367a5a11f",
       "category": "곤충산업·정책",
       "title": "국내 곤충산업 591억원 규모로 성장…동애등에 판매 65% 증가",
@@ -645,6 +625,16 @@
       "source": "경기일보",
       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBjWDVucEw0WkQ0TTRzb2hiUlRLVV9wR3ljR3ZiYm9GQ2c4YmctNU0zTEVJbk11NUNnN1hyNjR2WHo3am42NENzUzJfTllFVFdKN1NXcFZpTGZBS0U?oc=5",
       "published_ts": 1794211200,
+      "published_label": "2026.11.09",
+      "species": "갈색거저리"
+    },
+    {
+      "id": "82c3e15ff197b51e",
+      "category": "식용곤충",
+      "title": "작년 곤충산업 591억원…사료용 ‘동애등에’ 식용 ‘고소애’ 성장세",
+      "source": "부산일보",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9OMlRkRXJNaW1hZkFjcllSRHVnclAyTndIYWgzdzRHVnRsWmJCWkZhVDBCWVZYT1BCc3VuYkJVVlBUMElvRjZneU43LXAxeHFBQ0F4RzhFYnNyMUJtQ1l3T3ZMM1QxNkFzSkFWejVXWUhSbjd6?oc=5",
+      "published_ts": 1794190537,
       "published_label": "2026.11.09",
       "species": "갈색거저리"
     },
@@ -908,6 +898,16 @@
       "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4tYnpiX0JMbWRjVTBpajBVN2dkRlFQOGpEd3JxeUM3Z1NsWlVHendFVE1teFAzaWRORnJVaEd6TkNPMnZWSkh1OUQ3VTEtN3VjTUotaEtmeXZVbG1wd1JfYWpHX0hQUzQ2eUE?oc=5",
       "published_ts": 1792298171,
       "published_label": "2026.10.18"
+    },
+    {
+      "id": "a3d1f96ee59649d0",
+      "category": "식용곤충",
+      "title": "해썹인증원, 식용곤충 안전관리 인증 성과로 ESG 혁신정책 우수상",
+      "source": "푸드투데이",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1uSHhaTzB0aW5XZ3k1WkNSMjJDQkxoQ0paUl93U0dBZ25BM3dlUVg3N2ZhbWRNdFNqUDRFd2VnRldqMHV0a0lRM3htQzhCUXQ2bEZ3bFpyLVZEUzlianRwdE1fdTRNdw?oc=5",
+      "published_ts": 1792134000,
+      "published_label": "2026.10.16",
+      "species": ""
     },
     {
       "id": "df29e4aa566771ab",
