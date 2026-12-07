@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026.12.08 06:07",
+  "updated_at": "2026.12.08 08:07",
   "articles": [
     {
       "id": "e451f66a8b78eca7",
@@ -8,15 +8,6 @@
       "source": "아시아통신",
       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA4S1ZXZ1N5X1o0YndOXzVxb2FiSTM3eUJQSkRCOTZGTVlGbXBWYWtyZGFJTDVCN3A4eC16ZW4zMGJ6UE0xM1Z3UmtmM3RIcE1GQUw5bWtTeTJQSFE?oc=5",
       "published_ts": 1796653197,
-      "published_label": "2026.12.07"
-    },
-    {
-      "id": "b142f1a303cffa62",
-      "category": "해외 동향",
-      "title": "Entumoro Turns Food Waste Into Fish Feed With Insect Protein",
-      "source": "매일경제",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1vdXRmYzVfSzk1M1B1TVA1OHc2a3o0WkRPRWFLcG5lSHJ0NWxOclhYQzRsUHNKejVscUI2QjdpTlYtckdqS0I3WFQ3eVJoTHd3QnZR?oc=5",
-      "published_ts": 1796609612,
       "published_label": "2026.12.07"
     },
     {
@@ -732,6 +723,16 @@
       "species": "갈색거저리"
     },
     {
+      "id": "81f96bbe81188371",
+      "category": "식용곤충",
+      "title": "감귤꽃꿀 크림에 수벌번데기까지…카페 후식으로 넓힌 양봉산물",
+      "source": "한국영농신문",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1UVTNHN3dKQ2puY2RYWjZ4THpTbE1WcTBrRnhfekhmMFNrYldhYm1NMG9LRWN6SnkyUm1jUEl2TnBIT3V2OVc5cUxSQXBIWW5sZGwtMjRJaDRJVHNoWmExUnRjMk1wSVg5Zm1WYVRB?oc=5",
+      "published_ts": 1793343600,
+      "published_label": "2026.10.30",
+      "species": "수벌번데기"
+    },
+    {
       "id": "3aff8fc43e240b47",
       "category": "일반곤충",
       "title": "자연수정벌, 청송사과축제서 뒤영벌 체험·화분매개곤충 전시 운영",
@@ -1184,6 +1185,15 @@
       "published_label": "2026.09.03"
     },
     {
+      "id": "089d45c72acda19e",
+      "category": "해외 동향",
+      "title": "Beta Bugs boosts insect protein ambitions with new funding and partnership",
+      "source": "All about feed",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUWlJdVVoOWRyaEhaN2hXQWdQYl8yNlo1REQ4RGpUWHNRQUdzY1lmWHRQZ3lGU2N3Y2MwRFNDUlY0ZlZGb2pBaHh0VkZxVlhtYmhMSi1KNkZMejk3QlRXU2RUQmdzWENmcHVBSkIwSUV1LWZIRm9hM053bWF3TGpyU0tHaHp1TmZvZ2RHTm9hSmxDY3VsTmx4eDE1aE01WUpLZjdORDNoVmtDOHBBOEE?oc=5",
+      "published_ts": 1787641200,
+      "published_label": "2026.08.25"
+    },
+    {
       "id": "cb824551c40dcf29",
       "category": "식용곤충",
       "title": "'골칫거리 참치 부산물' 식용곤충 사료로 변신",
@@ -1321,16 +1331,6 @@
       "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5vZWJiWW0zVC1Sbkdna0p4RDU4Y3VUeV9NR2Y4eVR6M1d4NmNyQ1FjRDRxUW5wcmFpaW55R1NRTlo4MVA3YVNqQlpoc0hGWnJYME1IWjFzRURLN21zemRRZEdjVnhOTF9Z?oc=5",
       "published_ts": 1776754800,
       "published_label": "2026.04.21",
-      "species": "수벌번데기"
-    },
-    {
-      "id": "50bb931eb15ae66b",
-      "category": "식용곤충",
-      "title": "‘수벌번데기’, 양봉농가 신 소득원으로 재탄생",
-      "source": "농업인신문",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE95MmxTSFRrSnRYblVBQVNzMXE4c19zd3M4dkwybUI2Tm5BMFdWbWM0dlNxbDR5dGRoczRsY0ROeDNKM2JXeEFoRlloaVloazFpTFJKOEJmZHRCb05uYTJrUll3X0NOS2s4U3VFQXp3?oc=5",
-      "published_ts": 1776409200,
-      "published_label": "2026.04.17",
       "species": "수벌번데기"
     },
     {
