@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026.12.08 12:06",
+  "updated_at": "2026.12.08 14:09",
   "articles": [
     {
       "id": "e451f66a8b78eca7",
@@ -48,15 +48,6 @@
       "published_ts": 1796546181,
       "published_label": "2026.12.06",
       "species": ""
-    },
-    {
-      "id": "da39b00936b54903",
-      "category": "일반곤충",
-      "title": "무심코 지나쳤던 산속 비탈길…삽으로 파내자 놀라운 광경 펼쳐졌다 (사진)",
-      "source": "위키트리",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE50R29CTTJnTXI0UkxackhJeF9TMFltYVhWcGR3a2FnSjN6S012d0hJdkdic2xqckJ0cWNSUWMtLVFZdHkwa2ZxWm5zbk5FVjdibnpZZDhR?oc=5",
-      "published_ts": 1796475600,
-      "published_label": "2026.12.05"
     },
     {
       "id": "54c8764c7cf6cf73",
@@ -686,15 +677,6 @@
       "published_label": "2026.11.01"
     },
     {
-      "id": "661e8096ad24fc4d",
-      "category": "일반곤충",
-      "title": "비단벌레·몰포나비 관찰해볼까",
-      "source": "충청타임즈",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1GVHpUd1NpazhUTy1vMTczTTc5RjhtME1Lc21KVjZyNi1BX0N1bjJnaXJrMXh3VDVMR0tCZ05BOURWQV8yenRyMGVsTUtzckxVUk5acS1WSzBJNzA5TXlQTy1rZXNUUUI3?oc=5",
-      "published_ts": 1793516400,
-      "published_label": "2026.11.01"
-    },
-    {
       "id": "518995767ea7db9a",
       "category": "일반곤충",
       "title": "충북아쿠아리움, '희귀곤충 특별전' 개최…57종 152점 전시",
@@ -882,6 +864,15 @@
       "published_label": "2026.10.22"
     },
     {
+      "id": "37cf4e5d55374d4b",
+      "category": "일반곤충",
+      "title": "여주시, 축산악취 저감·곤충체험 시범사업 확산 모색",
+      "source": "뉴스웍스",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE05VDZyWEhGX1FnZU1LdnFNUi1oOE9URndsQldjR2NEdW5GUnlXMlQ2MW1BNGliT3FJUnRvQW1QSEs5TkJyTlpnZERqRzlvRXNKd18zVW41amVRdDZCaTdoa2RoUGM2YUJna1d5Q2pic9IBc0FVX3lxTE9ubk1zaXNpclJTRjBXVXRaMndTalJ3NWEzTzF1OV83aHdPeDNJbnhIbU5ZU0pZajVvYVdYZjZzLTlrLWtHeHBxMXBxcG9XZmFYOGdVQ1ZySXk3WmVJc2JCaTUwSWVBalJvU3Y2QVV3ZjMzOTg?oc=5",
+      "published_ts": 1792652400,
+      "published_label": "2026.10.22"
+    },
+    {
       "id": "df0e98debb006c14",
       "category": "식용곤충",
       "title": "동아보건대, 식용곤충으로 미래 먹거리 산업 알린다",
@@ -996,6 +987,15 @@
       "species": ""
     },
     {
+      "id": "ba9b14170d67a459",
+      "category": "일반곤충",
+      "title": "강원특별자치도 자연환경연구공원, 17일 곤충체험 행사 개최",
+      "source": "강원일보",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9oaTdvakxIQkQycVBmNC1MekNNQmRwRENBWWNyaW5xRjhoNE0tNG1DQTQwX0VaMEkxODRnelFrdkV5MUdXZjJZTVpWWFYyeHROWFlLY2dqUFFqTnc?oc=5",
+      "published_ts": 1791270000,
+      "published_label": "2026.10.06"
+    },
+    {
       "id": "f51b7ee4debb3b0f",
       "category": "해외 동향",
       "title": "FarmInsect’s insolvency renews skepticism on financial viability of insect-based feed production",
@@ -1030,6 +1030,15 @@
       "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPbGxrbEJsOEJaZ0hHa1NuTExOSng1cUdLWl9BbkZLdlRFUnhJLUJPbUVWX3RLaXFMT0Z1aEttMnhjQ2tOLTkzS21MRGhEdWFuN2JvUU1fUGFSbnBRZU1BR0dzM0tEdVlCcjF0cW9BNi10Q1R3WVdxUGVaMWIwMllncUFTTzRXcVl5MVE?oc=5",
       "published_ts": 1790751600,
       "published_label": "2026.09.30"
+    },
+    {
+      "id": "05d3e9453d2e7798",
+      "category": "해외 동향",
+      "title": "‘Lovebug Recipe’ Appears … Is the Age of Edible Insects Really Coming?",
+      "source": "헬스조선",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQeFdfMUVBZl9yUzN0ODNtbWdUVEhZTlhrQzRZMU1uRlFaNmhMWDRyajh1cGJBaW44VV9oVmlwRUxBc1NqRU4zY2Z0RV9uZU5CMmZhdGx5UkNtTU1WYnhMTHR6NU5wTmEwTUdJYjZzOUpLY2RmX0NTNVFSQ1NJdDdXcDVvWDF5eXBsMUE?oc=5",
+      "published_ts": 1790665200,
+      "published_label": "2026.09.29"
     },
     {
       "id": "d8c854749beda125",
@@ -1185,15 +1194,6 @@
       "published_label": "2026.09.03"
     },
     {
-      "id": "089d45c72acda19e",
-      "category": "해외 동향",
-      "title": "Beta Bugs boosts insect protein ambitions with new funding and partnership",
-      "source": "All about feed",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUWlJdVVoOWRyaEhaN2hXQWdQYl8yNlo1REQ4RGpUWHNRQUdzY1lmWHRQZ3lGU2N3Y2MwRFNDUlY0ZlZGb2pBaHh0VkZxVlhtYmhMSi1KNkZMejk3QlRXU2RUQmdzWENmcHVBSkIwSUV1LWZIRm9hM053bWF3TGpyU0tHaHp1TmZvZ2RHTm9hSmxDY3VsTmx4eDE1aE01WUpLZjdORDNoVmtDOHBBOEE?oc=5",
-      "published_ts": 1787641200,
-      "published_label": "2026.08.25"
-    },
-    {
       "id": "cb824551c40dcf29",
       "category": "식용곤충",
       "title": "'골칫거리 참치 부산물' 식용곤충 사료로 변신",
@@ -1284,6 +1284,16 @@
       "species": "풀무치"
     },
     {
+      "id": "405fb90dee887eed",
+      "category": "식용곤충",
+      "title": "풀무치, 10번째 식용곤충 등재 \"단백질 불포화지방산 풍부\"",
+      "source": "소셜타임스",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1JM2ZNenNWSEljYWNBSnRSd01Qa19HSGdhYnp3X1RlRVNTWU5TaHIxTW5UZm5TTlhEM3BaQU1ZZnpObDdtdm1LNDJvRDQ1UUt5M0hkSEdYRnFkNFVoZ3gzZHRxY1BrZWFrb1g0cjRwVQ?oc=5",
+      "published_ts": 1780470000,
+      "published_label": "2026.06.03",
+      "species": "풀무치"
+    },
+    {
       "id": "f8896e6f64c45992",
       "category": "식용곤충",
       "title": "'풀무치' 일반식품 원료 등재…10번째 식용곤충 됐다",
@@ -1304,16 +1314,6 @@
       "species": "풀무치"
     },
     {
-      "id": "c8801b5f6f389e8a",
-      "category": "식용곤충",
-      "title": "‘풀무치’ 국내 10번째 식용곤충 등재",
-      "source": "세계일보",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9hQmxrNGNsdEh3VUkya1Y4MWJUU2V0cFh0QjFfTHNCLTRLTElfTjlOeV9uZVF1WjB6OTZOajNMUWdza2x4WkxHNmdJWGJiNzFXaFJKem1TbXbSAVRBVV95cUxNUzM1SVdtdVhZVHBVYUQ1OFVNcExHSGxjRno0T0g1dXFNb21tcWZkU2prd1pKOHhuSVhMbW9FV3BMX1B3R0NueFFUN2hhM1VLd0ZFbFI?oc=5",
-      "published_ts": 1780383600,
-      "published_label": "2026.06.02",
-      "species": "풀무치"
-    },
-    {
       "id": "07d60de27277673d",
       "category": "식용곤충",
       "title": "중국산 냉동 누에번데기 아니었네..알고보니 산누에나방 번데기 5200kg, 회수조치",
@@ -1324,13 +1324,13 @@
       "species": "누에번데기"
     },
     {
-      "id": "a1da659796508319",
+      "id": "50bb931eb15ae66b",
       "category": "식용곤충",
-      "title": "버려지던 수벌번데기, 양봉농가 새 소득원으로",
-      "source": "축산신문",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5vZWJiWW0zVC1Sbkdna0p4RDU4Y3VUeV9NR2Y4eVR6M1d4NmNyQ1FjRDRxUW5wcmFpaW55R1NRTlo4MVA3YVNqQlpoc0hGWnJYME1IWjFzRURLN21zemRRZEdjVnhOTF9Z?oc=5",
-      "published_ts": 1776754800,
-      "published_label": "2026.04.21",
+      "title": "‘수벌번데기’, 양봉농가 신 소득원으로 재탄생",
+      "source": "농업인신문",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE95MmxTSFRrSnRYblVBQVNzMXE4c19zd3M4dkwybUI2Tm5BMFdWbWM0dlNxbDR5dGRoczRsY0ROeDNKM2JXeEFoRlloaVloazFpTFJKOEJmZHRCb05uYTJrUll3X0NOS2s4U3VFQXp3?oc=5",
+      "published_ts": 1776409200,
+      "published_label": "2026.04.17",
       "species": "수벌번데기"
     },
     {
