@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026.12.08 08:07",
+  "updated_at": "2026.12.08 10:06",
   "articles": [
     {
       "id": "e451f66a8b78eca7",
@@ -48,6 +48,15 @@
       "published_ts": 1796546181,
       "published_label": "2026.12.06",
       "species": ""
+    },
+    {
+      "id": "da39b00936b54903",
+      "category": "일반곤충",
+      "title": "무심코 지나쳤던 산속 비탈길…삽으로 파내자 놀라운 광경 펼쳐졌다 (사진)",
+      "source": "위키트리",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE50R29CTTJnTXI0UkxackhJeF9TMFltYVhWcGR3a2FnSjN6S012d0hJdkdic2xqckJ0cWNSUWMtLVFZdHkwa2ZxWm5zbk5FVjdibnpZZDhR?oc=5",
+      "published_ts": 1796475600,
+      "published_label": "2026.12.05"
     },
     {
       "id": "54c8764c7cf6cf73",
@@ -620,11 +629,11 @@
       "published_label": "2026.11.09"
     },
     {
-      "id": "34382957cb133e97",
+      "id": "2f54393a8ffeb245",
       "category": "곤충산업·정책",
-      "title": "지난해 국내 곤충시장 591억…전년비 11.8%↑",
-      "source": "뉴스웍스",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1QOXlPVVVHbXBFc080SUxQUy1yaXZCUmJKNnY5dHBqcnpUb1ltX01MaWFsbVg5WmI2SENZeUI3M2FXMnV6Q1cyYnlrYjMzTjNxckJjU3NqNldBWW1sQlhLMjVOWW5PLUpaaHBqLUpuTdIBc0FVX3lxTE5XLWNQRk44aVdDbnU3aFVDV3VsYUxjRUJjU2ZOMzZ2UDlxQ2RtbXpDVnhiNEItellIcGVSOFEwV0ZSdTNycHVMWW5GUXQybzZMMnQ0UHdRVGtjMV83YklHSnlmZE1Tb0hzVUpXbkdCR0ZzYUU?oc=5",
+      "title": "곤충산업 591억 원으로 커졌다…업체 줄었지만 평균 매출 16.7%↑",
+      "source": "연합투데이",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8zMlBZb1FxLUhURUhKOEV2SkRrdk1KbThERVF0LTNvRW8ybmFWdGpSdnNrSHZIVWgzamNEbzNrc1N5bVpWWFJKYXRwa1BlWWwyNmsxeERmcEpwWlQ3NWZIOGxNVTZuNExjV0k00gFvQVVfeXFMTW9ZaHFHM3BCSnY3clVfZVRpZmlxclN4eWI1TnRPalY3bnBwNks2ZV8xVXc0SWxnUWk3cUpYbTlkWnVqLXNrVTZWbWF0cnJmUzF4REZ1YzNvemNWRm4xM01ZQXB6MXdCWktrYUU4U1ZZ?oc=5",
       "published_ts": 1794211200,
       "published_label": "2026.11.09"
     },
@@ -878,15 +887,6 @@
       "title": "축사 악취 줄이고 곤충 체험 넓힌다…여주시, 농업기술 현장 점검",
       "source": "팔당유역신문",
       "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9Kb2Zyd3JzeTVoLVU0RlBRT214dWpEdk5LT2h4Y3dhOE9ZWGE2SjM1UEw3M21lUDkyUF81b2hhR1ZoVEJoNFJOTVpQWlM1d1pUYzFLTk5XWE84eVpwVm14cDl5Z0Z0bzRGTzBr?oc=5",
-      "published_ts": 1792652400,
-      "published_label": "2026.10.22"
-    },
-    {
-      "id": "37cf4e5d55374d4b",
-      "category": "일반곤충",
-      "title": "여주시, 축산악취 저감·곤충체험 시범사업 확산 모색",
-      "source": "뉴스웍스",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE05VDZyWEhGX1FnZU1LdnFNUi1oOE9URndsQldjR2NEdW5GUnlXMlQ2MW1BNGliT3FJUnRvQW1QSEs5TkJyTlpnZERqRzlvRXNKd18zVW41amVRdDZCaTdoa2RoUGM2YUJna1d5Q2pic9IBc0FVX3lxTE9ubk1zaXNpclJTRjBXVXRaMndTalJ3NWEzTzF1OV83aHdPeDNJbnhIbU5ZU0pZajVvYVdYZjZzLTlrLWtHeHBxMXBxcG9XZmFYOGdVQ1ZySXk3WmVJc2JCaTUwSWVBalJvU3Y2QVV3ZjMzOTg?oc=5",
       "published_ts": 1792652400,
       "published_label": "2026.10.22"
     },
