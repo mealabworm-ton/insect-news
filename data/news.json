@@ -1,6 +1,24 @@
 {
-  "updated_at": "2026.12.09 06:09",
+  "updated_at": "2026.12.09 08:06",
   "articles": [
+    {
+      "id": "673ebc62fdf3225f",
+      "category": "일반곤충",
+      "title": "충북농기원, 국내 최초 장수풍뎅이 신품종 ‘붉은장수’ 등록",
+      "source": "문화일보",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9rWEFPME1HeXJDdnM1b1pqaklOUm81M3FKOHRyYXp2Wnl4LUp2NGc5dmpRUG13Y0pBdTlSdW8ydXhfcGRkWTdYeDhnWW5wcmxL?oc=5",
+      "published_ts": 1796767095,
+      "published_label": "2026.12.09"
+    },
+    {
+      "id": "6deb54a3d9040071",
+      "category": "일반곤충",
+      "title": "충북농기원, 국내 최초 장수풍뎅이 신품종 ‘붉은장수’ 등록",
+      "source": "메가충청뉴스",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1KMHRCNkZISFp3NFpEU0NrT3dHNFdJWmM0QWkzeW1GZzVSTFpYQVROQVBBUWs5cER1c212Qk80N3g1SkZTVzkxTHN2SUxOSUZpa3BsdHFiUnYwLXVsUElGSzZsVTM4aDdFYlJOWA?oc=5",
+      "published_ts": 1796764301,
+      "published_label": "2026.12.09"
+    },
     {
       "id": "e451f66a8b78eca7",
       "category": "일반곤충",
@@ -959,34 +977,6 @@
       "species": ""
     },
     {
-      "id": "ba9b14170d67a459",
-      "category": "일반곤충",
-      "title": "강원특별자치도 자연환경연구공원, 17일 곤충체험 행사 개최",
-      "source": "강원일보",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9oaTdvakxIQkQycVBmNC1MekNNQmRwRENBWWNyaW5xRjhoNE0tNG1DQTQwX0VaMEkxODRnelFrdkV5MUdXZjJZTVpWWFYyeHROWFlLY2dqUFFqTnc?oc=5",
-      "published_ts": 1791270000,
-      "published_label": "2026.10.06"
-    },
-    {
-      "id": "4edbf4b80027c607",
-      "category": "식용곤충",
-      "title": "감으로 키우던 ‘밀웜’, AI가 원스톱으로…곤충도 스마트팩토리 시대",
-      "source": "조선일보",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOQW1qZU5oZ2RrOGpxY3M0Wm9fSDRzMWplUDFpV0ZuY2xWdWVLdVhkR0hsczU5bGlwQlNvdVgzcDJhV2VCTzRYSDJ6aFN6TGg5QjQwT1VUR2lYTEpPdE9zcU5YOEtPWEVWS0l3endpT0Fnb0F4Ul9FLTc2M3E4WVFuMGF6NA?oc=5",
-      "published_ts": 1791270000,
-      "published_label": "2026.10.06",
-      "species": "갈색거저리"
-    },
-    {
-      "id": "3cc7c6191778b8d2",
-      "category": "일반곤충",
-      "title": "강원도 자연환경연구공원서 17일 곤충체험 행사",
-      "source": "G1방송",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4zeTBiQkdZbWFIUGJMZmdhQ0pVU1I0RlY2TmZaazlEdk9wYl9ZV0QySWZsVkJmZVZwUGFmQ2pzMEtkMU1kRWpRcl8wR21ubFBNNExaUnI1UmZ1X1BrbjNkdVI3SFA?oc=5",
-      "published_ts": 1791270000,
-      "published_label": "2026.10.06"
-    },
-    {
       "id": "f51b7ee4debb3b0f",
       "category": "해외 동향",
       "title": "FarmInsect’s insolvency renews skepticism on financial viability of insect-based feed production",
@@ -1012,6 +1002,16 @@
       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRkI0dkJ1LVhPTmRuZDRNSm1KTGhFTDh5aVNyYTVjSkxBSW9qbjdQdy00SkM4eVFZX0RHT3VXeVlkRUVaMkFBYzc0eUVDZGhMdjNmazRkeUtaYi1lUDhyRjZiYTFYb0hOYksxdGF2elFRcTFNMm4xTEg3R195VkZLZ3pPWThLdFZ6Q1BIZDYxY3ZfVzlaS2lDTnRodTZiNFZ3QUJOZkhkRjdUQ09sOTVqVzFTY1hTZl9RRURiMjJla2c?oc=5",
       "published_ts": 1790838000,
       "published_label": "2026.10.01"
+    },
+    {
+      "id": "36258260d4085371",
+      "category": "식용곤충",
+      "title": "고소애, ‘근력 유지’ 건강기능식품 기능성 원료 인정",
+      "source": "knongnews.com",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9CWjAzcnEyMlg3aXJ3VWpYay1LejRkWThpcUFmcVVJblV0d0pyOTctUVFLcUwxUkVkRkRGazhTV05YY1ZIUUJyVnFtbC0yZFo0RC1XM2Y3bTNpdFQzcVdEWFBNWko0NXJZTUlv?oc=5",
+      "published_ts": 1790838000,
+      "published_label": "2026.10.01",
+      "species": "갈색거저리"
     },
     {
       "id": "05d3e9453d2e7798",
