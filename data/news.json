@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026.12.08 10:06",
+  "updated_at": "2026.12.08 12:06",
   "articles": [
     {
       "id": "e451f66a8b78eca7",
@@ -175,15 +175,6 @@
       "title": "Could insects help turn Marlborough’s primary industry waste into animal feed?",
       "source": "NZ Herald",
       "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPcVhoamRhOGFZU01udnUzM1ExYnlGazVneWJuLTJTQ3lRX2loQ0ItWGRncC1rbW5VMjFLbnJlVlFEc1IxNmxRdndjcW1WbGRaZkJQMnpYWGFxd3pPLXJxUFZIX0dyalBIc2pHeHBLV2RyTi03VVg3Wm52OGEyWXFLb2RKcVFSTHVQWXVHX1B1Yjd2ckdIN2x0ZzF2SkhhQ3JlOWRUcU5SZzVLbS11a3FhM1lyb3lLWGpMaDhBNlNVWmkyN1J0YUJGWDY5bU81NDJNZWkwVlQ1ZDJLX0kxTjlUd3A2Rk9zZ2hMM0Nr?oc=5",
-      "published_ts": 1794988800,
-      "published_label": "2026.11.18"
-    },
-    {
-      "id": "065cc283ff182684",
-      "category": "해외 동향",
-      "title": "New insect protein plant opens in Finland",
-      "source": "Fish Farmer",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNdXViRmFxLVdaWHNjckhxdTJtTjJENEE3aXdkcU9yUlRPM3RlekdFRFdjNE9kNU5QcEFmN0dIVlhRN3k1TmMwd2JrWE1LS3VwdlpwVDR6ZEVubl9sWVpCa0tGSjVBc0JYeVFMQ3JOOWV5YmlTTEpMemFER0ZEVldING9PR1lrSjIya2JkdlR5NC11eDZYR3dqem9DNzZ4c2gtZFE?oc=5",
       "published_ts": 1794988800,
       "published_label": "2026.11.18"
     },
@@ -1108,6 +1099,15 @@
       "species": "수벌번데기"
     },
     {
+      "id": "ef3faced39623834",
+      "category": "해외 동향",
+      "title": "The contribution of edible insects to nutrition, diets and sustainable development in Zambia",
+      "source": "Frontiers",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOdmpqUHBXREhMZDEzQ3NObjNHMlZVZncwOEJDb05ocDVkLTFxckhBQlMxYmVidEE2VU85OWstUDNNQjBRTHZNeWhIenZub3QxMVljT3NHcXkzYTFzSjFxbTJqcXp2VHU1UVNXcWdORi1FUjFfVl81YzM3RHR5aERjTXpJc2NkNlhzcHNwMV82aDk3cDlfeGZnclI0TVc5MzNsLXZyaw?oc=5",
+      "published_ts": 1789367686,
+      "published_label": "2026.09.14"
+    },
+    {
       "id": "c6553255a6d188e0",
       "category": "식용곤충",
       "title": "‘밤꿀ㆍ수벌번데기’로 차린 한가위 별미 한상",
@@ -1344,13 +1344,13 @@
       "species": "쌍별귀뚜라미"
     },
     {
-      "id": "7cb08a4beca9b64c",
+      "id": "d3f5ea19211976b0",
       "category": "식용곤충",
-      "title": "[농진청] 사료 곤충 ‘뚱보귀뚜라미’ 실내 사육",
-      "source": "월간친환경",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1ab3N2YzJiSlpja2RudTJGZ3VNYUlpT3VDNHBjWDBod1hvaDRDb09xcUczNDBJemJsWENiU2NwcGw4aUJQcHM5NmRLQ25mb1RsRUJ4TkJCcDFNUU9SeTdhbThiZENqcjNEaVpmblYtYzZvZw?oc=5",
-      "published_ts": 1769155200,
-      "published_label": "2026.01.23",
+      "title": "농진청, 사료 곤충 ‘뚱보귀뚜라미’ 실내 사육 적정 조건 확립",
+      "source": "한국영농신문",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5QTmxzajlwTUtzclNmTVlYNzNreGs3Nmt4Y0hJNVFXNHNWMk1JcTRValZQaGFiRE9hZm5TLS1ScFo3akt1S19pM091aTNFRUlleEJ6bWNMRHBPd1BLVmFmQmktNUphd29YaU9xQmdn?oc=5",
+      "published_ts": 1769241600,
+      "published_label": "2026.01.24",
       "species": ""
     },
     {
@@ -1424,6 +1424,16 @@
       "species": "백강잠"
     },
     {
+      "id": "ffcfa89c75d58764",
+      "category": "식용곤충",
+      "title": "농진청, 수입 의존 ‘백강잠’ 국내 종균·대량생산 기술로 국산화 지원",
+      "source": "푸드아이콘",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5sbGhlLTZWR1ZkWjJ0X1E4WExQQVdUQXVFQ1dlUE9sd3F3MEV4XzhhVGRHRVdndFp2UmpTRkZZOEdqaHF0RUNzYTFSX00teGl2YV9HNFlLWkZaZnNKR1VVT3Z6eGVVR1lvcGo2QQ?oc=5",
+      "published_ts": 1757833200,
+      "published_label": "2025.09.14",
+      "species": "백강잠"
+    },
+    {
       "id": "547fb3bdc2c92baa",
       "category": "식용곤충",
       "title": "“장수풍뎅이 유충 신기해요”",
@@ -1434,23 +1444,13 @@
       "species": "장수풍뎅이유충"
     },
     {
-      "id": "7b59532fd26405fe",
+      "id": "6731c18585858658",
       "category": "식용곤충",
-      "title": "충북농기원, 덴소바이러스 피해 농가에 쌍별귀뚜라미 보급:중수청일보",
-      "source": "중수청일보",
-      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBWckpaY1pVaEF5QmJpVm5SX0xTQmdoTDAzME5oR0xSV2E1eWNFYTd3UVdWMnQ4bzFqWXlQZm1BYUp0bGUwcTFWUNIBZEFVX3lxTFBFcWlXR0oyc0ltS1dDa2tBV080NmgzZW5ZOUItb0ZBVHRzYXZaYTc5bktoUVIxcGtGQ1VuUldoTTk2NGdLUGlhWDlJc2FNUzktTTJucXkzcXBxblVuV0hVUGRsdEU?oc=5",
-      "published_ts": 1744786800,
-      "published_label": "2025.04.16",
-      "species": "쌍별귀뚜라미"
-    },
-    {
-      "id": "53207012c0d3653e",
-      "category": "식용곤충",
-      "title": "충북농기원, 덴소바이러스 피해 농가에 쌍별귀뚜라미 보급",
-      "source": "한방통신사",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9MSnlfeGVVa1hiLXlWZkFfNmhLYzhnbExJMUJWdlRPLVluZ1l2YXhreVBjUE9JdWY2S1dVWERNZzNiTmtiU2Jjdk5pbXZkaHh1U1JLbXJKUWExS3M?oc=5",
-      "published_ts": 1744786800,
-      "published_label": "2025.04.16",
+      "title": "반달소프트, 자동화 곤충사육 로봇 개발... 쌍별귀뚜라미 개체 수 감소 문제해결",
+      "source": "한국영농신문",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBISG92cEpXUE04R1RPb3I3R1ZqT080dzJVR0VYQnM3b3gtT0loM2MyTjBlTnBubG5KdVJVQjg2VFBOOUgySjUyTkRkT05JNmVVMGN1blhpMk8zQ1B4cXVfOFlrX3J3MVBjeTgzeGZn?oc=5",
+      "published_ts": 1732089600,
+      "published_label": "2024.11.20",
       "species": "쌍별귀뚜라미"
     },
     {
@@ -1484,16 +1484,6 @@
       "species": "장수풍뎅이유충"
     },
     {
-      "id": "5057d6bac568fb3e",
-      "category": "식용곤충",
-      "title": "경상국립대, ㈜엠씨이에 ‘슈퍼밀웜 기반 폐플라스틱 분해기술’ 이전",
-      "source": "뉴스경남",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9hYWhBSTgwUkN6Xy1RdW45R0tvZmp6eUhkeEJnRXA4SFpvcmhsRzZXel9VdnRxcnR4Q21ZRWJ5bGw1MkpOd09tMnpXVmxaMkI0NERYYkhLWm55Wk9lOWtqcENOUmhxWG9S?oc=5",
-      "published_ts": 1691305200,
-      "published_label": "2023.08.06",
-      "species": "아메리카왕거저리"
-    },
-    {
       "id": "428cd383b9f0bbd4",
       "category": "식용곤충",
       "title": "경상국립대, ㈜엠씨이에 ‘슈퍼밀웜 기반 폐플라스틱 분해기술’ 이전",
@@ -1512,6 +1502,16 @@
       "published_ts": 1593759600,
       "published_label": "2020.07.03",
       "species": "누에번데기"
+    },
+    {
+      "id": "8848c9ac09e0bb6d",
+      "category": "식용곤충",
+      "title": "‘고소애’보다도 큰 ‘아메리카왕거저리’, 책자로 소개",
+      "source": "대한급식신문",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5zMVo3YVJBbnJQc3FUMi02WEFhdWNXVllOMTVfNXc4TjVjTXVKWGZMVlZBWnFDMTM0YTdQMkFtSjhUV0paSnhUMktwUi1YWTJFdEhYQ1drakg2X0VzaHFwTm5QOXl5eEtzcUE?oc=5",
+      "published_ts": 1592809200,
+      "published_label": "2020.06.22",
+      "species": "아메리카왕거저리"
     }
   ]
 }
