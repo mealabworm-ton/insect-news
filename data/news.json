@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026.12.08 22:09",
+  "updated_at": "2026.12.09 00:09",
   "articles": [
     {
       "id": "e451f66a8b78eca7",
@@ -85,15 +85,6 @@
       "published_ts": 1796307967,
       "published_label": "2026.12.03",
       "species": ""
-    },
-    {
-      "id": "4df75e6c88aff923",
-      "category": "해외 동향",
-      "title": "Desert locust feed cuts rumen methane by 93% in lab study",
-      "source": "All about feed",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMkNfdm1fdS15SVIwd0tHczNUN3pUcXpQOFd3MmZfNEV0OVAwLTYtWlRDZ1hCMVc1SzFRMlkxUEZXYXlLT1hDcFBYZW5BZkFvbV93clNremJXSUtPSkRmeFRFQl8tNE5RRDY4V21RSXJHdXVoUzN5VENLQ1FlV0ppTl81Rmpxdzl0SERCaWJmWkFrd0xrcTNTVXhvZExnSm14NWhkUDAwOA?oc=5",
-      "published_ts": 1796212800,
-      "published_label": "2026.12.02"
     },
     {
       "id": "db94662b8528db44",
@@ -958,6 +949,15 @@
       "published_label": "2026.10.09"
     },
     {
+      "id": "3adc01628f2f771a",
+      "category": "일반곤충",
+      "title": "작은 곤충을 바라본 218개의 시선, 하나의 지구가 되다",
+      "source": "ikoreadaily.co.kr",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9qVTd4ZkNsTWF1UWFlclNZZ0NMX044VnNMT0lmeWNWS0h0WE53RXlHY2ZFNlh2akpNU0xhZW4tZlgtWmlVVEw1eXJJQ19UN09Cd1M1WUFwekVnR1c0V01SMU03US1vUk5IZHJtODJjdkNsQQ?oc=5",
+      "published_ts": 1791529200,
+      "published_label": "2026.10.09"
+    },
+    {
       "id": "e1ef9f8dc33537aa",
       "category": "식용곤충",
       "title": "[나눔축산, 축산 가치 바로 알리기] 밤꿀·수벌번데기, 영양 가치 주목",
@@ -995,15 +995,6 @@
       "published_ts": 1791270000,
       "published_label": "2026.10.06",
       "species": ""
-    },
-    {
-      "id": "ba9b14170d67a459",
-      "category": "일반곤충",
-      "title": "강원특별자치도 자연환경연구공원, 17일 곤충체험 행사 개최",
-      "source": "강원일보",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9oaTdvakxIQkQycVBmNC1MekNNQmRwRENBWWNyaW5xRjhoNE0tNG1DQTQwX0VaMEkxODRnelFrdkV5MUdXZjJZTVpWWFYyeHROWFlLY2dqUFFqTnc?oc=5",
-      "published_ts": 1791270000,
-      "published_label": "2026.10.06"
     },
     {
       "id": "4edbf4b80027c607",
@@ -1202,6 +1193,15 @@
       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUW9KUXk0NHVyYkphU2hCUlFjYnhkRnczbkVtb2tocHpXRVlaLUNOUWJ3dkxaX1Q2bnc3VVZQMlNtOEUyUmJrYjl0RDRGaEdDWkhqM1paTTBQX3oxYkRUTWlJY1B6VkhNU3FPQzk1aFlBTGVaeHhvMnNOTy02LTZDX3dSR0I3QjRwUmRYNURuSGNFSkNMa2MxeWZBcHFJdWowZWhwS3JQS3hLYm9UV0h6ODd2TkowYm14UHZV?oc=5",
       "published_ts": 1788418800,
       "published_label": "2026.09.03"
+    },
+    {
+      "id": "089d45c72acda19e",
+      "category": "해외 동향",
+      "title": "Beta Bugs boosts insect protein ambitions with new funding and partnership",
+      "source": "All about feed",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUWlJdVVoOWRyaEhaN2hXQWdQYl8yNlo1REQ4RGpUWHNRQUdzY1lmWHRQZ3lGU2N3Y2MwRFNDUlY0ZlZGb2pBaHh0VkZxVlhtYmhMSi1KNkZMejk3QlRXU2RUQmdzWENmcHVBSkIwSUV1LWZIRm9hM053bWF3TGpyU0tHaHp1TmZvZ2RHTm9hSmxDY3VsTmx4eDE1aE01WUpLZjdORDNoVmtDOHBBOEE?oc=5",
+      "published_ts": 1787641200,
+      "published_label": "2026.08.25"
     },
     {
       "id": "cb824551c40dcf29",
@@ -1454,16 +1454,6 @@
       "species": "장수풍뎅이유충"
     },
     {
-      "id": "dfc6546b3015e871",
-      "category": "식용곤충",
-      "title": "가을의 전객, 메뚜기가 사라졌습니다",
-      "source": "OhmyNews",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5mMmh1dmp3UGRBRFM0V3JZTFd3d21Qb1E1V0dGOHp0UDdyelZRYzRQTWd1UmdEbmdGWDdxaXN3X0FUYWYxU3pHQjlEb3JyazRCUXl4d1VDRUVLOWpVekUyTFNfaGNvbzc5R1piRVpzWWdQYjlYSkFZ?oc=5",
-      "published_ts": 1728543600,
-      "published_label": "2024.10.10",
-      "species": "메뚜기"
-    },
-    {
       "id": "5f209e738df48949",
       "category": "식용곤충",
       "title": "㈜239바이오, 식용곤충 쌍별귀뚜라미를 대중음식 파스타와 떡갈비 소재로 탄생시켜",
@@ -1501,6 +1491,16 @@
       "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE53Rk5kcHdGT0dFOUExN1l6Ny1LcmlfSWxoc0N0NU1LSG9MR01wWHAtOWRKQnNKeE9nSDZtb0NDTkRPWDVQSXFaaEk2dDVvSGRhNTRCZjlnNEJVX3NVMXpqaTdDdHA1bnh4?oc=5",
       "published_ts": 1691305200,
       "published_label": "2023.08.06",
+      "species": "아메리카왕거저리"
+    },
+    {
+      "id": "ef4da36f28d814e6",
+      "category": "식용곤충",
+      "title": "아메리카왕거저리 유충, 먹거리로 , 갈색거저리 등 '작은가축' 대열에",
+      "source": "CBC뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5wMnBVYVQtejNRby1xbllzSVhnaGdyQlJzdTZ0cklGbE92REJEM2otVUtBQWxZWWhkcW5xTDNISXVsUlFHMktkYjh4NlhPU3ZOc3JzaDFWbW5oVWpBOGZxeDNlR09aU3Q3?oc=5",
+      "published_ts": 1686657202,
+      "published_label": "2023.06.13",
       "species": "아메리카왕거저리"
     },
     {
