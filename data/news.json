@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026.12.08 18:09",
+  "updated_at": "2026.12.08 20:06",
   "articles": [
     {
       "id": "e451f66a8b78eca7",
@@ -1137,16 +1137,6 @@
       "species": "수벌번데기"
     },
     {
-      "id": "21499d266077ce59",
-      "category": "식용곤충",
-      "title": "곤충 단백질 소재 대량생산 시대 개막…‘곤충 산업 거점단지’ 1호 조성",
-      "source": "식품음료신문",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9UQ0ViMFVNcXFjWE56LW04cDFqNHlBZ1YwVmpMamlxWmNEbUk5UENXWWhDRG55OVpSN2hyYlU0VmJhUnR1Y0VrTnZTbFBUcTlFQ291bDc4QzR1bzlrYlNwQTROdzY4XzAyQkc0YVZxVQ?oc=5",
-      "published_ts": 1789110000,
-      "published_label": "2026.09.11",
-      "species": ""
-    },
-    {
       "id": "a75ef367ca99217e",
       "category": "식용곤충",
       "title": "밤꿀은 수플레로, 수벌번데기는 스테이크로…추석상에 오른 양봉산물",
@@ -1364,6 +1354,26 @@
       "species": ""
     },
     {
+      "id": "fdcf05167fbebc36",
+      "category": "식용곤충",
+      "title": "농진청, 뚱보귀뚜라미 발굴…파충류 먹이 귀뚜라미 편중 완화 추진",
+      "source": "네이트",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBjb2ZmNnJrZTRhLWNKU3I1NEV2b1lZc1NmUnZQUDNSQWQxNGNmaERBcjljQ1F6cElXUlJ6VGZUQ1BMWEw2R0hZblBNS20ycTdDQWNV?oc=5",
+      "published_ts": 1768896000,
+      "published_label": "2026.01.20",
+      "species": ""
+    },
+    {
+      "id": "6848a3a22bd474ee",
+      "category": "식용곤충",
+      "title": "농진청, 토종 '뚱보귀뚜라미' 상용화 속도…파충류 먹이용 쏠림 해소",
+      "source": "뉴시스",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE84NHg0SGwwa2pMdTJIZzE2Si1kOFUxUjZWTm9ybnZ0NkEySEt4andTaDhjanRzQmNxbVR3MWowMzB4WjNOdDVta0dmaVRRZ3RianJ1OEJYcEstbi1UM1FXZdIBeEFVX3lxTE5iQVE0Y2FNaVJBSUJ0MS1tOHNwR1hfak1YVl9WMGVBM1NRbmxKYmt4Wm0xMHBGMThhZi1zMnhycTdkU3loMWV5SHFXUEhEVkExTzQ2T2dISmQ0NlVmb25IaTNHQUl6ZXdjLU5lNkkzODdXRXVMTGx6OQ?oc=5",
+      "published_ts": 1768896000,
+      "published_label": "2026.01.20",
+      "species": ""
+    },
+    {
       "id": "6495f034d124d184",
       "category": "식용곤충",
       "title": "농진청, 쌍별귀뚜라미 대체할 국내 서식종 ‘뚱보귀뚜라미’ 발굴",
@@ -1491,16 +1501,6 @@
       "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE53Rk5kcHdGT0dFOUExN1l6Ny1LcmlfSWxoc0N0NU1LSG9MR01wWHAtOWRKQnNKeE9nSDZtb0NDTkRPWDVQSXFaaEk2dDVvSGRhNTRCZjlnNEJVX3NVMXpqaTdDdHA1bnh4?oc=5",
       "published_ts": 1691305200,
       "published_label": "2023.08.06",
-      "species": "아메리카왕거저리"
-    },
-    {
-      "id": "ef4da36f28d814e6",
-      "category": "식용곤충",
-      "title": "아메리카왕거저리 유충, 먹거리로 , 갈색거저리 등 '작은가축' 대열에",
-      "source": "CBC뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5wMnBVYVQtejNRby1xbllzSVhnaGdyQlJzdTZ0cklGbE92REJEM2otVUtBQWxZWWhkcW5xTDNISXVsUlFHMktkYjh4NlhPU3ZOc3JzaDFWbW5oVWpBOGZxeDNlR09aU3Q3?oc=5",
-      "published_ts": 1686657202,
-      "published_label": "2023.06.13",
       "species": "아메리카왕거저리"
     },
     {
