@@ -1,6 +1,33 @@
 {
-  "updated_at": "2026.12.09 08:06",
+  "updated_at": "2026.12.09 10:14",
   "articles": [
+    {
+      "id": "4cd815eb7af775d4",
+      "category": "일반곤충",
+      "title": "충북농기원, 국내 최초 장수풍뎅이 신품종 ‘붉은장수’ 등록… 진한 적색·미니 체형으로 승부",
+      "source": "중도일보",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA1UjdGeWd0NkVsdjJGcl9ldHpCMi1RbjhqNENMaUF2YWhzLXhDV0xqbGItcTdxZkI2NHd5Sk1PTHN3YnVlWG9VemlhRV95a0lXb3NQWmVoTy11TkJDY2JRVGR2dkd6OWVBOEszNA?oc=5",
+      "published_ts": 1796772675,
+      "published_label": "2026.12.09"
+    },
+    {
+      "id": "690647e32ddba194",
+      "category": "일반곤충",
+      "title": "충북서 탄생한 ‘붉은장수’… 장수풍뎅이 품종 새 역사",
+      "source": "공뉴스",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1DSjZiSDVKQWVhUVg2SmZyWURRTFk2OC0yeFZOVWhaZFhnR3hjejZ6T0VVYi0xd0Q5NHltZVhyV1VjcXJWRGZ4NkxxMzRaLW9ETmtQS3RMQ3ZJdmZlZmE4OG5sX2FiUDA2My1zTA?oc=5",
+      "published_ts": 1796771557,
+      "published_label": "2026.12.09"
+    },
+    {
+      "id": "cb502905343bcad7",
+      "category": "일반곤충",
+      "title": "충북농기원, 국내 최초 장수풍뎅이 신품종 ‘붉은장수’ 등록",
+      "source": "뉴스줌",
+      "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9FbkpGSFRkNFZhNXppVnM4b3p3d3lTbEdTOGxuNVJwSDNQS3BvSXVzZkNGdlBZN21veTAyRjlNcUJOLUtjN2c?oc=5",
+      "published_ts": 1796771400,
+      "published_label": "2026.12.09"
+    },
     {
       "id": "673ebc62fdf3225f",
       "category": "일반곤충",
@@ -8,15 +35,6 @@
       "source": "문화일보",
       "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9rWEFPME1HeXJDdnM1b1pqaklOUm81M3FKOHRyYXp2Wnl4LUp2NGc5dmpRUG13Y0pBdTlSdW8ydXhfcGRkWTdYeDhnWW5wcmxL?oc=5",
       "published_ts": 1796767095,
-      "published_label": "2026.12.09"
-    },
-    {
-      "id": "6deb54a3d9040071",
-      "category": "일반곤충",
-      "title": "충북농기원, 국내 최초 장수풍뎅이 신품종 ‘붉은장수’ 등록",
-      "source": "메가충청뉴스",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1KMHRCNkZISFp3NFpEU0NrT3dHNFdJWmM0QWkzeW1GZzVSTFpYQVROQVBBUWs5cER1c212Qk80N3g1SkZTVzkxTHN2SUxOSUZpa3BsdHFiUnYwLXVsUElGSzZsVTM4aDdFYlJOWA?oc=5",
-      "published_ts": 1796764301,
       "published_label": "2026.12.09"
     },
     {
@@ -47,15 +65,6 @@
       "published_ts": 1796599260,
       "published_label": "2026.12.07",
       "species": "메뚜기"
-    },
-    {
-      "id": "bb7bc5b7422bb971",
-      "category": "일반곤충",
-      "title": "8cm 왕사슴벌레가 무려 1억…‘돈 벌레’로 키우려면?",
-      "source": "JTBC",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBXeXRqWU00QmM0VUhqcEJVc0xKb3JvS29KR0g2dVlVZVpoZF9fUFF5WjNSbVZJSXFQdV9LRlZBb0dQbFI4aWFoQlpBdUdJVjVPVG9qUQ?oc=5",
-      "published_ts": 1796568823,
-      "published_label": "2026.12.06"
     },
     {
       "id": "52c0b9814650ac5d",
@@ -558,6 +567,15 @@
       "published_label": "2026.11.09"
     },
     {
+      "id": "669a65bc5c415deb",
+      "category": "곤충산업·정책",
+      "title": "어분값 뛰자 '동애등에' 날았다…국내 곤충 산업 591억 돌파",
+      "source": "와이드경제",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBOTVdRbkZFQ3hnamE4WlB2aHVoTzZCTHVRMURlZjFXaXB0aVZhT2JHTkZsclJMTFRpSmU2OURrY1V3T0lIOTJzeDdmMndKN0JKUlF3d1A0OHlfcGVuVHZRUVR1cEx0YUpVTGltcg?oc=5",
+      "published_ts": 1794211200,
+      "published_label": "2026.11.09"
+    },
+    {
       "id": "6524a7adb6bf574d",
       "category": "식용곤충",
       "title": "전국 첫 ‘흰점박이꽃무지’ 생산 관리 인증",
@@ -631,13 +649,14 @@
       "published_label": "2026.11.09"
     },
     {
-      "id": "2f54393a8ffeb245",
-      "category": "곤충산업·정책",
-      "title": "곤충산업 591억 원으로 커졌다…업체 줄었지만 평균 매출 16.7%↑",
-      "source": "연합투데이",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8zMlBZb1FxLUhURUhKOEV2SkRrdk1KbThERVF0LTNvRW8ybmFWdGpSdnNrSHZIVWgzamNEbzNrc1N5bVpWWFJKYXRwa1BlWWwyNmsxeERmcEpwWlQ3NWZIOGxNVTZuNExjV0k00gFvQVVfeXFMTW9ZaHFHM3BCSnY3clVfZVRpZmlxclN4eWI1TnRPalY3bnBwNks2ZV8xVXc0SWxnUWk3cUpYbTlkWnVqLXNrVTZWbWF0cnJmUzF4REZ1YzNvemNWRm4xM01ZQXB6MXdCWktrYUU4U1ZZ?oc=5",
+      "id": "192896a30c512b55",
+      "category": "식용곤충",
+      "title": "“근력 유지 돕는 고소애부터 사료용 곤충까지”…미래 자원으로 떠오른 곤충",
+      "source": "경기일보",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBjWDVucEw0WkQ0TTRzb2hiUlRLVV9wR3ljR3ZiYm9GQ2c4YmctNU0zTEVJbk11NUNnN1hyNjR2WHo3am42NENzUzJfTllFVFdKN1NXcFZpTGZBS0U?oc=5",
       "published_ts": 1794211200,
-      "published_label": "2026.11.09"
+      "published_label": "2026.11.09",
+      "species": "갈색거저리"
     },
     {
       "id": "d2fa8c2fba80ca28",
@@ -874,15 +893,6 @@
       "published_label": "2026.10.22"
     },
     {
-      "id": "37cf4e5d55374d4b",
-      "category": "일반곤충",
-      "title": "여주시, 축산악취 저감·곤충체험 시범사업 확산 모색",
-      "source": "뉴스웍스",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE05VDZyWEhGX1FnZU1LdnFNUi1oOE9URndsQldjR2NEdW5GUnlXMlQ2MW1BNGliT3FJUnRvQW1QSEs5TkJyTlpnZERqRzlvRXNKd18zVW41amVRdDZCaTdoa2RoUGM2YUJna1d5Q2pic9IBc0FVX3lxTE9ubk1zaXNpclJTRjBXVXRaMndTalJ3NWEzTzF1OV83aHdPeDNJbnhIbU5ZU0pZajVvYVdYZjZzLTlrLWtHeHBxMXBxcG9XZmFYOGdVQ1ZySXk3WmVJc2JCaTUwSWVBalJvU3Y2QVV3ZjMzOTg?oc=5",
-      "published_ts": 1792652400,
-      "published_label": "2026.10.22"
-    },
-    {
       "id": "df0e98debb006c14",
       "category": "식용곤충",
       "title": "동아보건대, 식용곤충으로 미래 먹거리 산업 알린다",
@@ -900,6 +910,16 @@
       "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4tYnpiX0JMbWRjVTBpajBVN2dkRlFQOGpEd3JxeUM3Z1NsWlVHendFVE1teFAzaWRORnJVaEd6TkNPMnZWSkh1OUQ3VTEtN3VjTUotaEtmeXZVbG1wd1JfYWpHX0hQUzQ2eUE?oc=5",
       "published_ts": 1792298171,
       "published_label": "2026.10.18"
+    },
+    {
+      "id": "a3d1f96ee59649d0",
+      "category": "식용곤충",
+      "title": "해썹인증원, 식용곤충 안전관리 인증 성과로 ESG 혁신정책 우수상",
+      "source": "푸드투데이",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1uSHhaTzB0aW5XZ3k1WkNSMjJDQkxoQ0paUl93U0dBZ25BM3dlUVg3N2ZhbWRNdFNqUDRFd2VnRldqMHV0a0lRM3htQzhCUXQ2bEZ3bFpyLVZEUzlianRwdE1fdTRNdw?oc=5",
+      "published_ts": 1792134000,
+      "published_label": "2026.10.16",
+      "species": ""
     },
     {
       "id": "df29e4aa566771ab",
@@ -1004,16 +1024,6 @@
       "published_label": "2026.10.01"
     },
     {
-      "id": "36258260d4085371",
-      "category": "식용곤충",
-      "title": "고소애, ‘근력 유지’ 건강기능식품 기능성 원료 인정",
-      "source": "knongnews.com",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9CWjAzcnEyMlg3aXJ3VWpYay1LejRkWThpcUFmcVVJblV0d0pyOTctUVFLcUwxUkVkRkRGazhTV05YY1ZIUUJyVnFtbC0yZFo0RC1XM2Y3bTNpdFQzcVdEWFBNWko0NXJZTUlv?oc=5",
-      "published_ts": 1790838000,
-      "published_label": "2026.10.01",
-      "species": "갈색거저리"
-    },
-    {
       "id": "05d3e9453d2e7798",
       "category": "해외 동향",
       "title": "‘Lovebug Recipe’ Appears … Is the Age of Edible Insects Really Coming?",
@@ -1039,6 +1049,16 @@
       "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZlhablg1UTl1Z0JVZWNDcHNSMy1pU28tV0hfM01aMXBuaExBZlpveUlXUVh3QTBwRFk5ZTFKbHlYZFltUTE4ZGp0YV91NE82LWRQWlpjSDlvSEZfNkVhUWxCd1lLa0VsUi1PVHA4eWlPVWs5Zl9pQlRER2Etcm5ESzRzWTM2QQ?oc=5",
       "published_ts": 1790578800,
       "published_label": "2026.09.28"
+    },
+    {
+      "id": "53ddc23f393c064b",
+      "category": "식용곤충",
+      "title": "한미양행, 식용곤충 첫 ‘근력 유지’ 건기식 원료 상용화…‘MQX9’로 시장 공략",
+      "source": "푸드아이콘",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8zazNZN1J3WW44OXpVMWtwbl8tX0pZZVhGOVpxcVVCZXpzMGNkcFN1QXVZT2VuNzY3bEI0ZnVDVURhYnFackY1THN3eGtPM3dURnRmWmtlRVFfN1MzLUwxZ1pvWU1tNDljUElFVA?oc=5",
+      "published_ts": 1789974000,
+      "published_label": "2026.09.21",
+      "species": ""
     },
     {
       "id": "0125a639d8a17a5b",
@@ -1341,26 +1361,6 @@
       "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1ab3N2YzJiSlpja2RudTJGZ3VNYUlpT3VDNHBjWDBod1hvaDRDb09xcUczNDBJemJsWENiU2NwcGw4aUJQcHM5NmRLQ25mb1RsRUJ4TkJCcDFNUU9SeTdhbThiZENqcjNEaVpmblYtYzZvZw?oc=5",
       "published_ts": 1769155200,
       "published_label": "2026.01.23",
-      "species": ""
-    },
-    {
-      "id": "fdcf05167fbebc36",
-      "category": "식용곤충",
-      "title": "농진청, 뚱보귀뚜라미 발굴…파충류 먹이 귀뚜라미 편중 완화 추진",
-      "source": "네이트",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBjb2ZmNnJrZTRhLWNKU3I1NEV2b1lZc1NmUnZQUDNSQWQxNGNmaERBcjljQ1F6cElXUlJ6VGZUQ1BMWEw2R0hZblBNS20ycTdDQWNV?oc=5",
-      "published_ts": 1768896000,
-      "published_label": "2026.01.20",
-      "species": ""
-    },
-    {
-      "id": "6848a3a22bd474ee",
-      "category": "식용곤충",
-      "title": "농진청, 토종 '뚱보귀뚜라미' 상용화 속도…파충류 먹이용 쏠림 해소",
-      "source": "뉴시스",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE84NHg0SGwwa2pMdTJIZzE2Si1kOFUxUjZWTm9ybnZ0NkEySEt4andTaDhjanRzQmNxbVR3MWowMzB4WjNOdDVta0dmaVRRZ3RianJ1OEJYcEstbi1UM1FXZdIBeEFVX3lxTE5iQVE0Y2FNaVJBSUJ0MS1tOHNwR1hfak1YVl9WMGVBM1NRbmxKYmt4Wm0xMHBGMThhZi1zMnhycTdkU3loMWV5SHFXUEhEVkExTzQ2T2dISmQ0NlVmb25IaTNHQUl6ZXdjLU5lNkkzODdXRXVMTGx6OQ?oc=5",
-      "published_ts": 1768896000,
-      "published_label": "2026.01.20",
       "species": ""
     },
     {
