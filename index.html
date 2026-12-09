@@ -1084,6 +1084,152 @@
 
     .why-cta button:hover { opacity: 0.9; }
 
+    /* ───────── 감각·소비자과학 (#sensory) ───────── */
+    .sense-steps { display: grid; grid-template-columns: 1fr; gap: 8px; margin-bottom: 18px; }
+    @media (min-width: 720px) { .sense-steps { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+
+    .sense-step {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 12px 13px;
+      box-shadow: var(--shadow);
+    }
+
+    .sense-step .no {
+      display: inline-block;
+      font-size: 10px;
+      font-weight: 800;
+      letter-spacing: 0.05em;
+      color: var(--accent-text);
+      background: var(--accent-soft);
+      border-radius: 6px;
+      padding: 2px 7px;
+    }
+
+    .sense-step strong { display: block; margin-top: 7px; font-size: 13.5px; font-weight: 800; letter-spacing: -0.02em; }
+    .sense-step .desc { display: block; margin-top: 3px; font-size: 11.8px; color: var(--text-muted); line-height: 1.55; word-break: keep-all; }
+
+    .method-list { margin: 4px 0 0; padding-left: 15px; font-size: 12.3px; color: var(--text-muted); line-height: 1.6; }
+    .method-list li { margin-bottom: 5px; word-break: keep-all; }
+    .method-list b { color: var(--text); font-weight: 700; }
+    .method-list .std {
+      display: inline-block;
+      font-size: 10px;
+      font-weight: 800;
+      color: var(--accent-text);
+      background: var(--surface-muted);
+      border: 1px solid var(--border);
+      border-radius: 5px;
+      padding: 0 5px;
+      margin-left: 3px;
+      white-space: nowrap;
+      vertical-align: 1px;
+    }
+
+    .sense-table-wrap {
+      overflow-x: auto;
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      background: var(--surface);
+      box-shadow: var(--shadow);
+      margin-bottom: 14px;
+    }
+
+    table.sense-table { width: 100%; border-collapse: collapse; font-size: 12.5px; min-width: 540px; }
+    .sense-table th, .sense-table td { padding: 9px 12px; text-align: left; border-bottom: 1px solid var(--border); vertical-align: top; }
+    .sense-table thead th {
+      font-size: 11.5px;
+      font-weight: 800;
+      color: var(--text-muted);
+      background: var(--surface-muted);
+      white-space: nowrap;
+    }
+    .sense-table tbody tr:last-child td { border-bottom: 0; }
+    .sense-table td:first-child { font-weight: 700; color: var(--text); }
+    .sense-table td:last-child { font-size: 11px; color: var(--text-muted); white-space: nowrap; }
+
+    .sense-callout { display: grid; grid-template-columns: 1fr; gap: 10px; margin-bottom: 16px; }
+    @media (min-width: 720px) { .sense-callout { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+
+    .sense-fact {
+      background: var(--surface-muted);
+      border: 1px solid var(--border);
+      border-radius: 13px;
+      padding: 13px 14px;
+    }
+
+    .sense-fact .n { font-size: 22px; font-weight: 800; letter-spacing: -0.03em; color: var(--accent-text); line-height: 1.15; }
+    .sense-fact .n small { font-size: 12px; font-weight: 700; margin-left: 1px; }
+    .sense-fact .t { margin-top: 4px; font-size: 12.3px; font-weight: 700; color: var(--text); line-height: 1.45; word-break: keep-all; }
+    .sense-fact .s { margin-top: 4px; font-size: 11px; color: var(--text-muted); line-height: 1.5; word-break: keep-all; }
+
+    .sense-grid { display: grid; grid-template-columns: 1fr; gap: 12px; }
+    @media (min-width: 720px) { .sense-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+
+    .sense-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 15px 16px;
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+    }
+
+    .sense-card-head { display: flex; align-items: center; gap: 9px; }
+    .sense-card-head .no {
+      flex-shrink: 0;
+      width: 23px;
+      height: 23px;
+      border-radius: 7px;
+      background: var(--accent);
+      color: #fff;
+      font-size: 11.5px;
+      font-weight: 800;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .sense-card-head h3 { margin: 0; font-size: 14.5px; font-weight: 800; letter-spacing: -0.02em; line-height: 1.35; }
+    .sense-card > p { margin: 0; font-size: 12.6px; color: var(--text-muted); line-height: 1.62; word-break: keep-all; }
+    .sense-card > p b { color: var(--text); font-weight: 700; }
+
+    .sense-evidence { margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 6px; }
+    .sense-evidence li {
+      position: relative;
+      padding-left: 13px;
+      font-size: 12px;
+      color: var(--text-muted);
+      line-height: 1.55;
+      word-break: keep-all;
+    }
+    .sense-evidence li::before { content: "·"; position: absolute; left: 3px; top: -1px; color: var(--accent); font-weight: 800; }
+    .sense-evidence li b { color: var(--text); font-weight: 700; }
+    .sense-evidence .ref { display: block; margin-top: 1px; font-size: 10.8px; opacity: 0.85; }
+
+    .sense-closing {
+      margin-top: 16px;
+      background: linear-gradient(135deg, var(--accent-soft), var(--surface-muted));
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 16px 17px;
+      box-shadow: var(--shadow);
+    }
+    .sense-closing h3 { margin: 0 0 9px; font-size: 14px; font-weight: 800; letter-spacing: -0.02em; }
+    .sense-closing ul { margin: 0; padding-left: 17px; font-size: 12.6px; color: var(--text-muted); line-height: 1.68; }
+    .sense-closing li { margin-bottom: 6px; word-break: keep-all; }
+    .sense-closing li b { color: var(--text); font-weight: 700; }
+
+    .source-box ul + h3 { margin-top: 15px; }
+
+    .why-cta button.ghost {
+      background: var(--surface);
+      color: var(--accent-text);
+      border: 1px solid var(--border);
+    }
+
     [hidden] { display: none !important; }
   </style>
 </head>
@@ -1105,6 +1251,7 @@
         <button class="view-tab active" data-view="news" type="button" role="tab" aria-selected="true">📰 뉴스</button>
         <button class="view-tab" data-view="events" type="button" role="tab" aria-selected="false">📅 곤충 행사 캘린더 <span class="pill" id="eventPill">0</span></button>
         <button class="view-tab" data-view="why" type="button" role="tab" aria-selected="false">💡 왜 곤충일까</button>
+        <button class="view-tab" data-view="sensory" type="button" role="tab" aria-selected="false">🔬 감각·소비자과학</button>
       </div>
 
       <div class="controls" id="newsControls">
@@ -1464,6 +1611,15 @@
         <button type="button" data-goto="news-species">🐛 식용곤충 기사 모아 보기</button>
       </div>
 
+      <button class="why-banner" id="sensoryBanner" type="button">
+        <span class="b-icon" aria-hidden="true">🔬</span>
+        <span class="b-text">
+          <strong>영양 다음의 병목은 ‘맛’입니다</strong>
+          <span>감각·소비자과학(관능평가)이 식용곤충의 거부감을 어떻게 데이터로 푸는지</span>
+        </span>
+        <span class="b-arrow" aria-hidden="true">보러 가기 →</span>
+      </button>
+
       <div class="source-box">
         <h3>📚 숫자의 출처</h3>
         <ul>
@@ -1478,6 +1634,310 @@
           <li>농촌진흥청, <a href="https://www.rda.go.kr/middlePopOpenPopNongsaroDBView.do?no=1321" target="_blank" rel="noopener noreferrer">환경 정화 곤충 동애등에를 아십니까</a> — 유충 처리능력</li>
           <li>van Huis &amp; Oonincx, <a href="https://doi.org/10.1007/s13593-017-0452-8" target="_blank" rel="noopener noreferrer">The environmental sustainability of insects as food and feed</a> (2017) — 토지·물 사용 비교</li>
         </ul>
+      </div>
+    </section>
+
+    <!-- 감각·소비자과학 -->
+    <section id="sensoryView" role="tabpanel" aria-label="감각·소비자과학" hidden>
+      <div class="why-hero">
+        <span class="eyebrow">🔬 전공 노트 · Sensory &amp; Consumer Science</span>
+        <h2>맛은 취향이 아니라, <em>측정할 수 있는 데이터</em>입니다</h2>
+        <p>감각·소비자과학(Sensory &amp; Consumer Science), 우리말로는 관능평가. 이름은 낯설지만 하는 일은 분명합니다. 사람의 눈·코·혀·입·귀를 하나의 측정 기기로 세우고, 그 기기가 내놓는 반응을 다시 셀 수 있는 숫자로 바꾸는 학문입니다. 식품학 석사 과정에서 이 분야를 전공했습니다.</p>
+        <div class="stat-grid">
+          <div class="stat-card">
+            <div class="num">5<small>감</small></div>
+            <div class="label">시각·후각·미각·촉각·청각</div>
+            <div class="src">사람의 감각이 곧 측정 도구</div>
+          </div>
+          <div class="stat-card">
+            <div class="num">3<small>갈래</small></div>
+            <div class="label">차이 · 묘사 · 소비자 기호</div>
+            <div class="src">질문이 다르면 검사법도 달라집니다</div>
+          </div>
+          <div class="stat-card">
+            <div class="num">9<small>점</small></div>
+            <div class="label">가장 널리 쓰이는 기호도 척도</div>
+            <div class="src">1점 ‘극도로 싫음’ ~ 9점 ‘극도로 좋음’</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="why-part">
+        <span class="part-no">PART 1</span>
+        <h2>감각·소비자과학이란?</h2>
+        <span class="part-sub">측정 · 통계 · 사람</span>
+      </div>
+      <p class="why-lead">‘맛있었어요’를 모아 놓는 일이 아닙니다. 같은 시료를 같은 조건에서 같은 방식으로 물었을 때 흔들리지 않는 답이 나오도록 설계하는 일입니다. 그래서 시료를 내는 순서, 질문의 문구, 패널의 구성, 통계 방법이 모두 결과의 일부가 됩니다.</p>
+
+      <div class="sense-steps">
+        <div class="sense-step">
+          <span class="no">STEP 1</span>
+          <strong>질문을 정합니다</strong>
+          <span class="desc">“차이가 있는가”, “얼마나 좋은가”, “어떤 속성인가” — 질문이 다르면 검사 자체가 달라집니다.</span>
+        </div>
+        <div class="sense-step">
+          <span class="no">STEP 2</span>
+          <strong>패널을 세웁니다</strong>
+          <span class="desc">훈련된 패널과 소비자 패널은 서로 다른 ‘기기’입니다. 선발과 훈련만 따로 다루는 표준이 있을 정도입니다.</span>
+        </div>
+        <div class="sense-step">
+          <span class="no">STEP 3</span>
+          <strong>척도와 질문을 설계합니다</strong>
+          <span class="desc">9점 기호도, JAR, CATA, 강도 척도. 질문 순서와 앞 시료의 맥락도 평가를 바꿉니다.</span>
+        </div>
+        <div class="sense-step">
+          <span class="no">STEP 4</span>
+          <strong>통계로 해석합니다</strong>
+          <span class="desc">유의성 검정, 분산분석, penalty 분석. ‘유의한 차이 없음’은 ‘같다’는 뜻이 아닙니다.</span>
+        </div>
+      </div>
+
+      <div class="pillar-grid">
+        <div class="pillar">
+          <span class="pillar-icon" aria-hidden="true">🔍</span>
+          <h3>① 차이식별검사</h3>
+          <p>두 제품이 <b>사람에게 실제로 구별되는지</b>만 판정합니다. 어느 쪽이 더 좋은지, 무엇이 다른지는 답하지 않습니다. 원료·공정·포장을 바꿨을 때 소비자가 알아채는지, 혹은 알아채지 못하는지를 통계로 확인합니다.</p>
+          <ul class="method-list">
+            <li><b>삼점검사</b> — 3개 중 2개는 같고 1개만 다름, 다른 것 하나 고르기 <span class="std">ISO 4120</span></li>
+            <li><b>일대이점검사</b> — 기준 시료와 같은 것을 둘 중에서 고르기, 평가자가 더 편한 방법 <span class="std">ISO 10399</span></li>
+            <li><b>이점비교</b>·A–not A·2-out-of-5 등 목적과 시료 특성에 따라 선택 <span class="std">ISO 5495</span></li>
+          </ul>
+          <div class="fact-chips">
+            <span class="fact-chip">강한 잔향은 삼점보다 일대이</span>
+            <span class="fact-chip">‘차이 없음’의 입증</span>
+          </div>
+        </div>
+        <div class="pillar">
+          <span class="pillar-icon" aria-hidden="true">🕸️</span>
+          <h3>② 묘사분석</h3>
+          <p>훈련된 패널이 제품의 감각 언어를 함께 만들고, 속성마다 <b>강도를 숫자로</b> 매깁니다. 결과는 스파이더 웹이나 PCA 지도가 됩니다. “텁텁하다”를 “수렴성 5.2, 점착성 4.1”처럼 다시 쓸 수 있게 만드는 작업입니다.</p>
+          <ul class="method-list">
+            <li><b>QDA·합의 프로파일</b> — 패널이 용어와 강도 기준을 합의해 정량화 <span class="std">ISO 13299</span></li>
+            <li><b>플래시 프로파일·자유선택 프로파일</b> — 훈련 부담을 줄인 빠른 묘사 기법</li>
+            <li><b>TDS</b> — 먹는 동안 시간에 따라 어떤 감각이 지배하는지 기록</li>
+          </ul>
+          <div class="fact-chips">
+            <span class="fact-chip">패널 선발·훈련 ISO 8586</span>
+            <span class="fact-chip">스파이더 웹</span>
+            <span class="fact-chip">PCA 지도</span>
+          </div>
+        </div>
+        <div class="pillar">
+          <span class="pillar-icon" aria-hidden="true">🙋</span>
+          <h3>③ 소비자 기호도·행동 조사</h3>
+          <p>실제 소비자에게 묻습니다. “좋아하나”와 “왜 좋아하나”를 분리해서, 다음에 무엇을 먼저 고쳐야 하는지 뽑아냅니다.</p>
+          <ul class="method-list">
+            <li><b>9점 기호도 척도</b> — 외관·향·맛·식감·전반 기호도 <span class="std">ISO 11136</span></li>
+            <li><b>JAR 척도</b> — 이상적 강도보다 과한지 부족한지 → 개선 우선순위</li>
+            <li><b>CATA</b> — 해당하는 속성을 체크하게 하고 penalty 분석으로 호감을 깎는 요인 찾기</li>
+            <li><b>구매 의향·감정 반응·상황 적합성</b> — 기호도만으로는 설명되지 않는 선택</li>
+          </ul>
+          <div class="fact-chips">
+            <span class="fact-chip">CATA</span>
+            <span class="fact-chip">JAR</span>
+            <span class="fact-chip">penalty 분석</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="section-head" style="margin-top:20px">
+        <h2>목적별로 고르는 검사</h2>
+        <span>표준 번호까지 함께</span>
+      </div>
+      <div class="sense-table-wrap">
+        <table class="sense-table">
+          <thead>
+            <tr><th>알고 싶은 것</th><th>쓰는 검사</th><th>기준</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>원료를 바꿔도 소비자가 알아채지 않을까?</td><td>삼점검사 · 일대이점검사 · 이점비교</td><td>ISO 4120 / 10399 / 5495</td></tr>
+            <tr><td>우리 제품의 향·맛·식감을 말로 정의할 수 있나?</td><td>묘사분석(QDA·합의 프로파일)</td><td>ISO 13299</td></tr>
+            <tr><td>어느 후보가 더 좋은가?</td><td>소비자 기호도 검사(9점 척도)</td><td>ISO 11136</td></tr>
+            <tr><td>어느 속성이 호감을 깎고 있나?</td><td>JAR · CATA + penalty 분석</td><td>—</td></tr>
+            <tr><td>먹는 동안 감각이 어떻게 변하나?</td><td>TDS(감각 우세 시간)</td><td>ISO 13299</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="why-part">
+        <span class="part-no">PART 1-2</span>
+        <h2>어디에 쓰이나</h2>
+        <span class="part-sub">R&amp;D · 품질 · 마케팅</span>
+      </div>
+      <p class="why-lead">감각·소비자과학은 연구실 안에만 머물지 않습니다. 제품이 세상에 나가는 모든 지점에 숫자를 대는 일입니다.</p>
+
+      <div class="pillar-grid four">
+        <div class="pillar">
+          <span class="pillar-icon" aria-hidden="true">🧪</span>
+          <h3>신제품 R&amp;D</h3>
+          <p>컨셉 단계에서는 기대와 수용성, 프로토타입 단계에서는 속성별 개선점, 양산 단계에서는 기준 대비 이탈을 봅니다. 같은 제품이라도 단계마다 묻는 질문이 다릅니다.</p>
+          <div class="fact-chips"><span class="fact-chip">컨셉 검증</span><span class="fact-chip">프로토타입 최적화</span></div>
+        </div>
+        <div class="pillar">
+          <span class="pillar-icon" aria-hidden="true">💸</span>
+          <h3>원료 대체·원가절감</h3>
+          <p>값싼 원료로 바꾸는 일은 결국 <b>‘들키지 않는 선’과 ‘더 좋아지는 선’ 사이의 최적점</b> 찾기입니다. 관능이 그 선을 숫자로 그어 줍니다.</p>
+          <div class="fact-chips"><span class="fact-chip">동등성 입증</span><span class="fact-chip">대체율 최적화</span></div>
+        </div>
+        <div class="pillar">
+          <span class="pillar-icon" aria-hidden="true">📏</span>
+          <h3>품질관리·유통기한</h3>
+          <p>신선한 기준 시료의 프로파일을 만들어 두고 저장 기간별 이탈을 추적하면, 품질 편차와 신선도를 감각으로 관리할 수 있습니다. ISO 13299가 드는 활용 예이기도 합니다.</p>
+          <div class="fact-chips"><span class="fact-chip">기준 시료 대비 이탈</span><span class="fact-chip">유통기한 설정</span></div>
+        </div>
+        <div class="pillar">
+          <span class="pillar-icon" aria-hidden="true">🎯</span>
+          <h3>타깃팅·마케팅</h3>
+          <p>세그먼트별 기호 차이, 그리고 표시·패키지·가격 같은 외적 단서가 기대와 실제 평가에 주는 영향까지 다룹니다. 브랜드가 ‘맛’을 만드는 방식도 여기서 측정됩니다.</p>
+          <div class="fact-chips"><span class="fact-chip">세그먼트</span><span class="fact-chip">외적 단서 효과</span></div>
+        </div>
+      </div>
+
+      <div class="why-part">
+        <span class="part-no">PART 2</span>
+        <h2>감각·소비자과학 × 식용곤충</h2>
+        <span class="part-sub">거부감을 데이터로 푸는 법</span>
+      </div>
+      <p class="why-lead">식용곤충은 영양과 환경이라는 숙제를 이미 상당 부분 풀었습니다. 남은 병목은 입입니다. 사람들이 곤충을 먹지 않는 이유는 단백질이 부족해서가 아니라, 눈에 보이는 형태와 낯선 냄새·식감 때문입니다. 감각·소비자과학은 이 병목을 ‘감’이 아니라 데이터로 다루는 도구입니다.</p>
+
+      <div class="sense-callout">
+        <div class="sense-fact">
+          <div class="n">16<small>%</small></div>
+          <div class="t">스웨덴 소비자 150명 중 식품 네오포비아로 분류된 비율</div>
+          <div class="s">같은 조사에서 ‘보이지 않는 분말’ 형태의 수용성이 눈에 보이는 원물보다 유의하게 높았습니다 (Wendin et al., 2017)</div>
+        </div>
+        <div class="sense-fact">
+          <div class="n">43.6<small>%</small></div>
+          <div class="t">국내 성인 387명이 곤충을 먹을 때 가장 크게 고려하는 요소 — 맛·형태·냄새·식감</div>
+          <div class="s">위생·안전(29.7%), 영양(14.9%)보다 앞선 응답입니다 (김윤정 등, 2020)</div>
+        </div>
+        <div class="sense-fact">
+          <div class="n">3.1<small>/5</small></div>
+          <div class="t">국내 소비자의 식품 네오포비아 평균 점수</div>
+          <div class="s">섭취하지 않는 이유 1위는 ‘곤충 형태에서 오는 혐오’였습니다 (Bae &amp; Choi, 2021)</div>
+        </div>
+      </div>
+
+      <div class="sense-grid">
+        <div class="sense-card">
+          <div class="sense-card-head"><span class="no">1</span><h3>제형·가공 형태별 수용성</h3></div>
+          <p>같은 곤충도 원물로 만나느냐, 분말·추출물·완제품으로 만나느냐가 수용성을 가릅니다. “무엇을 넣었는가”보다 <b>“어떤 형태로 보이는가”</b>가 먼저 작동합니다.</p>
+          <ul class="sense-evidence">
+            <li>스웨덴 150명 조사 — 보이지 않는 곤충 단백질 분말이 눈에 보이는 원물보다 수용성과 구매 의향 모두 유의하게 높았습니다. <span class="ref">Wendin et al., 2017</span></li>
+            <li>국내 갈색거저리 조리 연구 — 굽기·볶기, 원물·다짐·분말 중 <b>분말</b>의 기호도와 구매 의향이 가장 높았습니다. <span class="ref">황수영 등, 2015</span></li>
+            <li>농촌진흥청은 고소애를 분말·다짐 형태로 2~10% 넣은 요리 147종을 개발했습니다. 통째로 조리할 때의 거부감을 줄이는 접근입니다. <span class="ref">농촌진흥청, 2015</span></li>
+          </ul>
+          <div class="fact-chips"><span class="fact-chip">분말 &gt; 원물</span><span class="fact-chip">배합 2~10%</span><span class="fact-chip">요리 147종</span></div>
+        </div>
+
+        <div class="sense-card">
+          <div class="sense-card-head"><span class="no">2</span><h3>이취 제거와 가공법 최적화</h3></div>
+          <p>왁스 같은 냄새, 신맛, 산패취를 줄이는 일은 공정 문제이면서 동시에 관능 검증 문제입니다. <b>성분이 줄었다는 것과 사람이 덜 느낀다는 것은 다른 이야기</b>입니다.</p>
+          <ul class="sense-evidence">
+            <li>180~200℃ 로스팅 — 왁스·신맛에 기여하는 성분이 줄고, 꽃·캐러멜 계열 향이 늘었습니다. <span class="ref">Ganbat &amp; Han, 2024</span></li>
+            <li>효소 가수분해 + 젖산발효 — 헥사날·헥산산 등 이취 성분이 검출한계 아래로 감소했습니다. 다만 실제 관능 확인은 후속 과제로 남겨 두었습니다. <span class="ref">Yang et al., 2026</span></li>
+            <li>탈지·발효로 바람직하지 않은 향을 줄이고, 로스팅의 메일라드 반응으로 고소한 향을 얹는 전략이 정리되어 있습니다. <span class="ref">Pérez-Santaescolástica et al., 2022</span></li>
+          </ul>
+          <div class="fact-chips"><span class="fact-chip">로스팅</span><span class="fact-chip">효소분해+발효</span><span class="fact-chip">탈지</span></div>
+        </div>
+
+        <div class="sense-card">
+          <div class="sense-card-head"><span class="no">3</span><h3>식감·외관 개선</h3></div>
+          <p>키틴 껍질의 거친 입자감과 어두운 색은 첫인상을 좌우합니다. 분쇄 입도, 압출·성형 조건, 수분과 유화 상태를 바꿔 가며 <b>텍스처 프로파일과 색을 함께</b> 측정합니다.</p>
+          <ul class="sense-evidence">
+            <li>밀웜 분말 2·4·6% 식빵 — 첨가량이 늘수록 부피가 줄고 경도가 올라가며 색이 달라졌습니다. 2% 첨가군이 외관·맛·전체 기호도에서 가장 높았습니다. <span class="ref">김유경 등, 2019</span></li>
+            <li>밀웜 5% 대체 식빵은 오히려 대조군보다 비용적이 크고 경도는 낮았습니다. “곤충을 넣으면 무조건 나빠진다”가 아니라 배합·공정 설계의 문제라는 뜻입니다. <span class="ref">Roncolini et al., 2019</span></li>
+            <li>밀웜 파스타소스 CATA — ‘갈색(brownish)’과 ‘뭉개짐(mushy)’이 호감도를 가장 크게 깎는 속성이었습니다. <span class="ref">Wallner et al., 2023</span></li>
+          </ul>
+          <div class="fact-chips"><span class="fact-chip">입도·경도</span><span class="fact-chip">색(L값)</span><span class="fact-chip">CATA penalty</span></div>
+        </div>
+
+        <div class="sense-card">
+          <div class="sense-card-head"><span class="no">4</span><h3>기존 원료 대체율 최적화</h3></div>
+          <p>“몇 %까지 넣어도 원래 제품처럼 느껴지는가”는 관능이 답하는 숫자입니다. 너무 적으면 명분이 없고, 너무 많으면 제품이 무너집니다. 그 사이를 찾는 일입니다.</p>
+          <ul class="sense-evidence">
+            <li>식빵 밀웜 <b>2%</b>가 기호도 최고점이었습니다. <span class="ref">김유경 등, 2019</span></li>
+            <li>식빵 5%는 품질을 유지하면서 단백질을 보강했고, 10%는 단백질은 더 늘지만 전반 기호도가 대조군보다 낮았습니다. <span class="ref">Roncolini et al., 2019</span></li>
+            <li>파스타소스 — 밀웜 50% + 고기 50% 혼합이 100% 고기 소스와 기호도 차이가 없었고(6.9 vs 6.5), 100% 밀웜 소스는 유의하게 낮았습니다. <span class="ref">Wallner et al., 2023</span></li>
+          </ul>
+          <div class="fact-chips"><span class="fact-chip">2% 최적</span><span class="fact-chip">5~10% 대체</span><span class="fact-chip">50:50 혼합</span></div>
+        </div>
+
+        <div class="sense-card">
+          <div class="sense-card-head"><span class="no">5</span><h3>푸드 네오포비아와 정보·프레이밍</h3></div>
+          <p>같은 시료도 무엇이라고 부르고, 무엇을 먼저 보여주고, 어떤 순서로 먹이는지에 따라 평가가 달라집니다. <b>정보 제공은 필요조건이지 충분조건이 아닙니다.</b></p>
+          <ul class="sense-evidence">
+            <li>식품 네오포비아 척도(FNS)는 곤충 연구의 기본 도구입니다. 점수가 높을수록 섭취·구매 의향이 낮습니다. <span class="ref">Pliner &amp; Hobden, 1992</span></li>
+            <li>밀웜 단백질바 연구 — 환경·영양·식사대용 프레임(명시적)은 기호도에 유의한 영향을 주지 못했고, 앞서 먹은 시료라는 암시적 맥락이 기호도를 크게 흔들었습니다. <span class="ref">장효인, 2022 (이화여대 석사학위논문)</span></li>
+            <li>고소애·꽃벵이·장수애·쌍별이 — 2015~2016년 대국민 공모로 붙인 애칭입니다. 학술명 대신 ‘고소한 맛을 내는 애벌레’라는 소비자 언어를 쓴 것 자체가 하나의 실험입니다. <span class="ref">농림축산식품부</span></li>
+          </ul>
+          <div class="fact-chips"><span class="fact-chip">FNS</span><span class="fact-chip">프레임 효과</span><span class="fact-chip">애칭</span></div>
+        </div>
+
+        <div class="sense-card">
+          <div class="sense-card-head"><span class="no">6</span><h3>10종 종별 프로파일링과 포지셔닝</h3></div>
+          <p>‘식용곤충’을 하나로 묶으면 제품 전략이 흐려집니다. 종마다 향과 식감의 결이 다르고, 같은 배합비에서 최적점도 다르게 나옵니다.</p>
+          <ul class="sense-evidence">
+            <li><b>고소애</b>(갈색거저리) — 고소한 풍미와 새우 같은 맛 → 스낵·조미·베이커리</li>
+            <li><b>쌍별귀뚜라미</b> — 감칠맛(글루탐산)이 강점 → 소스·육가공 대체</li>
+            <li>꽃벵이·장수애·누에번데기는 향과 조직이 달라 같은 제품군에서도 최적 배합이 달라집니다.</li>
+            <li>같은 식빵에서도 밀웜이 귀뚜라미 분말보다 높은 기호도를 보인 비교 결과가 있습니다. 종에 따라 결과가 갈립니다. <span class="ref">Roncolini et al., 2019</span></li>
+          </ul>
+          <div class="fact-chips"><span class="fact-chip">종별 프로파일</span><span class="fact-chip">제품 매칭</span></div>
+        </div>
+      </div>
+
+      <div class="sense-closing">
+        <h3>그래서 이 전공이 식용곤충에서 결정적인 이유</h3>
+        <ul>
+          <li><b>영양표는 ‘무엇이 들었나’를 말하고, 관능은 ‘먹을 수 있나’를 말합니다.</b> 아무리 좋은 단백질도 삼켜지지 않으면 식량이 되지 못합니다.</li>
+          <li><b>대체율·공정·포장은 결국 관능 최적화 문제입니다.</b> 몇 %를 넣고, 어떻게 볶고, 어떤 이름을 붙일지가 모두 측정 가능한 변수입니다.</li>
+          <li><b>수용성은 설득이 아니라 반복된 좋은 경험에서 올라갑니다.</b> 그 경험을 설계하고 검증하는 사람이 감각·소비자과학자입니다.</li>
+        </ul>
+      </div>
+
+      <div class="why-cta">
+        <div class="c-text">
+          <strong>이 페이지의 주장은 논문과 표준으로 확인했습니다</strong>
+          <span>인용한 표준과 연구는 아래 출처에 그대로 링크해 두었습니다.</span>
+        </div>
+        <button type="button" data-goto="news-species">🐛 식용곤충 기사 모아 보기</button>
+        <button type="button" class="ghost" data-goto="why">💡 왜 곤충일까</button>
+      </div>
+
+      <div class="source-box">
+        <h3>📚 표준과 방법론</h3>
+        <ul>
+          <li>ISO, <a href="https://www.iso.org/standard/38051.html" target="_blank" rel="noopener noreferrer">ISO 5492:2008 Sensory analysis — Vocabulary</a> — 감각분석 용어의 국제 기준</li>
+          <li>ISO, <a href="https://www.iso.org/standard/65519.html" target="_blank" rel="noopener noreferrer">ISO 6658:2017 Sensory analysis — Methodology — General guidance</a> — 검사법 전체의 개요</li>
+          <li>ISO, <a href="https://www.iso.org/standard/76666.html" target="_blank" rel="noopener noreferrer">ISO 4120:2021 Triangle test</a> · <a href="https://www.iso.org/standard/88370.html" target="_blank" rel="noopener noreferrer">ISO 10399:2026 Duo-trio test</a> · <a href="https://www.iso.org/standard/67425.html" target="_blank" rel="noopener noreferrer">ISO 5495:2005/Amd 1:2016 Paired comparison</a> — 차이식별검사</li>
+          <li>ISO, <a href="https://www.iso.org/standard/58042.html" target="_blank" rel="noopener noreferrer">ISO 13299:2016 General guidance for establishing a sensory profile</a> — 묘사분석·프로파일</li>
+          <li>ISO, <a href="https://www.iso.org/standard/76667.html" target="_blank" rel="noopener noreferrer">ISO 8586:2023 Selection and training of sensory assessors</a> — 패널 선발·훈련</li>
+          <li>ISO, <a href="https://www.iso.org/standard/50125.html" target="_blank" rel="noopener noreferrer">ISO 11136:2014 Hedonic tests with consumers in a controlled area</a> — 소비자 기호도 검사</li>
+          <li>Peryam &amp; Pilgrim, <a href="https://psycnet.apa.org/psycinfo/1959-02766-001" target="_blank" rel="noopener noreferrer">Hedonic scale method of measuring food preferences</a>, Food Technology (1957) — 9점 기호도 척도</li>
+          <li>Ares &amp; Jaeger, <a href="https://doi.org/10.1533/9781782422587.2.227" target="_blank" rel="noopener noreferrer">Check-all-that-apply (CATA) questions with consumers in practice</a> (2014) — CATA 설계와 해석</li>
+          <li>Pliner &amp; Hobden, <a href="https://doi.org/10.1016/0195-6663(92)90014-w" target="_blank" rel="noopener noreferrer">Development of a scale to measure the trait of food neophobia in humans</a>, Appetite (1992) — FNS 10문항</li>
+        </ul>
+
+        <h3>🐛 식용곤충 감각·소비자 연구</h3>
+        <ul>
+          <li>Wendin et al., <a href="https://urn.kb.se/resolve?urn=urn:nbn:se:hkr:diva-17026" target="_blank" rel="noopener noreferrer">Eat’em or not? Insects as a culinary delicacy</a> (2017) — 분말 형태 수용성, 네오포비아 16%</li>
+          <li>Elhassan et al., <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6463183/" target="_blank" rel="noopener noreferrer">Quality Aspects of Insects as Food — Nutritional, Sensory, and Related Concepts</a>, Foods (2019) — 관능 품질 개관</li>
+          <li>Pérez-Santaescolástica et al., <a href="https://doi.org/10.1016/j.tifs.2022.07.011" target="_blank" rel="noopener noreferrer">The flavour of edible insects: volatile compounds and their analytical assessment</a>, Trends in Food Science &amp; Technology (2022)</li>
+          <li>Ganbat &amp; Han, <a href="https://doi.org/10.1007/s10068-024-01667-0" target="_blank" rel="noopener noreferrer">Improvement of properties and olfactory attributes of isolated protein from edible insects by roasting</a>, Food Science and Biotechnology (2024)</li>
+          <li>Yang et al., <a href="https://doi.org/10.1007/s10068-026-02300-y" target="_blank" rel="noopener noreferrer">Integrated enzymatic hydrolysis and lactic acid fermentation improve off-flavor removal in mealworm protein hydrolysates</a>, Food Science and Biotechnology (2026)</li>
+          <li>Großmann et al., <a href="https://doi.org/10.1016/j.foodchem.2021.130336" target="_blank" rel="noopener noreferrer">Flavoring potential of cricket and mealworm protein hydrolysates</a>, Food Chemistry (2021)</li>
+          <li>김유경·김인용·정윤화, <a href="https://www.e-jkfn.org/journal/view.html?number=2&amp;spage=253&amp;volume=48" target="_blank" rel="noopener noreferrer">Quality Characteristics of White Pan Bread Added with Tenebrio molitor Powder</a>, 한국식품영양과학회지 (2019) — 2·4·6% 첨가, 2% 최고 기호도</li>
+          <li>Roncolini et al., <a href="https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0211747" target="_blank" rel="noopener noreferrer">Protein fortification with mealworm powder: textural, microbiological, nutritional and sensory features of bread</a>, PLOS ONE (2019)</li>
+          <li>Wallner et al., <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10486770/" target="_blank" rel="noopener noreferrer">Liking and Description of Pasta Sauces with Varying Mealworm Content</a> (2023) — 9점 기호도 + CATA</li>
+          <li>황수영·배금광·최수근, <a href="https://dbpia.co.kr/journal/articleDetail?nodeId=NODE06269835" target="_blank" rel="noopener noreferrer">갈색거저리(밀웜)의 조리방법에 따른 기호도 및 구매의도에 관한 연구</a>, Culinary Science &amp; Hospitality Research (2015)</li>
+          <li>김윤정 등, <a href="https://www.e-ajbc.org/journal/view.php?number=1194" target="_blank" rel="noopener noreferrer">Perception of Edible Insect and Insect Foods among Adults</a> (2020) — 국내 성인 387명 인식 조사</li>
+          <li>Bae &amp; Choi, <a href="https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12734853" target="_blank" rel="noopener noreferrer">Consumer acceptance of edible insect foods: an application of the extended theory of planned behavior</a>, Nutrition Research and Practice (2021)</li>
+          <li>장효인, <a href="https://dspace.ewha.ac.kr/handle/2015.oak/261951" target="_blank" rel="noopener noreferrer">Acceptance for edible insect protein bar</a>, 이화여자대학교 석사학위논문 (2022) — 명시적·암시적 프레임</li>
+          <li>농림축산식품부, <a href="https://www.korea.kr/news/pressReleaseView.do?newsId=156131662" target="_blank" rel="noopener noreferrer">식용곤충, ‘장수애·쌍별이’로 불러주세요</a> (2016) — 애칭 공모</li>
+          <li>농촌진흥청, <a href="https://www.korea.kr/briefing/policyBriefingView.do?newsId=156063244" target="_blank" rel="noopener noreferrer">맛, 영양 듬뿍 담긴 고소애 음식 드셔 보실래요</a> (2015) — 고소애 요리 147종, 배합 2~10%</li>
+        </ul>
+        <p style="margin:10px 0 0;font-size:11.5px">이 페이지의 수치는 위 자료에 적힌 값만 인용했습니다. 확인되지 않은 수치는 넣지 않았습니다.</p>
       </div>
     </section>
 
@@ -2067,6 +2527,13 @@
     });
 
     /* ---------- 보기 전환 ---------- */
+    const VIEW_HASH = { news: "#news", events: "#events", why: "#why", sensory: "#sensory" };
+
+    function viewFromHash(hash) {
+      const key = String(hash || "").replace("#", "");
+      return VIEW_HASH["#" + key] ? key : "news";
+    }
+
     function setView(next, updateHash) {
       view = next;
       document.querySelectorAll(".view-tab").forEach(b => {
@@ -2077,11 +2544,12 @@
       document.getElementById("newsView").hidden = next !== "news";
       document.getElementById("eventsView").hidden = next !== "events";
       document.getElementById("whyView").hidden = next !== "why";
+      document.getElementById("sensoryView").hidden = next !== "sensory";
       document.getElementById("newsControls").hidden = next !== "news";
       // 종 필터 바는 뉴스 탭에서만 보이게 한다.
       document.getElementById("speciesBar").hidden = next !== "news" || activeCategory !== "식용곤충";
       if (updateHash !== false) {
-        history.replaceState(null, "", next === "events" ? "#events" : next === "why" ? "#why" : "#news");
+        history.replaceState(null, "", VIEW_HASH[next] || "#news");
       }
       if (next === "events" && !events.length && !eventsError) loadEvents();
     }
@@ -2109,8 +2577,19 @@
     });
 
     document.getElementById("whyBanner").addEventListener("click", () => setView("why"));
+    document.getElementById("sensoryBanner").addEventListener("click", () => setView("sensory"));
 
-    document.querySelector("[data-goto=\"news-species\"]").addEventListener("click", () => showSpeciesNews("전체"));
+    document.querySelectorAll("[data-goto]").forEach(btn => {
+      btn.addEventListener("click", () => {
+        const to = btn.dataset.goto;
+        if (to === "news-species") showSpeciesNews("전체");
+        else if (to === "why") setView("why");
+        else if (to === "sensory") setView("sensory");
+        else if (to === "news") setView("news");
+      });
+    });
+
+    window.addEventListener("hashchange", () => setView(viewFromHash(location.hash), false));
 
     document.getElementById("viewTabs").addEventListener("click", (e) => {
       const btn = e.target.closest(".view-tab");
@@ -2219,7 +2698,7 @@
     renderNews();
     loadNews();
     loadEvents();
-    setView(location.hash === "#events" ? "events" : location.hash === "#why" ? "why" : "news", false);
+    setView(viewFromHash(location.hash), false);
   </script>
 </body>
 </html>
