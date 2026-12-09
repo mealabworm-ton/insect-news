@@ -144,7 +144,7 @@
     .icon-btn:hover, .refresh-btn:hover { border-color: var(--accent); }
     .refresh-btn:disabled { opacity: 0.6; cursor: default; }
 
-    /* 보기 전환 (뉴스 / 행사 캘린더) */
+    /* 보기 전환 (뉴스 / 행사 캘린더 / 왜 곤충일까) */
     .view-tabs {
       display: inline-flex;
       align-self: flex-start;
@@ -153,7 +153,12 @@
       border-radius: 12px;
       background: var(--surface-muted);
       border: 1px solid var(--border);
+      max-width: 100%;
+      overflow-x: auto;
+      scrollbar-width: none;
     }
+
+    .view-tabs::-webkit-scrollbar { display: none; }
 
     .view-tab {
       appearance: none;
@@ -170,6 +175,7 @@
       align-items: center;
       gap: 6px;
       white-space: nowrap;
+      flex: 0 0 auto;
     }
 
     .view-tab.active { background: var(--surface); color: var(--text); box-shadow: var(--shadow); }
@@ -762,6 +768,322 @@
     footer a { color: var(--accent-text); text-decoration: none; }
     footer a:hover { text-decoration: underline; }
 
+    /* ───────── 왜 곤충일까 (홍보 탭) ───────── */
+    .why-hero {
+      background: linear-gradient(160deg, var(--accent-soft), var(--surface) 78%);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 22px 20px 18px;
+      box-shadow: var(--shadow);
+      margin-bottom: 22px;
+    }
+
+    .why-hero .eyebrow {
+      display: inline-block;
+      font-size: 11.5px;
+      font-weight: 800;
+      letter-spacing: 0.04em;
+      color: var(--accent-text);
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 3px 10px;
+    }
+
+    .why-hero h2 {
+      margin: 10px 0 8px;
+      font-size: clamp(22px, 4.4vw, 30px);
+      font-weight: 800;
+      line-height: 1.28;
+      letter-spacing: -0.035em;
+      word-break: keep-all;
+    }
+
+    .why-hero h2 em { font-style: normal; color: var(--accent-text); }
+
+    .why-hero p {
+      margin: 0;
+      font-size: 13.5px;
+      color: var(--text-muted);
+      line-height: 1.65;
+      max-width: 62ch;
+      word-break: keep-all;
+    }
+
+    .stat-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 10px;
+      margin-top: 16px;
+    }
+
+    @media (min-width: 640px) { .stat-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+
+    .stat-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 13px;
+      padding: 13px 14px;
+      box-shadow: var(--shadow);
+    }
+
+    .stat-card .num {
+      font-size: 25px;
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      color: var(--accent-text);
+      line-height: 1.15;
+    }
+
+    .stat-card .num small { font-size: 13px; font-weight: 700; margin-left: 2px; }
+    .stat-card .label { margin-top: 5px; font-size: 12.5px; font-weight: 700; color: var(--text); line-height: 1.4; }
+    .stat-card .src { margin-top: 4px; font-size: 11px; color: var(--text-muted); }
+
+    .why-part {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin: 26px 2px 10px;
+    }
+
+    .why-part .part-no {
+      flex-shrink: 0;
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 0.06em;
+      color: #fff;
+      background: var(--accent);
+      border-radius: 7px;
+      padding: 4px 8px;
+    }
+
+    .why-part h2 { margin: 0; font-size: 18px; font-weight: 800; letter-spacing: -0.025em; }
+
+    .why-part .part-sub { margin-left: auto; font-size: 11.5px; color: var(--text-muted); text-align: right; }
+
+    @media (max-width: 520px) {
+      .why-part .part-sub { display: none; }
+      .why-hero { padding: 18px 16px 16px; }
+      .bar-row { grid-template-columns: 62px 1fr 52px; }
+    }
+
+    .why-lead {
+      margin: 0 2px 14px;
+      font-size: 13px;
+      color: var(--text-muted);
+      line-height: 1.65;
+      word-break: keep-all;
+    }
+
+    .pillar-grid { display: grid; grid-template-columns: 1fr; gap: 12px; }
+    @media (min-width: 720px) { .pillar-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    @media (min-width: 1040px) { .pillar-grid.four { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+
+    .pillar {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 16px 16px 14px;
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .pillar-icon {
+      width: 36px;
+      height: 36px;
+      border-radius: 10px;
+      background: var(--accent-soft);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 19px;
+      line-height: 1;
+    }
+
+    .pillar h3 { margin: 0; font-size: 15px; font-weight: 800; letter-spacing: -0.02em; }
+    .pillar p { margin: 0; font-size: 12.8px; color: var(--text-muted); line-height: 1.62; word-break: keep-all; }
+    .pillar p b { color: var(--text); font-weight: 700; }
+
+    .fact-chips { display: flex; flex-wrap: wrap; gap: 5px; margin-top: auto; padding-top: 6px; }
+
+    .fact-chip {
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--accent-text);
+      background: var(--accent-soft);
+      border-radius: 999px;
+      padding: 3px 8px;
+      line-height: 1.5;
+    }
+
+    /* 사료전환율 비교 막대 */
+    .compare-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 16px;
+      box-shadow: var(--shadow);
+      margin-bottom: 12px;
+    }
+
+    .compare-card h3 { margin: 0 0 2px; font-size: 14.5px; font-weight: 800; letter-spacing: -0.02em; }
+    .compare-card .cap { font-size: 11.5px; color: var(--text-muted); margin-bottom: 12px; }
+
+    .bar-row { display: grid; grid-template-columns: 78px 1fr 58px; align-items: center; gap: 9px; margin-bottom: 8px; }
+    .bar-row .who { font-size: 12px; font-weight: 700; color: var(--text); }
+    .bar-track { background: var(--surface-muted); border-radius: 999px; height: 12px; overflow: hidden; }
+    .bar-fill { height: 100%; border-radius: 999px; background: var(--text-muted); opacity: 0.5; }
+    .bar-fill.us { background: var(--accent); opacity: 1; }
+    .bar-row .val { font-size: 12px; font-weight: 800; color: var(--text-muted); text-align: right; }
+    .bar-row .val.us { color: var(--accent-text); }
+
+    .compare-note {
+      margin-top: 10px;
+      padding-top: 10px;
+      border-top: 1px solid var(--border);
+      font-size: 11.5px;
+      color: var(--text-muted);
+      line-height: 1.6;
+    }
+
+    .resource-row { display: grid; grid-template-columns: 1fr; gap: 10px; margin-bottom: 12px; }
+    @media (min-width: 720px) { .resource-row { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+
+    .resource {
+      background: var(--surface-muted);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 12px 13px;
+      font-size: 12.5px;
+      color: var(--text-muted);
+      line-height: 1.6;
+    }
+
+    .resource strong { display: block; color: var(--text); font-size: 13px; margin-bottom: 3px; }
+    .resource b { color: var(--accent-text); font-weight: 800; }
+
+    /* 식용곤충 10종 */
+    .species-grid { display: grid; grid-template-columns: 1fr; gap: 10px; }
+    @media (min-width: 560px) { .species-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    @media (min-width: 1040px) { .species-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+
+    .species-card {
+      appearance: none;
+      font-family: inherit;
+      text-align: left;
+      color: var(--text);
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 13px;
+      padding: 13px 14px;
+      box-shadow: var(--shadow);
+      cursor: pointer;
+      display: flex;
+      gap: 11px;
+      align-items: flex-start;
+      transition: border-color 0.15s, transform 0.15s;
+    }
+
+    .species-card:hover { border-color: var(--accent); transform: translateY(-1px); }
+    .species-card:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+    .species-emoji {
+      flex-shrink: 0;
+      width: 34px;
+      height: 34px;
+      border-radius: 9px;
+      background: var(--surface-muted);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 18px;
+    }
+
+    .species-body { min-width: 0; display: flex; flex-direction: column; gap: 3px; }
+    .species-body .name { font-size: 13.5px; font-weight: 800; letter-spacing: -0.01em; line-height: 1.35; }
+    .species-body .name span { font-weight: 600; color: var(--text-muted); font-size: 12px; }
+    .species-body .desc { font-size: 12px; color: var(--text-muted); line-height: 1.55; word-break: keep-all; }
+    .species-body .go { font-size: 11px; font-weight: 800; color: var(--accent-text); margin-top: 2px; }
+
+    /* 뉴스 → 왜 곤충일까 배너 */
+    .why-banner {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      width: 100%;
+      text-align: left;
+      font-family: inherit;
+      color: var(--text);
+      background: linear-gradient(135deg, var(--accent-soft), var(--surface-muted));
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 13px 15px;
+      margin-bottom: 14px;
+      cursor: pointer;
+      box-shadow: var(--shadow);
+      transition: border-color 0.15s;
+    }
+
+    .why-banner:hover { border-color: var(--accent); }
+    .why-banner .b-icon { font-size: 21px; line-height: 1; flex-shrink: 0; }
+    .why-banner .b-text { min-width: 0; flex: 1; }
+    .why-banner .b-text strong { display: block; font-size: 13.5px; font-weight: 800; letter-spacing: -0.02em; }
+    .why-banner .b-text span { display: block; font-size: 12px; color: var(--text-muted); margin-top: 2px; }
+    .why-banner .b-arrow { flex-shrink: 0; font-size: 13px; font-weight: 800; color: var(--accent-text); }
+
+    .source-box {
+      margin-top: 26px;
+      background: var(--surface-muted);
+      border: 1px dashed var(--border);
+      border-radius: 14px;
+      padding: 15px 16px;
+      font-size: 12px;
+      color: var(--text-muted);
+      line-height: 1.65;
+    }
+
+    .source-box h3 { margin: 0 0 8px; font-size: 13px; color: var(--text); font-weight: 800; }
+    .source-box ul { margin: 0; padding-left: 16px; }
+    .source-box li { margin-bottom: 5px; }
+    .source-box a { color: var(--accent-text); text-decoration: none; }
+    .source-box a:hover { text-decoration: underline; }
+
+    .why-cta {
+      margin-top: 18px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 12px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 15px 16px;
+      box-shadow: var(--shadow);
+    }
+
+    .why-cta .c-text { flex: 1 1 220px; min-width: 0; }
+    .why-cta .c-text strong { display: block; font-size: 14px; font-weight: 800; letter-spacing: -0.02em; }
+    .why-cta .c-text span { display: block; font-size: 12px; color: var(--text-muted); margin-top: 2px; }
+
+    .why-cta button {
+      appearance: none;
+      border: 0;
+      background: var(--accent);
+      color: #fff;
+      font-family: inherit;
+      font-size: 13px;
+      font-weight: 800;
+      border-radius: 10px;
+      padding: 11px 16px;
+      min-height: 42px;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+
+    .why-cta button:hover { opacity: 0.9; }
+
     [hidden] { display: none !important; }
   </style>
 </head>
@@ -782,6 +1104,7 @@
       <div class="view-tabs" id="viewTabs" role="tablist" aria-label="보기 선택">
         <button class="view-tab active" data-view="news" type="button" role="tab" aria-selected="true">📰 뉴스</button>
         <button class="view-tab" data-view="events" type="button" role="tab" aria-selected="false">📅 곤충 행사 캘린더 <span class="pill" id="eventPill">0</span></button>
+        <button class="view-tab" data-view="why" type="button" role="tab" aria-selected="false">💡 왜 곤충일까</button>
       </div>
 
       <div class="controls" id="newsControls">
@@ -804,6 +1127,14 @@
 
     <!-- 뉴스 -->
     <section id="newsView" role="tabpanel" aria-label="뉴스">
+      <button class="why-banner" id="whyBanner" type="button">
+        <span class="b-icon" aria-hidden="true">💡</span>
+        <span class="b-text">
+          <strong>왜 곤충일까?</strong>
+          <span>단백질 51%, 사료는 6분의 1, 온실가스는 100분의 1 — 곤충의 가치를 한눈에</span>
+        </span>
+        <span class="b-arrow" aria-hidden="true">보러 가기 →</span>
+      </button>
       <div class="status-bar">
         <span id="countInfo">불러오는 중...</span>
         <span id="updatedInfo"></span>
@@ -851,6 +1182,303 @@
       <div class="day-panel" id="dayPanel" hidden></div>
 
       <div class="watch-box" id="watchBox" hidden></div>
+    </section>
+
+    <!-- 왜 곤충일까 -->
+    <section id="whyView" role="tabpanel" aria-label="왜 곤충일까" hidden>
+      <div class="why-hero">
+        <span class="eyebrow">🐛 식용곤충 홍보관</span>
+        <h2>작은 몸에 <em>영양과 환경, 산업의 가능성</em>을 다 담았습니다</h2>
+        <p>식용곤충은 이제 식탁의 별미를 넘어, 기후위기 시대의 단백질 공급원이자 곤충산업의 성장 동력입니다. 국내에서 식품원료로 인정된 10종을 중심으로, 곤충이 사람에게 주는 이로움을 숫자로 정리했습니다.</p>
+        <div class="stat-grid">
+          <div class="stat-card">
+            <div class="num">51<small>%</small></div>
+            <div class="label">고소애(갈색거저리) 단백질 함량</div>
+            <div class="src">돼지고기 33%보다 높아요 · 농촌진흥청</div>
+          </div>
+          <div class="stat-card">
+            <div class="num">1.7<small>kg</small></div>
+            <div class="label">귀뚜라미 1kg을 키우는 데 드는 사료</div>
+            <div class="src">소는 같은 1kg에 10kg · FAO</div>
+          </div>
+          <div class="stat-card">
+            <div class="num">1/100</div>
+            <div class="label">돼지보다 적은 온실가스(무게 1kg당)</div>
+            <div class="src">밀웜 기준 10~100분의 1 · FAO</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="why-part">
+        <span class="part-no">PART 1</span>
+        <h2>식용곤충의 장점</h2>
+        <span class="part-sub">영양 · 환경 · 산업</span>
+      </div>
+      <p class="why-lead">영양, 환경, 산업의 세 측면에서 식용곤충은 이미 '대체 식량'이 아니라 검증된 선택지입니다.</p>
+
+      <div class="pillar-grid four">
+        <div class="pillar">
+          <span class="pillar-icon" aria-hidden="true">🥩</span>
+          <h3>영양·건강</h3>
+          <p>고단백에 필수아미노산 구성이 좋고, 지방의 <b>75%가 불포화지방산</b>입니다. 철분·아연·칼슘 같은 무기질과 비타민 B군도 풍부해 적은 양으로도 영양을 채웁니다.</p>
+          <div class="fact-chips">
+            <span class="fact-chip">고소애 단백질 51%</span>
+            <span class="fact-chip">불포화지방산 75%</span>
+            <span class="fact-chip">벼메뚜기 67.8g/100g</span>
+            <span class="fact-chip">비타민 D·B군</span>
+          </div>
+        </div>
+        <div class="pillar">
+          <span class="pillar-icon" aria-hidden="true">🌍</span>
+          <h3>환경·지속가능성</h3>
+          <p>곤충은 냉온동물이라 체온 유지에 에너지를 쓰지 않아 <b>사료를 훨씬 적게</b> 먹습니다. 온실가스·암모니아 배출과 토지·물 사용도 전통 축산보다 적습니다.</p>
+          <div class="fact-chips">
+            <span class="fact-chip">사료전환율 1.7</span>
+            <span class="fact-chip">온실가스 1/10~1/100</span>
+            <span class="fact-chip">토지 8~14분의 1</span>
+          </div>
+        </div>
+        <div class="pillar">
+          <span class="pillar-icon" aria-hidden="true">🏭</span>
+          <h3>미래 식량·경제성</h3>
+          <p>동애등애는 알에서 유충까지 <b>보름 남짓</b>이면 다 자라고, 사육사를 층층이 쌓아 좁은 땅에서도 대량 생산할 수 있습니다. 음식물 부산물도 먹이로 바꿔 씁니다.</p>
+          <div class="fact-chips">
+            <span class="fact-chip">유충 15일이면 수확</span>
+            <span class="fact-chip">층별 사육</span>
+            <span class="fact-chip">유기성 부산물 재활용</span>
+          </div>
+        </div>
+        <div class="pillar">
+          <span class="pillar-icon" aria-hidden="true">🧾</span>
+          <h3>안전·제도</h3>
+          <p>식약처와 농진청이 안전성과 영양성을 심사해 식품원료로 인정한 곤충만 국내에서 식품으로 쓸 수 있습니다. <b>2026년 6월 풀무치까지 10종</b>이 등재됐습니다.</p>
+          <div class="fact-chips">
+            <span class="fact-chip">식약처·농진청 심사</span>
+            <span class="fact-chip">국내 10종</span>
+            <span class="fact-chip">풀무치 2026.6.</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="compare-card">
+        <h3>같은 몸무게 1kg을 만드는 데 필요한 사료</h3>
+        <div class="cap">사료전환율(FCR, kg 사료/kg 증체) — 낮을수록 효율적 · FAO 2013</div>
+        <div class="bar-row">
+          <span class="who">소</span>
+          <span class="bar-track"><span class="bar-fill" style="width:100%"></span></span>
+          <span class="val">10.0 kg</span>
+        </div>
+        <div class="bar-row">
+          <span class="who">돼지</span>
+          <span class="bar-track"><span class="bar-fill" style="width:50%"></span></span>
+          <span class="val">5.0 kg</span>
+        </div>
+        <div class="bar-row">
+          <span class="who">닭</span>
+          <span class="bar-track"><span class="bar-fill" style="width:25%"></span></span>
+          <span class="val">2.5 kg</span>
+        </div>
+        <div class="bar-row">
+          <span class="who">귀뚜라미</span>
+          <span class="bar-track"><span class="bar-fill us" style="width:17%"></span></span>
+          <span class="val us">1.7 kg</span>
+        </div>
+        <div class="compare-note">귀뚜라미는 몸 전체의 80%를 먹을 수 있어 ‘먹는 부분’ 기준으로는 닭의 2배, 돼지의 4배, 소의 12배 효율입니다.</div>
+      </div>
+
+      <div class="resource-row">
+        <div class="resource">
+          <strong>🌱 토지</strong>
+          같은 양의 단백질을 만들 때 쇠고기는 밀웜보다 <b>8~14배</b> 넓은 땅이 필요합니다.
+        </div>
+        <div class="resource">
+          <strong>💧 물</strong>
+          같은 단백질 기준 쇠고기는 밀웜보다 <b>약 5배</b> 많은 물을 쓰고, 닭고기는 밀웜보다 50% 더 씁니다.
+        </div>
+      </div>
+
+      <div class="why-part">
+        <span class="part-no">PART 1-2</span>
+        <h2>국내에서 인정된 식용곤충 10종</h2>
+      </div>
+      <p class="why-lead">카드를 누르면 그 곤충 기사만 모아 보거나, 식용곤충 전체 기사로 넘어갑니다.</p>
+
+      <div class="species-grid" id="whySpeciesGrid">
+        <button class="species-card" type="button" data-species="메뚜기">
+          <span class="species-emoji" aria-hidden="true">🦗</span>
+          <span class="species-body">
+            <span class="name">벼메뚜기 <span>메뚜기</span></span>
+            <span class="desc">2010년 전래적 식용 근거로 인정. 10종 중 단백질 67.8g/100g으로 가장 높고, 『동의보감』에도 기록이 있습니다.</span>
+            <span class="go">관련 기사 보기 →</span>
+          </span>
+        </button>
+        <button class="species-card" type="button" data-species="백강잠">
+          <span class="species-emoji" aria-hidden="true">🐛</span>
+          <span class="species-body">
+            <span class="name">백강잠 <span>누에 한약재</span></span>
+            <span class="desc">2002년 인정된 가장 앞선 식용곤충. 누에가 백강병원균에 감염된 한약재로, 예로부터 중풍·경련에 쓰였습니다.</span>
+            <span class="go">관련 기사 보기 →</span>
+          </span>
+        </button>
+        <button class="species-card" type="button" data-species="누에번데기">
+          <span class="species-emoji" aria-hidden="true">🥟</span>
+          <span class="species-body">
+            <span class="name">누에번데기 <span>식용누에</span></span>
+            <span class="desc">2010년 인정. 단백질과 불포화지방산이 풍부해 분말·스페·조미료 원료로 쓰입니다.</span>
+            <span class="go">관련 기사 보기 →</span>
+          </span>
+        </button>
+        <button class="species-card" type="button" data-species="갈색거저리">
+          <span class="species-emoji" aria-hidden="true">🪲</span>
+          <span class="species-body">
+            <span class="name">갈색거저리 <span>고소애·밀웜</span></span>
+            <span class="desc">단백질 51%, 지방의 75%가 불포화지방산. 새우맛 과자와 비슷한 맛으로 가장 친숙한 식용곤충입니다.</span>
+            <span class="go">관련 기사 보기 →</span>
+          </span>
+        </button>
+        <button class="species-card" type="button" data-species="쌍별귀뚜라미">
+          <span class="species-emoji" aria-hidden="true">🦗</span>
+          <span class="species-body">
+            <span class="name">쌍별귀뚜라미 <span>쌍별이</span></span>
+            <span class="desc">감칠맛 성분 글루탐산 13.8%, 근육에 좋은 분지아미노산 17.3%. 비타민 D·B1·B2도 풍부합니다.</span>
+            <span class="go">관련 기사 보기 →</span>
+          </span>
+        </button>
+        <button class="species-card" type="button" data-species="흰점박이꽃무지">
+          <span class="species-emoji" aria-hidden="true">🐞</span>
+          <span class="species-body">
+            <span class="name">흰점박이꽃무지 <span>꽃벵이</span></span>
+            <span class="desc">2024년 국내 1차산물 판매 1위(138억 원). 인돌알카로이드의 혈행 개선 효과가 연구됐습니다.</span>
+            <span class="go">관련 기사 보기 →</span>
+          </span>
+        </button>
+        <button class="species-card" type="button" data-species="장수풍뎅이유충">
+          <span class="species-emoji" aria-hidden="true">🪲</span>
+          <span class="species-body">
+            <span class="name">장수풍뎅이유충 <span>장수애</span></span>
+            <span class="desc">올레산이 100g당 13~18g, 마그네슘·칼륨·비타민 B5·E가 풍부. 반려·학습용으로도 인기입니다.</span>
+            <span class="go">관련 기사 보기 →</span>
+          </span>
+        </button>
+        <button class="species-card" type="button" data-species="아메리카왕거저리">
+          <span class="species-emoji" aria-hidden="true">🐛</span>
+          <span class="species-body">
+            <span class="name">아메리카왕거저리 <span>슈퍼밀웜</span></span>
+            <span class="desc">밀웜보다 몸집이 큰 대형 종. 사료와 식품 원료로 쓰이며, 국내 1차산물 판매도 꾸준합니다.</span>
+            <span class="go">관련 기사 보기 →</span>
+          </span>
+        </button>
+        <button class="species-card" type="button" data-species="수벌번데기">
+          <span class="species-emoji" aria-hidden="true">🐝</span>
+          <span class="species-body">
+            <span class="name">수벌번데기 <span>꿀벌 수벌</span></span>
+            <span class="desc">수벌의 번데기를 식품으로 쓰는 종. 양봉 부산물을 고단백 식품으로 바꾸는 자원순환 사례입니다.</span>
+            <span class="go">관련 기사 보기 →</span>
+          </span>
+        </button>
+        <button class="species-card" type="button" data-species="풀무치">
+          <span class="species-emoji" aria-hidden="true">🦗</span>
+          <span class="species-body">
+            <span class="name">풀무치 <span>10번째 식용곤충</span></span>
+            <span class="desc">2026년 6월 일반식품 원료로 등재. 메뚜기보다 크고 사육 기간이 짧아 생산성이 높습니다.</span>
+            <span class="go">관련 기사 보기 →</span>
+          </span>
+        </button>
+      </div>
+
+      <div class="why-part">
+        <span class="part-no">PART 2</span>
+        <h2>곤충이 사람에게 주는 이로움</h2>
+        <span class="part-sub">생태 · 산업 · 생활</span>
+      </div>
+      <p class="why-lead">곤충은 식탁 위에서만 쓸모 있는 게 아닙니다. 꽃가루를 옮기고, 쓰레기를 분해하고, 해충을 잡고, 의료 소재가 됩니다.</p>
+
+      <div class="pillar-grid">
+        <div class="pillar">
+          <span class="pillar-icon" aria-hidden="true">🌸</span>
+          <h3>꽃가루받이와 식량 생산</h3>
+          <p>세계 식량의 90%를 공급하는 100대 작물 가운데 <b>71종이 꿀벌의 수분</b>을 받습니다. 국내에서는 수박 92.7%, 참외 93.1%, 딸기 100%가 수정벌에 의존합니다.</p>
+          <div class="fact-chips">
+            <span class="fact-chip">FAO 100대 작물 중 71종</span>
+            <span class="fact-chip">수정벌 의존 27개 작물</span>
+            <span class="fact-chip">연 6조 원대 가치</span>
+          </div>
+        </div>
+        <div class="pillar">
+          <span class="pillar-icon" aria-hidden="true">♻️</span>
+          <h3>자원 순환과 환경 정화</h3>
+          <p>동애등애 유충은 <b>1마리당 2~3g의 음식물</b>을 먹어치우고, 남은 분변토는 비료가 됩니다. 버려지던 음식물이 사료와 비료로 돌아오는 셈입니다.</p>
+          <div class="fact-chips">
+            <span class="fact-chip">음식물 100t → 유충 10t</span>
+            <span class="fact-chip">유충 15일 활동</span>
+            <span class="fact-chip">분변토 비료화</span>
+          </div>
+        </div>
+        <div class="pillar">
+          <span class="pillar-icon" aria-hidden="true">🛡️</span>
+          <h3>친환경 생물적 방제</h3>
+          <p>해충을 잡아먹는 익충을 풀어 <b>농약 사용을 줄입니다</b>. 칠레이리응애는 점박이응애를 90% 이상, 콜레마니진디벌은 진딧물을 99% 방제했습니다.</p>
+          <div class="fact-chips">
+            <span class="fact-chip">응애 방제 90%↑</span>
+            <span class="fact-chip">진딧물 방제 99%↑</span>
+            <span class="fact-chip">농약 사용 절감</span>
+          </div>
+        </div>
+        <div class="pillar">
+          <span class="pillar-icon" aria-hidden="true">🧬</span>
+          <h3>의학·바이오·소재 산업</h3>
+          <p>누에 실크 단백질은 <b>인공뼈·인공뇌경막·약물전달체</b>로, 곤충 키틴에서 뽑은 키토산은 창상 피복·조직공학 소재로 연구됩니다. 봉독 멜리틴도 의약 소재로 주목받습니다.</p>
+          <div class="fact-chips">
+            <span class="fact-chip">실크 피브로인</span>
+            <span class="fact-chip">키틴·키토산</span>
+            <span class="fact-chip">봉독·백강잠</span>
+          </div>
+        </div>
+        <div class="pillar">
+          <span class="pillar-icon" aria-hidden="true">🎓</span>
+          <h3>교육·정서·반려 가치</h3>
+          <p>전국 <b>91개 체험학습장</b>과 17개 곤충축제에 해마다 100만 명이 찾습니다. 장수풍뎅이·사슴벌레는 반려곤충이자 생명과 생태를 배우는 교재입니다.</p>
+          <div class="fact-chips">
+            <span class="fact-chip">체험학습장 91개소</span>
+            <span class="fact-chip">곤충축제 17개</span>
+            <span class="fact-chip">방문객 100만 명</span>
+          </div>
+        </div>
+        <div class="pillar">
+          <span class="pillar-icon" aria-hidden="true">📈</span>
+          <h3>일자리와 지역 경제</h3>
+          <p>2024년 곤충업 신고 농가·법인은 <b>2,949개소</b>, 1차산물 판매는 528억 원으로 전년보다 11.6% 늘었습니다. 흰점박이꽃무지 138억, 동애등애 101억 순입니다.</p>
+          <div class="fact-chips">
+            <span class="fact-chip">신고 2,949개소</span>
+            <span class="fact-chip">판매 528억 원</span>
+            <span class="fact-chip">전년 대비 +11.6%</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="why-cta">
+        <div class="c-text">
+          <strong>곤충 소식은 매일 새로 올라옵니다</strong>
+          <span>10종 연구·산업·정책 소식을 2시간마다 모아 정리합니다.</span>
+        </div>
+        <button type="button" data-goto="news-species">🐛 식용곤충 기사 모아 보기</button>
+      </div>
+
+      <div class="source-box">
+        <h3>📚 숫자의 출처</h3>
+        <ul>
+          <li>FAO, <a href="https://www.fao.org/edible-insects/en" target="_blank" rel="noopener noreferrer">Edible insects: future prospects for food and feed security</a> (2013) — 사료전환율, 온실가스, 영양</li>
+          <li>농촌진흥청, <a href="https://www.rda.go.kr/board/board.do?dataNo=100000748978&mode=view&prgId=day_farmprmninfoEntry" target="_blank" rel="noopener noreferrer">영양만점 ‘식용곤충’이 ‘보약’</a> (2018) — 5종 영양 성분</li>
+          <li>농촌진흥청 그린매거진, <a href="https://rda.go.kr/webzine/2022/11/sub1-3.html" target="_blank" rel="noopener noreferrer">식용곤충 기능성 성분을 연구·개발합니다</a> (2022) — 고소애 단백질 51%</li>
+          <li>식품의약품안전처·농촌진흥청, <a href="https://www.mfds.go.kr/brd/m_99/view.do?seq=50040" target="_blank" rel="noopener noreferrer">풀무치, 10번째 식용곤충 등재</a> (2026.6.2.)</li>
+          <li>농림축산식품부, <a href="https://www.mafra.go.kr/bbs/home/789/574978/artclView.do" target="_blank" rel="noopener noreferrer">2024년 곤충산업 현황 실태조사</a> (2025) — 판매액·개소수·체험학습장</li>
+          <li>농촌진흥청 그린매거진, <a href="https://rda.go.kr/webzine/2024/06/sub1-3.html" target="_blank" rel="noopener noreferrer">꿀벌, 최고의 농사꾼</a> (2024) — 화분매개 기여·경제적 가치·수정벌 의존 작물</li>
+          <li>농촌진흥청·농림축산식품부, <a href="https://www.korea.kr/briefing/pressReleaseView.do?newsId=156264674" target="_blank" rel="noopener noreferrer">동애등에 활용 음식물쓰레기 처리 산업화</a> (2018) — 유충 처리능력·사료 전환량</li>
+          <li>농촌진흥청, <a href="https://www.rda.go.kr/board/board.do?boardId=farmprmninfo&dataNo=100000794213&mode=updateCnt&prgId=day_farmprmninfoEntry" target="_blank" rel="noopener noreferrer">시설 딸기 해충 천적 활용 방제 기술</a> (2024) — 방제 효과</li>
+          <li>농촌진흥청, <a href="https://www.rda.go.kr/middlePopOpenPopNongsaroDBView.do?no=1321" target="_blank" rel="noopener noreferrer">환경 정화 곤충 동애등에를 아십니까</a> — 유충 처리능력</li>
+          <li>van Huis &amp; Oonincx, <a href="https://doi.org/10.1007/s13593-017-0452-8" target="_blank" rel="noopener noreferrer">The environmental sustainability of insects as food and feed</a> (2017) — 토지·물 사용 비교</li>
+        </ul>
+      </div>
     </section>
 
     <footer>
@@ -1448,12 +2076,39 @@
       });
       document.getElementById("newsView").hidden = next !== "news";
       document.getElementById("eventsView").hidden = next !== "events";
+      document.getElementById("whyView").hidden = next !== "why";
       document.getElementById("newsControls").hidden = next !== "news";
       if (updateHash !== false) {
-        history.replaceState(null, "", next === "events" ? "#events" : "#news");
+        history.replaceState(null, "", next === "events" ? "#events" : next === "why" ? "#why" : "#news");
       }
       if (next === "events" && !events.length && !eventsError) loadEvents();
     }
+
+    function selectCategory(cat) {
+      activeCategory = cat;
+      document.querySelectorAll(".tab-btn").forEach(b => b.classList.toggle("active", b.dataset.cat === cat));
+      // 다른 탭으로 가면 종 필터는 풀어 둔다.
+      if (cat !== "식용곤충" && activeSpecies !== "전체") setSpecies("전체");
+      renderNews();
+    }
+
+    // 홍보 탭의 종 카드 → 뉴스 탭의 해당 종 필터로 이동
+    function showSpeciesNews(key) {
+      setView("news");
+      selectCategory("식용곤충");
+      setSpecies(key || "전체");
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+
+    document.getElementById("whySpeciesGrid").addEventListener("click", (e) => {
+      const card = e.target.closest(".species-card");
+      if (!card) return;
+      showSpeciesNews(card.dataset.species);
+    });
+
+    document.getElementById("whyBanner").addEventListener("click", () => setView("why"));
+
+    document.querySelector("[data-goto=\"news-species\"]").addEventListener("click", () => showSpeciesNews("전체"));
 
     document.getElementById("viewTabs").addEventListener("click", (e) => {
       const btn = e.target.closest(".view-tab");
@@ -1529,12 +2184,7 @@
     document.getElementById("tabs").addEventListener("click", (e) => {
       const btn = e.target.closest(".tab-btn");
       if (!btn) return;
-      document.querySelectorAll(".tab-btn").forEach(b => b.classList.remove("active"));
-      btn.classList.add("active");
-      activeCategory = btn.dataset.cat;
-      // 다른 탭으로 가면 종 필터는 풀어 둔다.
-      if (activeCategory !== "식용곤충" && activeSpecies !== "전체") setSpecies("전체");
-      renderNews();
+      selectCategory(btn.dataset.cat);
     });
 
     document.getElementById("speciesChips").addEventListener("click", (e) => {
@@ -1556,8 +2206,8 @@
 
     document.addEventListener("visibilitychange", () => {
       if (document.visibilityState === "visible") {
-        if (view === "news") loadNews();
-        else loadEvents();
+        if (view === "events") loadEvents();
+        else loadNews();
       }
     });
 
@@ -1567,7 +2217,7 @@
     renderNews();
     loadNews();
     loadEvents();
-    setView(location.hash === "#events" ? "events" : "news", false);
+    setView(location.hash === "#events" ? "events" : location.hash === "#why" ? "why" : "news", false);
   </script>
 </body>
 </html>
