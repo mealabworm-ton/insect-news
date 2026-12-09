@@ -1,6 +1,25 @@
 {
-  "updated_at": "2026.12.09 16:07",
+  "updated_at": "2026.12.09 18:09",
   "articles": [
+    {
+      "id": "7d4423149633df4a",
+      "category": "일반곤충",
+      "title": "충북농기원, 국내 최초 장수풍뎅이 신품종 '붉은장수' 등록",
+      "source": "연합뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAzRldKLUp5YUh6TGc4R1oxczFTV3hXV043bTY2SFFVakc1Vll1SU1EWHpzMERuc181SkRCbVI3c2F0MkEwQ1p2aEU3c0dHbDZ1MjBhUzVkQi1qX2_SAWBBVV95cUxPME4yWnp4YUpkNWZzenBEeG9ZMG1McDMxbmQyeWdBSWQ3Yi10YXlPTjNINVBhcmsyQnNsLWkwbnhybkFZMUpGSDBCQ28xQVVWZ3NtZ0JiUTRTYlhVX2VaaFY?oc=5",
+      "published_ts": 1796804136,
+      "published_label": "2026.12.09"
+    },
+    {
+      "id": "3732bc8620adc06e",
+      "category": "식용곤충",
+      "title": "전북, 식용곤충 안전관리 인증 성과 잇따라... 전국 5건 중 2건 배출",
+      "source": "익산시민뉴스",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5xTm5CM2tGcXIwMlFtVl9zaDB6Nmw3enp3bmpaVF9PMk5YOS14QzdrRUhpSklhbUxtSFRpblNIa2dsRV9PSzRfd1RfVWlxelByVHZWVnY5QVFlb3FyeEVxanYwcVhBVGRvcENz?oc=5",
+      "published_ts": 1796803572,
+      "published_label": "2026.12.09",
+      "species": ""
+    },
     {
       "id": "b389dd9d1e5078c8",
       "category": "일반곤충",
@@ -15,7 +34,7 @@
       "category": "식용곤충",
       "title": "전북농기원, 식용곤충 안전관리 인증 전국 5건 중 2건 배출",
       "source": "투데이안",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9sWGZLajdjbUN5enJBX1owZW5sbGk1VzB5MzVQbHpRekp0VzNmdzNzSk5HV1BJTEJsT2tfTDJYOXNod3AyM1ZWN0hMSHJ0X1pLeGhxTjY2WTNEX3ZaeVhES2pZNzMzeXl6?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9uRHl4LXVDTFozbWJwVzlvaC1Cek5Xckg0UG94Vm4wX1pSeWN2cm9BSG5UZ2VrbEF6d1g1X25YckRmU09hdF9ZdzJMaF9jVFo5cFJiR3ExNTNMOE1yZUxtcFdEZXVuYlI2bmc?oc=5",
       "published_ts": 1796795033,
       "published_label": "2026.12.09",
       "species": ""
@@ -149,13 +168,14 @@
       "species": "메뚜기"
     },
     {
-      "id": "bb7bc5b7422bb971",
-      "category": "일반곤충",
-      "title": "8cm 왕사슴벌레가 무려 1억…‘돈 벌레’로 키우려면?",
-      "source": "JTBC",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBXeXRqWU00QmM0VUhqcEJVc0xKb3JvS29KR0g2dVlVZVpoZF9fUFF5WjNSbVZJSXFQdV9LRlZBb0dQbFI4aWFoQlpBdUdJVjVPVG9qUQ?oc=5",
-      "published_ts": 1796568823,
-      "published_label": "2026.12.06"
+      "id": "4d08202a0bfe6e6a",
+      "category": "식용곤충",
+      "title": "살아있는 밀웜 반려동물 먹이 극소 100+100, 밀웜,1.2-1.5cm, 100+100마리",
+      "source": "toss.im",
+      "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTFBkdjFycXAxalljQUFWS1ZXUFYzRnIxWEVGdGhLb2IweU9pYjVsNXdCeDJrYmVpSTBjNWRtWE05Q0Q?oc=5",
+      "published_ts": 1796581105,
+      "published_label": "2026.12.07",
+      "species": "갈색거저리"
     },
     {
       "id": "52c0b9814650ac5d",
@@ -203,15 +223,6 @@
       "published_ts": 1796307967,
       "published_label": "2026.12.03",
       "species": ""
-    },
-    {
-      "id": "db94662b8528db44",
-      "category": "일반곤충",
-      "title": "시흥시 곤충전시체험관 '벅스리움'서 28일 '관상어 소비촉진 행사' 열려",
-      "source": "누리일보",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9aZEdHTHhYOUczbWNDN1NKcHZTQXcxekc5RlZFTlJ4N2NZWVViYTJzcWQyTGF0NzQzSHZQQ3puMFQ4RV9zT3RFSl9Pb1ZFMnM2R09GZDdhUmxCYTRBQzN2WC1kamw?oc=5",
-      "published_ts": 1795680000,
-      "published_label": "2026.11.26"
     },
     {
       "id": "4fa627989340f4df",
@@ -730,11 +741,11 @@
       "published_label": "2026.11.09"
     },
     {
-      "id": "3d8bceeb4d234605",
+      "id": "3bd8b22fa339ee12",
       "category": "곤충산업·정책",
-      "title": "국내 곤충산업 2020년 414억원→2025년 591억원 규모로 성장...사료용 곤충산업 65.3% 증가",
-      "source": "도농라이프타임즈",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0yTE01RUNrNXdISEwzM1dfZ1JBUzJXNXV0TmQxQXk1UmVvSDVtbHVhcnRVTUNiemRQbHJRSk1KYjBzbTNfWTVMcm9tSVhacnZORjl2My1kMHRzQ2NLOGkteGluU1ZnRVg0TGJNaQ?oc=5",
+      "title": "생선 사료 원료로 뜬 ‘동애등에’…판매액 65.3% 뛰었다",
+      "source": "뉴스후플러스",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBDZTMyd3Mzbkdpb0h1VHR5S0EwakpPVU9nTUF3djFTOGFxcG5qMWRydWVDanVwTVd4cnFRX2oxWHl2WFJ3WFVSSzRNRUVzLUY1amtTNDBqUzl3WXZ2SExxdENxX3NMVTNxOUZTNmRR?oc=5",
       "published_ts": 1794211200,
       "published_label": "2026.11.09"
     },
@@ -822,6 +833,15 @@
       "published_ts": 1793343600,
       "published_label": "2026.10.30",
       "species": "수벌번데기"
+    },
+    {
+      "id": "3aff8fc43e240b47",
+      "category": "일반곤충",
+      "title": "자연수정벌, 청송사과축제서 뒤영벌 체험·화분매개곤충 전시 운영",
+      "source": "매일일보",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4zNXJoM1RYSmpVZ25rRzU3U1B3MXlKakE1RFpJN2RId3lndEdkalhDcmR5RjFweFhidEdBQnQ2VFlUQ0FHUlpOQnZoYmM0Q2lLQy1OYTQ2bDQxQmNsMzZ4N2dzVkg?oc=5",
+      "published_ts": 1793343600,
+      "published_label": "2026.10.30"
     },
     {
       "id": "f6b059e37c62c2ae",
@@ -996,16 +1016,6 @@
       "species": ""
     },
     {
-      "id": "4edbf4b80027c607",
-      "category": "식용곤충",
-      "title": "감으로 키우던 ‘밀웜’, AI가 원스톱으로…곤충도 스마트팩토리 시대",
-      "source": "조선일보",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOQW1qZU5oZ2RrOGpxY3M0Wm9fSDRzMWplUDFpV0ZuY2xWdWVLdVhkR0hsczU5bGlwQlNvdVgzcDJhV2VCTzRYSDJ6aFN6TGg5QjQwT1VUR2lYTEpPdE9zcU5YOEtPWEVWS0l3endpT0Fnb0F4Ul9FLTc2M3E4WVFuMGF6NA?oc=5",
-      "published_ts": 1791270000,
-      "published_label": "2026.10.06",
-      "species": "갈색거저리"
-    },
-    {
       "id": "f51b7ee4debb3b0f",
       "category": "해외 동향",
       "title": "FarmInsect’s insolvency renews skepticism on financial viability of insect-based feed production",
@@ -1145,16 +1155,6 @@
       "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE4wVHhBZTJNSkQxU2hOMS1xUHhsODVnU3pGX2czNGZRUV9qZExhd3FPN3RTRFpsNmN1ZjBJOHNMSlB1bkNKOUk3eGNQc3JUQlpBdHNqYlFoUWRxeFJMYndCVktlaXhYeHJmS2ZEOUk0YUszNnlfaW85NXNn?oc=5",
       "published_ts": 1789023600,
       "published_label": "2026.09.10"
-    },
-    {
-      "id": "71f82cd477266936",
-      "category": "식용곤충",
-      "title": "식용곤충 대량 생산 첫발.. 춘천에 거점 단지 준공 > 뉴스데스크",
-      "source": "MBC 강원영동",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9BeEZ4UVdLM3VOQUtVSE1KcjdJb1pkdHpCcGplX1RoY2JlTmYxcXdyX0Y5YS1lQzM3bElVcjk0Q2pzVWNIWWppS1I5TQ?oc=5",
-      "published_ts": 1788850800,
-      "published_label": "2026.09.08",
-      "species": ""
     },
     {
       "id": "0fa6cec87b24532e",
