@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026.12.09 22:06",
+  "updated_at": "2026.12.10 00:09",
   "articles": [
     {
       "id": "7d4423149633df4a",
@@ -43,7 +43,7 @@
       "category": "일반곤충",
       "title": "충북농업기술원, 붉은색 장수풍뎅이 국내 첫 개발",
       "source": "아이뉴스24",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE96N1BJTldJQ3haMFd6cThjQzh3SFdFbl9aVDQ4OXlha0QxaVBiYV8tNm5NcV8xQ0xJSkhsNmUyZDN4UDM1OHJxbVNBTQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1PbG5fZmxGaGlCSkZXUnJON1drSGd4SFVYTzV1Y1JtZVVucVpDeTVEeUNaVkJqRUdEalBMNnUtc0NfR3hXeWtBVmhBZnI?oc=5",
       "published_ts": 1796798285,
       "published_label": "2026.12.09"
     },
@@ -1016,6 +1016,16 @@
       "species": ""
     },
     {
+      "id": "4edbf4b80027c607",
+      "category": "식용곤충",
+      "title": "감으로 키우던 ‘밀웜’, AI가 원스톱으로…곤충도 스마트팩토리 시대",
+      "source": "조선일보",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOQW1qZU5oZ2RrOGpxY3M0Wm9fSDRzMWplUDFpV0ZuY2xWdWVLdVhkR0hsczU5bGlwQlNvdVgzcDJhV2VCTzRYSDJ6aFN6TGg5QjQwT1VUR2lYTEpPdE9zcU5YOEtPWEVWS0l3endpT0Fnb0F4Ul9FLTc2M3E4WVFuMGF6NA?oc=5",
+      "published_ts": 1791270000,
+      "published_label": "2026.10.06",
+      "species": "갈색거저리"
+    },
+    {
       "id": "f51b7ee4debb3b0f",
       "category": "해외 동향",
       "title": "FarmInsect’s insolvency renews skepticism on financial viability of insect-based feed production",
@@ -1041,16 +1051,6 @@
       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRkI0dkJ1LVhPTmRuZDRNSm1KTGhFTDh5aVNyYTVjSkxBSW9qbjdQdy00SkM4eVFZX0RHT3VXeVlkRUVaMkFBYzc0eUVDZGhMdjNmazRkeUtaYi1lUDhyRjZiYTFYb0hOYksxdGF2elFRcTFNMm4xTEg3R195VkZLZ3pPWThLdFZ6Q1BIZDYxY3ZfVzlaS2lDTnRodTZiNFZ3QUJOZkhkRjdUQ09sOTVqVzFTY1hTZl9RRURiMjJla2c?oc=5",
       "published_ts": 1790838000,
       "published_label": "2026.10.01"
-    },
-    {
-      "id": "5c47ddccf0105325",
-      "category": "식용곤충",
-      "title": "고소애, ‘근력 유지’ 기능성 인정",
-      "source": "대한급식신문",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE94dTB6RmptRWQ5bVlPRWFmWll5WS0xUnh2MmwtdmFBanBkLWMxeHRCSTEzQVZNNGs0R2ZmYTQzT3NNZGJmcE1qZ1ByWjdaazlzam1Td1BkRW1YNE8zVFczTU0xRUllUV9G?oc=5",
-      "published_ts": 1790751600,
-      "published_label": "2026.09.30",
-      "species": "갈색거저리"
     },
     {
       "id": "05d3e9453d2e7798",
@@ -1097,16 +1097,6 @@
       "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPNmFJU24zdkdyLUVLSWlaRDZLMmtXTGo1ZU1KRmx5OGdlUEdSb0VPdzB3UlhiZVkwZEV2eDlzM2o4YzY4bEE2ZjJYRTlmc1BZTEdIejE4dTJvSHc2Zmx6bEFwRVVIV1hDMENmOGRvWEZYaXNZdXFVSVRmZTE1cF9iTjhxNGdBUDR1QUI2c2ktc19KWDJBdDRWSHBTQURURE9Mc2pnM29wTXd5X1hCQnA1aFpCc0EwcXR0MXdFRFBQQU9sWHoxTlNfMlJLdGpHLUxvTU9RRjBqOA?oc=5",
       "published_ts": 1789718448,
       "published_label": "2026.09.18"
-    },
-    {
-      "id": "e5257c08f638a7bb",
-      "category": "식용곤충",
-      "title": "색다른 추석 별미 ‘밤꿀 수벌번데기 스테이크’",
-      "source": "마켓뉴스",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBxX3NTSnYzSjNnNUJmb1JFTTUwdzY0RnhhLVJFSW85YnRpZU1YUzlLVUZkYldfRDVqa2FJT3Z2Zl9zVkxEcjYtS2JVZlZVdnRqWmI0OGV0S3YwcURIdHkzNUlZdkZWNFh1UTZKbC1n?oc=5",
-      "published_ts": 1789455600,
-      "published_label": "2026.09.15",
-      "species": "수벌번데기"
     },
     {
       "id": "77ce18cca36894ea",
@@ -1211,16 +1201,6 @@
       "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE44VGRpNmFhR0pKOERTX2RIaHBCUnFSRmJ1cTZlLURaX1k4QVlsOTZHWTdVOHd4TDJDSVM4RmxvOUJWa0JsWTJoeU5GMjVZWms?oc=5",
       "published_ts": 1784098800,
       "published_label": "2026.07.15",
-      "species": ""
-    },
-    {
-      "id": "8f8185abc7e1c94f",
-      "category": "식용곤충",
-      "title": "한미양행, 식용곤충 생산단계 해썹 국내 1호 인증",
-      "source": "서울경제TV",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBKdnQzQ1FBaHdEb1YxQ01ZVzRvSHBtT0czWTV4YzJZNVR6VFJVbm5aTDdIWnFwSnR0czhvcllXRzZqTHd3OFE2a2VBRTF1d1UtWmlyZ1ZVRkxRYVY4QTJzbjFCZUs?oc=5",
-      "published_ts": 1783926000,
-      "published_label": "2026.07.13",
       "species": ""
     },
     {
@@ -1344,6 +1324,16 @@
       "species": "수벌번데기"
     },
     {
+      "id": "388c9a96e234d475",
+      "category": "식용곤충",
+      "title": "'수벌 번데기' 양봉농가 新소득원으로 변신",
+      "source": "전북중앙",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8zUHZvVzF2cHlybjJBU2lONEhVem9CTF9xNGpqcWc2SVo1WVpvdVVaSjc2MlRWaWM0eTBLR1hUdUNDNFdSaFJjNVVCeVlHdzBNeWVIa2FsWlJaOU1pSU1ybUNlMmxWb0nSAWtBVV95cUxOdmJwV2JlN1E0c1JkSXhUVS1SOWxNR0JMQ2ZpalJYamgwX3hkZ1k4dy1STFZ5eDQ0TXNXU000YUREdFhjLTN6LUVmTEVOdUFNeW5nZFdWLWlORk9UbVdlVWwtemh0aW1BcEhiYw?oc=5",
+      "published_ts": 1776063600,
+      "published_label": "2026.04.13",
+      "species": "수벌번데기"
+    },
+    {
       "id": "bec105ab82198392",
       "category": "식용곤충",
       "title": "‘쌍별’ 독점 파충류 먹이 곤충 시장에 제주 자생 ‘뚱보’ 도전장",
@@ -1372,6 +1362,16 @@
       "published_ts": 1768896000,
       "published_label": "2026.01.20",
       "species": "쌍별귀뚜라미"
+    },
+    {
+      "id": "4260a3735c93d323",
+      "category": "식용곤충",
+      "title": "수입 ‘백강잠’, 국내 종균·대량생산 기술로 국산화 지원",
+      "source": "한국임업신문",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA0Z25NdzJqTzJITUw3X1l2b2czY1U4UkJCbVN1aURiY1VwZTBFT0hlTGJOOU5CdWNEQWhMOEs3VEM5b3V5cVhlRFRSamVOeVZjRTRJei1SZllsZ1VKZEJNZlhZOVhNOFJ2?oc=5",
+      "published_ts": 1758524400,
+      "published_label": "2025.09.22",
+      "species": "백강잠"
     },
     {
       "id": "14dad21fc4590c4f",
