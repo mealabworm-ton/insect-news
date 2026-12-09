@@ -1728,7 +1728,7 @@
         pool = pool.filter(a => speciesOf(a) === activeSpecies);
       }
 
-      document.getElementById("speciesBar").hidden = activeCategory !== "식용곤충";
+      document.getElementById("speciesBar").hidden = activeCategory !== "식용곤충" || view !== "news";
       if (activeCategory === "식용곤충") updateSpeciesCounts();
 
       const q = searchQuery.trim().toLowerCase();
@@ -2078,6 +2078,8 @@
       document.getElementById("eventsView").hidden = next !== "events";
       document.getElementById("whyView").hidden = next !== "why";
       document.getElementById("newsControls").hidden = next !== "news";
+      // 종 필터 바는 뉴스 탭에서만 보이게 한다.
+      document.getElementById("speciesBar").hidden = next !== "news" || activeCategory !== "식용곤충";
       if (updateHash !== false) {
         history.replaceState(null, "", next === "events" ? "#events" : next === "why" ? "#why" : "#news");
       }
