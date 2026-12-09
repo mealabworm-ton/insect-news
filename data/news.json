@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026.12.09 20:08",
+  "updated_at": "2026.12.09 22:06",
   "articles": [
     {
       "id": "7d4423149633df4a",
@@ -11,12 +11,12 @@
       "published_label": "2026.12.09"
     },
     {
-      "id": "4eff5f0e0ad38a61",
+      "id": "3732bc8620adc06e",
       "category": "식용곤충",
       "title": "전북, 식용곤충 안전관리 인증 성과 잇따라... 전국 5건 중 2건 배출",
-      "source": "호남제일신문",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB1MVY0cEVjZjFFVzc3ZlowX2RWMjVPTFVHY0hTM2R3c2hzR0RqVUY3WlpsMERTa1pQQ3lQR2wzS1pYejZFT250YTl1RnN0NmdUbEc3U20wWUQtRGp5b0hrLU1OX1NZS0lqd1Nz?oc=5",
-      "published_ts": 1796802825,
+      "source": "익산시민뉴스",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5xTm5CM2tGcXIwMlFtVl9zaDB6Nmw3enp3bmpaVF9PMk5YOS14QzdrRUhpSklhbUxtSFRpblNIa2dsRV9PSzRfd1RfVWlxelByVHZWVnY5QVFlb3FyeEVxanYwcVhBVGRvcENz?oc=5",
+      "published_ts": 1796803572,
       "published_label": "2026.12.09",
       "species": ""
     },
@@ -27,6 +27,15 @@
       "source": "핫콘뉴스",
       "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1uVUZNX0pIZXBxNnZjcUpTX0JlbTF1aVY2UExSS1BzblpfVmFoc293anJ3QWFGZmR6b3pVRkdhUnRyc2ZnWDJCOHFfNlBvYnd1ellSWEtZRm1iRy1xRHJ3LThrejFuVXBYcjhN0gFvQVVfeXFMUEFaUi1TcjVla2Y0Z1ltSlFxZ0ktb0FWeDA5Tnl4QUY5cDNDdldNX2ZiRTE1djc0OF9aRVZzWkFaODZuY1VQSldiLUd4OGZ4TExjemNPeGhPWGFZU0sxTm5XdWdEblpuNC10NlNOclhn?oc=5",
       "published_ts": 1796801269,
+      "published_label": "2026.12.09"
+    },
+    {
+      "id": "4ccb06ff0b7ac0f5",
+      "category": "일반곤충",
+      "title": "충북농기원, 국내 첫 장수풍뎅이 품종 '붉은장수' 등록…진한 적색·미니 체형",
+      "source": "국제뉴스",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5tMHFScHpqLTFTWm1zZUp0SGo4WjRtMDVVdjlCM0prS05mUXdSMnp0cXZUczIzZ1RrSmd0VUo4a1ZzWi04WlJ3ZGhmZlNkTHdJR0dNWEtDR3NwRkJoQnZjdTE3clBucFRaWlhCbk93?oc=5",
+      "published_ts": 1796798800,
       "published_label": "2026.12.09"
     },
     {
@@ -145,15 +154,6 @@
       "source": "아시아통신",
       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA4S1ZXZ1N5X1o0YndOXzVxb2FiSTM3eUJQSkRCOTZGTVlGbXBWYWtyZGFJTDVCN3A4eC16ZW4zMGJ6UE0xM1Z3UmtmM3RIcE1GQUw5bWtTeTJQSFE?oc=5",
       "published_ts": 1796653197,
-      "published_label": "2026.12.07"
-    },
-    {
-      "id": "4ccb06ff0b7ac0f5",
-      "category": "일반곤충",
-      "title": "충북농기원, 국내 첫 장수풍뎅이 품종 '붉은장수' 등록…진한 적색·미니 체형",
-      "source": "국제뉴스",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5tMHFScHpqLTFTWm1zZUp0SGo4WjRtMDVVdjlCM0prS05mUXdSMnp0cXZUczIzZ1RrSmd0VUo4a1ZzWi04WlJ3ZGhmZlNkTHdJR0dNWEtDR3NwRkJoQnZjdTE3clBucFRaWlhCbk93?oc=5",
-      "published_ts": 1796630400,
       "published_label": "2026.12.07"
     },
     {
@@ -759,11 +759,11 @@
       "published_label": "2026.11.09"
     },
     {
-      "id": "3bd8b22fa339ee12",
+      "id": "3d8bceeb4d234605",
       "category": "곤충산업·정책",
-      "title": "생선 사료 원료로 뜬 ‘동애등에’…판매액 65.3% 뛰었다",
-      "source": "뉴스후플러스",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBDZTMyd3Mzbkdpb0h1VHR5S0EwakpPVU9nTUF3djFTOGFxcG5qMWRydWVDanVwTVd4cnFRX2oxWHl2WFJ3WFVSSzRNRUVzLUY1amtTNDBqUzl3WXZ2SExxdENxX3NMVTNxOUZTNmRR?oc=5",
+      "title": "국내 곤충산업 2020년 414억원→2025년 591억원 규모로 성장...사료용 곤충산업 65.3% 증가",
+      "source": "도농라이프타임즈",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0yTE01RUNrNXdISEwzM1dfZ1JBUzJXNXV0TmQxQXk1UmVvSDVtbHVhcnRVTUNiemRQbHJRSk1KYjBzbTNfWTVMcm9tSVhacnZORjl2My1kMHRzQ2NLOGkteGluU1ZnRVg0TGJNaQ?oc=5",
       "published_ts": 1794211200,
       "published_label": "2026.11.09"
     },
@@ -1274,6 +1274,16 @@
       "species": "풀무치"
     },
     {
+      "id": "dd0738eb18bb6e00",
+      "category": "식용곤충",
+      "title": "풀무치, 국내 10번째 식용곤충 식품원료 등재…곤충산업 활성화 기대",
+      "source": "medicalworldnews.co.kr",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9qRWVuc3hiTFlHcFNsT19lS1Y1ck5qbzBKNmdHM2I4ZkNrQ1l1dHVOWk4wbVB6MEN0TEhoTXdyYVpoU2xfSV9FTmFLM2ZlcGgwQ0F1OEg5MkJidTRLcWNWUGxMOVM0Q1E?oc=5",
+      "published_ts": 1780470000,
+      "published_label": "2026.06.03",
+      "species": "풀무치"
+    },
+    {
       "id": "405fb90dee887eed",
       "category": "식용곤충",
       "title": "풀무치, 10번째 식용곤충 등재 \"단백질 불포화지방산 풍부\"",
@@ -1299,16 +1309,6 @@
       "title": "‘풀무치 초콜릿’ 나오나…메뚜기·귀뚜라미 이어 ‘식품원료’로 인정",
       "source": "한겨레",
       "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBzTUlOeXRvdWxpU3BPMVVnbXRoSHllOVA0ZElWX3h0WTRoZjEzSmRFSzJaSG1ZNElabENRbnp0NVM3Y1VDd3JYd25Ub3FSd001TGx3OEFQekR6OWxweUlYRmZsbGdxZw?oc=5",
-      "published_ts": 1780383600,
-      "published_label": "2026.06.02",
-      "species": "풀무치"
-    },
-    {
-      "id": "c8801b5f6f389e8a",
-      "category": "식용곤충",
-      "title": "‘풀무치’ 국내 10번째 식용곤충 등재",
-      "source": "세계일보",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9hQmxrNGNsdEh3VUkya1Y4MWJUU2V0cFh0QjFfTHNCLTRLTElfTjlOeV9uZVF1WjB6OTZOajNMUWdza2x4WkxHNmdJWGJiNzFXaFJKem1TbXbSAVRBVV95cUxNUzM1SVdtdVhZVHBVYUQ1OFVNcExHSGxjRno0T0g1dXFNb21tcWZkU2prd1pKOHhuSVhMbW9FV3BMX1B3R0NueFFUN2hhM1VLd0ZFbFI?oc=5",
       "published_ts": 1780383600,
       "published_label": "2026.06.02",
       "species": "풀무치"
