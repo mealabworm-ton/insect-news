@@ -3,12 +3,13 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <title>식용곤충 뉴스룸 · 곤충 뉴스와 행사 캘린더</title>
+  <title>왕꿈틀-큰 꿈의 틀을 가진 감각과학자 밀웜이 · 곤충 뉴스와 행사 캘린더</title>
   <meta name="description" content="식약처가 인정한 식용곤충 10종(메뚜기·백강잠·누에번데기·갈색거저리·쌍별귀뚜라미·흰점박이꽃무지·장수풍뎅이유충·아메리카왕거저리·수벌번데기·풀무치)과 일반곤충, 곤충산업·정책, 해외 푸드테크 소식을 구글 뉴스에서 모아 2시간마다 업데이트하고, 국내 곤충 전시·행사 일정을 달력으로 보여주는 공개 페이지입니다." />
   <meta name="theme-color" content="#f6f7f4" media="(prefers-color-scheme: light)" />
   <meta name="theme-color" content="#121611" media="(prefers-color-scheme: dark)" />
   <meta property="og:type" content="website" />
-  <meta property="og:title" content="식용곤충 뉴스룸" />
+  <meta property="og:title" content="왕꿈틀-큰 꿈의 틀을 가진 감각과학자 밀웜이" />
+  <meta property="og:site_name" content="왕꿈틀-큰 꿈의 틀을 가진 감각과학자 밀웜이" />
   <meta property="og:description" content="식약처 인정 식용곤충 10종 · 일반곤충 · 곤충산업 · 해외 소식과 곤충 행사 캘린더" />
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🐛</text></svg>" />
   <style>
@@ -110,17 +111,31 @@
 
     .top-row { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; }
 
+    .brand { min-width: 0; }
+
     .brand h1 {
       margin: 0;
-      font-size: clamp(21px, 3.2vw, 27px);
+      font-size: clamp(18px, 3.6vw, 26px);
       font-weight: 800;
       letter-spacing: -0.03em;
-      display: flex; align-items: center; gap: 8px;
+      line-height: 1.22;
+      word-break: keep-all;
+      overflow-wrap: anywhere;
+      display: flex; align-items: flex-start; gap: 0.28em;
     }
+
+    .brand h1 .bug { flex: 0 0 auto; }
 
     .brand p { margin: 5px 0 0; font-size: 13px; color: var(--text-muted); }
 
     .top-actions { display: flex; align-items: center; gap: 8px; flex-shrink: 0; }
+
+    /* 좁은 화면에서는 긴 제목이 잘리지 않도록 버튼을 윗줄로 올리고 제목에 폭을 준다 */
+    @media (max-width: 560px) {
+      .top-row { flex-direction: column-reverse; align-items: stretch; gap: 6px; }
+      .top-actions { justify-content: flex-end; }
+      .brand h1 { font-size: 18px; }
+    }
 
     .icon-btn, .refresh-btn {
       appearance: none;
@@ -1239,7 +1254,7 @@
     <header>
       <div class="top-row">
         <div class="brand">
-          <h1>🐛 식용곤충 뉴스룸</h1>
+          <h1><span class="bug" aria-hidden="true">🐛</span><span>왕꿈틀-큰 꿈의 틀을 가진 감각과학자 밀웜이</span></h1>
           <p>식약처 인정 식용곤충 10종 · 일반곤충 · 곤충산업 · 해외 소식과 곤충 행사 일정</p>
         </div>
         <div class="top-actions">
