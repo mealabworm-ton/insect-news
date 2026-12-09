@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026.12.10 06:06",
+  "updated_at": "2026.12.10 08:07",
   "articles": [
     {
       "id": "837767bd318de1dc",
@@ -20,15 +20,6 @@
       "published_label": "2026.12.10"
     },
     {
-      "id": "47ed861c7d15cafe",
-      "category": "일반곤충",
-      "title": "국내 첫 장수풍뎅이 신품종 ‘붉은장수’ 개발",
-      "source": "충청타임즈",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1iQTBveUxqMUxlR3lDa04wMDJaeU5jTzVBRU9WbFlUTk5wNUhyV1pMY0NJNWpTNDdaMUZCVGk4aE4tLTRZcEdQazNpUjd4NFkyWVRjWEFmSGVZbkxORjJ3TExmeEJBNnRY?oc=5",
-      "published_ts": 1796812020,
-      "published_label": "2026.12.09"
-    },
-    {
       "id": "7d4423149633df4a",
       "category": "일반곤충",
       "title": "충북농기원, 국내 최초 장수풍뎅이 신품종 '붉은장수' 등록",
@@ -38,12 +29,12 @@
       "published_label": "2026.12.09"
     },
     {
-      "id": "4eff5f0e0ad38a61",
+      "id": "3732bc8620adc06e",
       "category": "식용곤충",
       "title": "전북, 식용곤충 안전관리 인증 성과 잇따라... 전국 5건 중 2건 배출",
-      "source": "호남제일신문",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB1MVY0cEVjZjFFVzc3ZlowX2RWMjVPTFVHY0hTM2R3c2hzR0RqVUY3WlpsMERTa1pQQ3lQR2wzS1pYejZFT250YTl1RnN0NmdUbEc3U20wWUQtRGp5b0hrLU1OX1NZS0lqd1Nz?oc=5",
-      "published_ts": 1796802825,
+      "source": "익산시민뉴스",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5xTm5CM2tGcXIwMlFtVl9zaDB6Nmw3enp3bmpaVF9PMk5YOS14QzdrRUhpSklhbUxtSFRpblNIa2dsRV9PSzRfd1RfVWlxelByVHZWVnY5QVFlb3FyeEVxanYwcVhBVGRvcENz?oc=5",
+      "published_ts": 1796803572,
       "published_label": "2026.12.09",
       "species": ""
     },
@@ -116,7 +107,7 @@
       "category": "일반곤충",
       "title": "충북농기원, 국내 첫 애완 장수풍뎅이 신품종 ‘붉은장수’ 개발",
       "source": "경향신문",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE41czc5M2wydVptcFRtQ2dhRDJVbVZyZVk0RUtMd2tpSnRhcHYyWHdVa2pzNGlsYUkwYV9ERW45UVA2WXdsZnNXRTV3dGliUUo5NEJJTDZSTE5rOWMybGVR?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5hWDNBbVAzS1lTbl9WU05jZnFHSmx6eHI1OXNwcmEtdTNpN2ZlTlhIenpBaWM0eGpCREI1bHdYdkdDWm56M0U3OEY5VFJfTTFERXZOOTExS3p4dw?oc=5",
       "published_ts": 1796781600,
       "published_label": "2026.12.09"
     },
@@ -154,6 +145,15 @@
       "source": "공뉴스",
       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1DSjZiSDVKQWVhUVg2SmZyWURRTFk2OC0yeFZOVWhaZFhnR3hjejZ6T0VVYi0xd0Q5NHltZVhyV1VjcXJWRGZ4NkxxMzRaLW9ETmtQS3RMQ3ZJdmZlZmE4OG5sX2FiUDA2My1zTA?oc=5",
       "published_ts": 1796771557,
+      "published_label": "2026.12.09"
+    },
+    {
+      "id": "9dfc98620118e641",
+      "category": "일반곤충",
+      "title": "충북농기원, 국내 최초 장수풍뎅이 신품종 ‘붉은장수’ 등록",
+      "source": "미디어타임즈",
+      "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE00OUMtNlFPYS1PYkhjdzhZa016T0s2QVpnczdEV0M5djk1SlloUDFqb082WnM5YUlRS2NUN2hNdEJHeWl4?oc=5",
+      "published_ts": 1796771400,
       "published_label": "2026.12.09"
     },
     {
@@ -1034,15 +1034,6 @@
       "published_label": "2026.10.01"
     },
     {
-      "id": "a3b0d1c922247362",
-      "category": "해외 동향",
-      "title": "Insect protein",
-      "source": "BusinessWorld",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBNamlqcGtud09yeHU0RVFxSWlfME9jbHowY0tQQ2VPVTdZQ29BQ3B6aVQ2cURlTGZxaEV3RFNKMGtpUWlLdzYybWoyazg5dWVNSlZKOUVfWGpYMVU3MzlJOGh4bWhnVTFOQXh3enJBVUtpcUlH?oc=5",
-      "published_ts": 1790838000,
-      "published_label": "2026.10.01"
-    },
-    {
       "id": "9b6d34d3ea6a253f",
       "category": "해외 동향",
       "title": "SAFRIC 2026: Insectafriq to host the first African Edible Insects Fair in Abidjan on 4–5 December",
@@ -1192,6 +1183,15 @@
       "published_ts": 1788764400,
       "published_label": "2026.09.07",
       "species": ""
+    },
+    {
+      "id": "ebd1800405375786",
+      "category": "해외 동향",
+      "title": "Study Shows Food Allergens Can Carry Over From Insect Feed to Edible Insects",
+      "source": "Food Safety Magazine",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUW9KUXk0NHVyYkphU2hCUlFjYnhkRnczbkVtb2tocHpXRVlaLUNOUWJ3dkxaX1Q2bnc3VVZQMlNtOEUyUmJrYjl0RDRGaEdDWkhqM1paTTBQX3oxYkRUTWlJY1B6VkhNU3FPQzk1aFlBTGVaeHhvMnNOTy02LTZDX3dSR0I3QjRwUmRYNURuSGNFSkNMa2MxeWZBcHFJdWowZWhwS3JQS3hLYm9UV0h6ODd2TkowYm14UHZV?oc=5",
+      "published_ts": 1788418800,
+      "published_label": "2026.09.03"
     },
     {
       "id": "16eac9241d017808",
