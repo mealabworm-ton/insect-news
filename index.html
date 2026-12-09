@@ -2531,7 +2531,7 @@
 
     function viewFromHash(hash) {
       const key = String(hash || "").replace("#", "");
-      return VIEW_HASH["#" + key] ? key : "news";
+      return Object.prototype.hasOwnProperty.call(VIEW_HASH, key) ? key : "news";
     }
 
     function setView(next, updateHash) {
