@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026.12.11 03:19",
+  "updated_at": "2026.12.11 03:25",
   "articles": [
     {
       "id": "000897b733c6f58e",
@@ -345,15 +345,6 @@
       "published_label": "2026.12.07"
     },
     {
-      "id": "626e5b81c3561f36",
-      "category": "대체식품",
-      "title": "뇌를 깨우는 디지털 리터러시-3화",
-      "source": "브런치",
-      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE8xbGJ6aUhpUE5UanN5cUJYQkJzNUlfc0xvcWVZMkRQa3o3R2lNQnpxVlp3bHJLSjFMcnZkRGxtNVVBN1VlckFSdnR2dFM?oc=5",
-      "published_ts": 1796652063,
-      "published_label": "2026.12.07"
-    },
-    {
       "id": "14a6475ce1bd5401",
       "category": "대체식품",
       "title": "식물성 대체식품 개발 연구센터 준공…식품진흥원, 국가식품클러스터 내 조성",
@@ -397,24 +388,6 @@
       "source": "바이오북미디어",
       "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1KN2o0a0E1MnVtdWk2eUxXZklZZGdMdGJjRHBMeG1Pa29ZN19EdUlCWkNaTzFpUng3NDI4R095NFdBYzkwZ3JGRXotbEt2Z1pVUlNheHNB?oc=5",
       "published_ts": 1796609400,
-      "published_label": "2026.12.07"
-    },
-    {
-      "id": "f3a60bd284a49e35",
-      "category": "대체식품",
-      "title": "중원대, 체육교육학회 학술대회서 체육교육 방향·발전 논의",
-      "source": "중도일보",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE16LUxsOENUM2pOa2xtT3psemZlblJKcExBZ0N2YnJDdFRmQkR1czJZRk92d2YtZ2ItTUVjNklGczNRNnRMTFBvdUlDOTQzZkQ1U0I2OTU5cU8wRXEzVFZMR0FTUmc?oc=5",
-      "published_ts": 1796606974,
-      "published_label": "2026.12.07"
-    },
-    {
-      "id": "54478e5cb87f7743",
-      "category": "대체식품",
-      "title": "LG전자, CES 2027 앞서 ‘더 프리뷰’ 개최",
-      "source": "부산일보",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA0eWt6bVdHOWdKa1RtZW5NN0otNmtNaC1fY0pmZGJoSDRySmFMYU1XMUNNSElRalI0TVQzZVFmR0xmaDNkUjNteUJ4UVZKMDJfZ2dSQm1VQ2xLTGZ5aE0yMTdjZzlZSTdmR0ZELTJxSXRGMVZM?oc=5",
-      "published_ts": 1796605200,
       "published_label": "2026.12.07"
     },
     {
@@ -500,6 +473,33 @@
       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA4U3RFMUQ5SGRIYk5hVG05NlVKTDhnZ3RVMWZTSkh2d1FfNUcwRU5zdTlIRXFWd1RVMzVleG0wdEJWcWthWjBGV3hSRVpHWFFkenY5MXo5YnB1Umd4MWt3VVYtREFiNjl4a0kxRA?oc=5",
       "published_ts": 1796433873,
       "published_label": "2026.12.05"
+    },
+    {
+      "id": "f2eae547243c4c00",
+      "category": "대체식품",
+      "title": "인공 소·돼지고기 상용화 성큼…산업부, 배양육 사업 성과 공개",
+      "source": "브릿지경제",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1QdUlpNkM3Q2t4aGJVamFVcUhMaWMwQmFTU3ZfOFVENzVpQ2JhNm9VWXE0R0lkMmZlUmFqYlFvWkVkck9FZ3VUR1o5aUdubWg0ZTJ3NXNTbW5fdw?oc=5",
+      "published_ts": 1796377920,
+      "published_label": "2026.12.04"
+    },
+    {
+      "id": "a412bd50937e9cda",
+      "category": "대체식품",
+      "title": "산업부, 배양육 7년 연구성과 공개…후속 실증·사업화 추진",
+      "source": "푸드투데이",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9zUnpvNFBxNURrNEhhQVY0Ql9rSDEyTk9OYnlNM1dmVGUwV1kwY2VySWZpYVdkMlVxMW12OEFXeVg4LVR4ZF9TRFo2aExYSFkwOEV5OGQxdGgzMXZuNG9wa2ZZQzh5Zw?oc=5",
+      "published_ts": 1796373815,
+      "published_label": "2026.12.04"
+    },
+    {
+      "id": "b903efd7ec20941c",
+      "category": "대체식품",
+      "title": "배양육, 연구실 넘어 시장으로…7년 연구 끝내고 상용화 승부수",
+      "source": "식약일보",
+      "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9kaUZiQXRhMmpQU3RCZm11ZDdoOFhqUmoxNWhHSGpmMV9wb0l2TFpiUTREbXJma09McUpz?oc=5",
+      "published_ts": 1796363640,
+      "published_label": "2026.12.04"
     },
     {
       "id": "73e8efa0021ad459",

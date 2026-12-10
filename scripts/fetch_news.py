@@ -158,6 +158,16 @@ def detect_species(title):
     return ""
 
 
+# 구글 뉴스는 본문에만 키워드가 있어도 결과를 준다('푸드테크'→가전 기사처럼).
+# 대체식품 피드는 제목에 대체식품·단백질 계열 단어가 있는 기사만 남긴다.
+ALTFOOD_TITLE_HINTS = (
+    "대체식품", "대체육", "대체해산물", "대체단백질", "대체 단백질", "대체당",
+    "식물성", "식물기반", "플랜트", "배양육", "배양", "세포배양",
+    "미생물", "균사체", "마이크로알지", "미세조류", "푸드테크", "비건",
+    "두부", "템페", "콩고기", "단백질", "비지", "발효", "대체식",
+)
+
+
 def fetch_feed(feed):
     articles = []
     raw = None
@@ -186,6 +196,8 @@ def fetch_feed(feed):
             continue
 
         title, source = split_title_source(raw_title)
+        if feed["category"] == "대체식품" and not any(k in title for k in ALTFOOD_TITLE_HINTS):
+            continue
         if not source:
             src_el = it.find("source")
             if src_el is not None and src_el.text:
