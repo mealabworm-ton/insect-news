@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026.12.10 12:07",
+  "updated_at": "2026.12.10 14:09",
   "articles": [
     {
       "id": "0be37047cd6def8d",
@@ -35,7 +35,7 @@
       "category": "일반곤충",
       "title": "붉은 옷 입은 장수풍뎅이… 국내 첫 신품종 탄생",
       "source": "동아일보",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1RX2swZmRkOUppQ2VaQkVuZ3ZodHo1ckY3cjlSQnktQ19xWlFKTThSTmNURGN3d2tNUFpudmpja1FXSE9wdVFPQ2hzaDJQNVB3RUNDdnU4b2NwMDZER3dJQl93Q2dGQdIBZkFVX3lxTE1RX2swZmRkOUppQ2VaQkVuZ3ZodHo1ckY3cjlSQnktQ19xWlFKTThSTmNURGN3d2tNUFpudmpja1FXSE9wdVFPQ2hzaDJQNVB3RUNDdnU4b2NwMDZER3dJQl93Q2dGQQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1RQlNsVzdCVEQ0Z3RnVldZZHhnbl9RU3hYUVZkSGRQSTRlOVoyTU11eE9rX2hUWkxOUGFGTDNlN0xVVkd4dmtETDhXRmhJRnppYkp2T1hyQnRrZ1J4U0Y4ckZQby1oMHlFNk5ERGJZeFhseXpBRUHSAWZBVV95cUxNUV9rMGZkZDlKaUNlWkJFbmd2aHR6NXJGN3I5UkJ5LUNfcVpRSk04Uk5jVERjd3drTVBabnZqY2tRV0hPcHVRT0Noc2gyUDVQd0VDQ3Z1OG9jcDA2REd3SUJfd0NnRkE?oc=5",
       "published_ts": 1796844600,
       "published_label": "2026.12.10"
     },
@@ -90,7 +90,7 @@
       "category": "일반곤충",
       "title": "충북농업기술원, 붉은색 장수풍뎅이 국내 첫 개발",
       "source": "아이뉴스24",
-      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1PbG5fZmxGaGlCSkZXUnJON1drSGd4SFVYTzV1Y1JtZVVucVpDeTVEeUNaVkJqRUdEalBMNnUtc0NfR3hXeWtBVmhBZnI?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE96N1BJTldJQ3haMFd6cThjQzh3SFdFbl9aVDQ4OXlha0QxaVBiYV8tNm5NcV8xQ0xJSkhsNmUyZDN4UDM1OHJxbVNBTQ?oc=5",
       "published_ts": 1796798285,
       "published_label": "2026.12.09"
     },
@@ -202,6 +202,15 @@
       "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9rWEFPME1HeXJDdnM1b1pqaklOUm81M3FKOHRyYXp2Wnl4LUp2NGc5dmpRUG13Y0pBdTlSdW8ydXhfcGRkWTdYeDhnWW5wcmxL?oc=5",
       "published_ts": 1796767095,
       "published_label": "2026.12.09"
+    },
+    {
+      "id": "f5feb82bb371f0f8",
+      "category": "일반곤충",
+      "title": "곤충용 젤리, 장수풍뎅이 사슴벌레용, 16g, 10개입, 1개",
+      "source": "toss.im",
+      "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE5vOUtSZ1M2RlIwSnZ3UnFfVlg3UVdGSk5HMkxUeER0SjRCT2tYWFpyclR6NlhtSmNlZW5IQjFpb3M?oc=5",
+      "published_ts": 1796731256,
+      "published_label": "2026.12.08"
     },
     {
       "id": "e451f66a8b78eca7",
@@ -814,6 +823,16 @@
       "published_label": "2026.11.09"
     },
     {
+      "id": "192896a30c512b55",
+      "category": "식용곤충",
+      "title": "“근력 유지 돕는 고소애부터 사료용 곤충까지”…미래 자원으로 떠오른 곤충",
+      "source": "경기일보",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBjWDVucEw0WkQ0TTRzb2hiUlRLVV9wR3ljR3ZiYm9GQ2c4YmctNU0zTEVJbk11NUNnN1hyNjR2WHo3am42NENzUzJfTllFVFdKN1NXcFZpTGZBS0U?oc=5",
+      "published_ts": 1794211200,
+      "published_label": "2026.11.09",
+      "species": "갈색거저리"
+    },
+    {
       "id": "d2fa8c2fba80ca28",
       "category": "식용곤충",
       "title": "미래 식량난 대안인 식용곤충부터 신기한 반려곤충까지, 가족이 함께하는 생생한 생태교육 현장",
@@ -832,15 +851,6 @@
       "published_ts": 1793692800,
       "published_label": "2026.11.03",
       "species": "갈색거저리"
-    },
-    {
-      "id": "5ff792572d74a55c",
-      "category": "일반곤충",
-      "title": "비단벌레·바구미 등 희귀곤충 다 모였다",
-      "source": "동양일보",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1MZV9FNm94UWRPYndKZGNsaW5tTzVVXzBtX2FxZU9uSDl6d1pfWGY2WWN6ZXBMSjJybDZWSnFRT2VBSkd3eEpxYUtHcHEwZ2JQOHpNM1Ztdi01N09DVVgxZVR6NGtOVmZTNkJF?oc=5",
-      "published_ts": 1793606400,
-      "published_label": "2026.11.02"
     },
     {
       "id": "e1246da235f7c3e6",
@@ -994,16 +1004,6 @@
       "published_label": "2026.10.23"
     },
     {
-      "id": "a3d1f96ee59649d0",
-      "category": "식용곤충",
-      "title": "해썹인증원, 식용곤충 안전관리 인증 성과로 ESG 혁신정책 우수상",
-      "source": "푸드투데이",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1uSHhaTzB0aW5XZ3k1WkNSMjJDQkxoQ0paUl93U0dBZ25BM3dlUVg3N2ZhbWRNdFNqUDRFd2VnRldqMHV0a0lRM3htQzhCUXQ2bEZ3bFpyLVZEUzlianRwdE1fdTRNdw?oc=5",
-      "published_ts": 1792134000,
-      "published_label": "2026.10.16",
-      "species": ""
-    },
-    {
       "id": "6b7f2b2a47e2ef25",
       "category": "식용곤충",
       "title": "남원 흥부제 ‘흥부 백세 근력 측정소’, 식용 곤충 편견의 틀을 깨다",
@@ -1032,16 +1032,6 @@
       "published_ts": 1791270000,
       "published_label": "2026.10.06",
       "species": ""
-    },
-    {
-      "id": "4edbf4b80027c607",
-      "category": "식용곤충",
-      "title": "감으로 키우던 ‘밀웜’, AI가 원스톱으로…곤충도 스마트팩토리 시대",
-      "source": "조선일보",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOQW1qZU5oZ2RrOGpxY3M0Wm9fSDRzMWplUDFpV0ZuY2xWdWVLdVhkR0hsczU5bGlwQlNvdVgzcDJhV2VCTzRYSDJ6aFN6TGg5QjQwT1VUR2lYTEpPdE9zcU5YOEtPWEVWS0l3endpT0Fnb0F4Ul9FLTc2M3E4WVFuMGF6NA?oc=5",
-      "published_ts": 1791270000,
-      "published_label": "2026.10.06",
-      "species": "갈색거저리"
     },
     {
       "id": "f51b7ee4debb3b0f",
@@ -1173,6 +1163,16 @@
       "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE4wVHhBZTJNSkQxU2hOMS1xUHhsODVnU3pGX2czNGZRUV9qZExhd3FPN3RTRFpsNmN1ZjBJOHNMSlB1bkNKOUk3eGNQc3JUQlpBdHNqYlFoUWRxeFJMYndCVktlaXhYeHJmS2ZEOUk0YUszNnlfaW85NXNn?oc=5",
       "published_ts": 1789023600,
       "published_label": "2026.09.10"
+    },
+    {
+      "id": "b733817dfc0befab",
+      "category": "식용곤충",
+      "title": "“식용곤충 연간 1000ｔ생산”…국내 1호 곤충산업 거점단지 춘천에 들어서",
+      "source": "농민신문",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE93RTRSc0psd0FNakxYMGNBZVA4TmExUmxyVG5kYjJrVFRSc3JwN3pySjBRb1l0c0lmU2tDTmYxM3pMbi1wQm9EUldEaDdiSDJfVmxKelliQmNoQQ?oc=5",
+      "published_ts": 1788937200,
+      "published_label": "2026.09.09",
+      "species": ""
     },
     {
       "id": "0fa6cec87b24532e",
