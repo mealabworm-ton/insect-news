@@ -1383,6 +1383,7 @@
         <button class="tab-btn" data-event-cat="곤충" type="button">곤충</button>
         <button class="tab-btn" data-event-cat="대체식품" type="button">대체식품</button>
         <button class="tab-btn" data-event-cat="푸드테크" type="button">푸드테크</button>
+        <button class="tab-btn" data-event-cat="컨퍼런스" type="button">컨퍼런스</button>
       </div>
 
       <div class="section-head">
@@ -2522,6 +2523,7 @@
       const c = eventCatOf(ev);
       if (c === "대체식품") return "alt";
       if (c === "푸드테크") return "industry";
+      if (c === "컨퍼런스") return "global";
       return "edible";
     }
 
@@ -2704,7 +2706,7 @@
       box.hidden = false;
       const items = watchlist.map(w => `
         <li>
-          <strong>${escapeHtml(w.title)}</strong> <span class="badge alt">${escapeHtml(w.category || "컨퍼런스")}</span> — <span class="expect">${escapeHtml(w.expected)}</span><br>
+          <strong>${escapeHtml(w.title)}</strong> <span class="badge ${eventBadgeClass({ category: w.category || "컨퍼런스" })}">${escapeHtml(w.category || "컨퍼런스")}</span> — <span class="expect">${escapeHtml(w.expected)}</span><br>
           ${escapeHtml(w.note)} <a href="${w.link}" target="_blank" rel="noopener noreferrer">공식 안내</a>
         </li>`).join("");
       box.innerHTML = `
