@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """식용곤충 뉴스룸 - 뉴스 수집 스크립트 (표준 라이브러리만 사용).
 
-구글 뉴스 RSS 8개 피드(식용곤충 4 + 일반곤충 2 + 곤충산업·정책 1 + 해외 동향 1)에서
+구글 뉴스 RSS 11개 피드(식용곤충 4 + 일반곤충 2 + 곤충산업·정책 1 + 해외 동향 1 + 대체식품 3)에서
 기사를 모아 중복을 제거하고, 식약처 인정 식용곤충 10종이 골고루 남도록 추려서
 data/news.json 에 {updated_at, articles} 형태로 저장합니다.
 """
@@ -10,7 +10,9 @@ import email.utils
 import hashlib
 import json
 import os
+import re
 import sys
+import time
 import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
@@ -20,13 +22,15 @@ KST = timezone(timedelta(hours=9))
 UA = "Mozilla/5.0 (compatible; InsectNewsBot/1.0; +https://github.com/mealabworm-ton/insect-news)"
 TIMEOUT = 15
 PER_FEED_LIMIT = 60
-TOTAL_LIMIT = 160
+# 대체식품 피드가 늘어난 만큼 전체 상한도 올린다(식용곤충 10종 확보 자리는 그대로).
+TOTAL_LIMIT = 190
 # 카테고리별 상한. 식용곤충은 10종 소식을 담느라 피드가 4개라 자리를 더 준다.
 CATEGORY_LIMITS = {
     "식용곤충": 72,
     "일반곤충": 28,
     "곤충산업·정책": 28,
     "해외 동향": 24,
+    "대체식품": 38,
 }
 DEFAULT_CATEGORY_LIMIT = 28
 # 식용곤충 한 종이 목록을 독점하지 않도록 종별로 이만큼씩 먼저 확보한다.
@@ -64,6 +68,14 @@ EDIBLE_QUERIES = [
     '"풀무치" (식용 OR 식품)',
 ]
 
+# 대체식품(식물성 참치·달걀·대체육·배양육·미생물 단백질)은 키워드가 넓어 한 피드에 몰면
+# 특정 주제가 결과를 독점한다. 제품 유형·기술 유형별로 나눠 세 피드에서 받는다.
+ALTFOOD_QUERIES = [
+    '"식물성 참치" OR "식물성 달걀" OR "식물성 계란" OR "대체식품"',
+    '"대체육" OR "대체해산물" OR "식물성 단백질"',
+    '"배양육" OR "대체단백질" OR "마이크로알지" OR "균사체"',
+]
+
 BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT_PATH = os.path.join(BASE_DIR, "data", "news.json")
 
@@ -98,6 +110,12 @@ FEEDS = [
         + urllib.parse.quote('"edible insects" OR "insect protein" OR "mealworm" food')
         + "&hl=en-US&gl=US&ceid=US:en",
     },
+] + [
+    {
+        "category": "대체식품",
+        "url": "https://news.google.com/rss/search?q=" + urllib.parse.quote(q) + "&hl=ko&gl=KR&ceid=KR:ko",
+    }
+    for q in ALTFOOD_QUERIES
 ]
 
 
@@ -142,13 +160,24 @@ def detect_species(title):
 
 def fetch_feed(feed):
     articles = []
+    raw = None
+    last_exc = None
+    for attempt in range(2):
+        try:
+            raw = http_get(feed["url"])
+            break
+        except Exception as exc:
+            last_exc = exc
+            # 구글 뉴스가 429(Too Many Requests)를 돌려주면 잠시 쉬었다 한 번 더 시도한다.
+            time.sleep(3)
+    if raw is None:
+        print(f"[warn] {feed['category']} 피드 수집 실패: {last_exc}", file=sys.stderr)
+        return articles
     try:
-        raw = http_get(feed["url"])
         root = ET.fromstring(raw)
     except Exception as exc:
-        print(f"[warn] {feed['category']} 피드 수집 실패: {exc}", file=sys.stderr)
+        print(f"[warn] {feed['category']} 피드 해석 실패: {exc}", file=sys.stderr)
         return articles
-
     items = root.findall("./channel/item")
     for it in items[:PER_FEED_LIMIT]:
         raw_title = it.findtext("title") or ""
@@ -191,6 +220,8 @@ def build_payload():
             # 중복이면 '식용곤충' 카테고리를 우선한다.
             if existing is None or (existing["category"] != "식용곤충" and art["category"] == "식용곤충"):
                 merged[art["id"]] = art
+        # 구글 뉴스는 짧은 시간에 여러 번 부르면 429를 돌려준다. 피드 사이에 쉬어 간다.
+        time.sleep(1.0)
 
     ordered = sorted(merged.values(), key=lambda a: (a["published_ts"], a["id"]), reverse=True)
     picked, picked_ids, per_cat, per_species = [], set(), {}, {}
@@ -238,20 +269,50 @@ def build_payload():
                 break
             take(art)
 
-    # 2) 카테고리 상한까지 최신순으로 채운다.
+    # 2) 카테고리 상한까지 최신순으로 채운다. 같은 사건을 다룬 비슷한 제목의 기사가
+    #    여러 매체에서 쏟아지면 목록이 한 사건으로 도배되므로, 이미 담은 기사와
+    #    제목 단어가 크게 겹치는 기사는 건너뛴다.
+    token_cache = {}
+
+    def tokens(art):
+        if art["id"] not in token_cache:
+            cleaned = re.sub(r"[^0-9A-Za-z가-힣]+", " ", art["title"])
+            token_cache[art["id"]] = {t for t in cleaned.split() if len(t) >= 2}
+        return token_cache[art["id"]]
+
+    def too_similar(art):
+        t = tokens(art)
+        if len(t) < 3:
+            return False
+        for p in picked:
+            if p["category"] != art["category"]:
+                continue
+            pt = tokens(p)
+            if len(pt) < 3:
+                continue
+            if len(t & pt) / min(len(t), len(pt)) >= 0.6:
+                return True
+        return False
+
     for art in ordered:
         if len(picked) >= TOTAL_LIMIT:
             break
         if art["id"] in picked_ids or not room(art):
             continue
+        if too_similar(art):
+            continue
         take(art)
 
-    # 3) 남는 자리는 최신순으로 마저 채운다.
+    # 3) 남는 자리는 최신순으로 마저 채운다. 카테고리 상한은 여기서도 지킨다
+    #    (피드 하나가 통째로 실패해도 한 카테고리가 목록을 독점하지 않게).
     for art in ordered:
         if len(picked) >= TOTAL_LIMIT:
             break
-        if art["id"] not in picked_ids:
-            take(art)
+        if art["id"] in picked_ids or not room(art, allow_old=True):
+            continue
+        if too_similar(art):
+            continue
+        take(art)
 
     articles = sorted(picked, key=lambda a: (a["published_ts"], a["id"]), reverse=True)
     return {
