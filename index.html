@@ -3,6 +3,16 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+
+  <!-- Google 애널리틱스(GA4) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-9T7WYEEXW4"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-9T7WYEEXW4');
+  </script>
+
   <title>왕꿈틀-큰 꿈의 틀을 가진 감각과학자 밀웜이 · 곤충 뉴스와 행사 캘린더</title>
   <meta name="description" content="식약처가 인정한 식용곤충 10종(메뚜기·백강잠·누에번데기·갈색거저리·쌍별귀뚜라미·흰점박이꽃무지·장수풍뎅이유충·아메리카왕거저리·수벌번데기·풀무치)과 일반곤충, 곤충산업·정책, 해외 푸드테크 소식을 구글 뉴스에서 모아 2시간마다 업데이트하고, 국내 곤충 전시·행사 일정을 달력으로 보여주는 공개 페이지입니다." />
   <meta name="theme-color" content="#f6f7f4" media="(prefers-color-scheme: light)" />
@@ -2545,6 +2555,19 @@
 
     /* ---------- 보기 전환 ---------- */
     const VIEW_HASH = { news: "#news", events: "#events", why: "#why", sensory: "#sensory" };
+    const VIEW_TITLE = { news: "뉴스", events: "곤충 행사 캘린더", why: "왜 곤충일까", sensory: "감각·소비자과학" };
+    // 처음 화면은 gtag('config')가 이미 page_view를 보내므로, 사용자가 탭을 바꿀 때만 따로 보낸다.
+    let tabTrackingReady = false;
+
+    function trackTabView(next) {
+      if (typeof window.gtag !== "function") return;
+      const hash = VIEW_HASH[next] || "#news";
+      gtag("event", "page_view", {
+        page_path: location.pathname + hash,
+        page_location: location.origin + location.pathname + hash,
+        page_title: `${VIEW_TITLE[next] || "뉴스"} · ${document.title}`
+      });
+    }
 
     function viewFromHash(hash) {
       const key = String(hash || "").replace("#", "");
@@ -2552,6 +2575,7 @@
     }
 
     function setView(next, updateHash) {
+      const changed = next !== view;
       view = next;
       document.querySelectorAll(".view-tab").forEach(b => {
         const on = b.dataset.view === next;
@@ -2569,6 +2593,7 @@
         history.replaceState(null, "", VIEW_HASH[next] || "#news");
       }
       if (next === "events" && !events.length && !eventsError) loadEvents();
+      if (changed && tabTrackingReady) trackTabView(next);
     }
 
     function selectCategory(cat) {
@@ -2716,6 +2741,7 @@
     loadNews();
     loadEvents();
     setView(viewFromHash(location.hash), false);
+    tabTrackingReady = true;
   </script>
 </body>
 </html>
