@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026.12.11 23:26",
+  "updated_at": "2026.12.12 01:23",
   "articles": [
     {
       "id": "93f9a99a93781299",
@@ -363,6 +363,15 @@
       "published_label": "2026.12.09"
     },
     {
+      "id": "7df26733f037a4e1",
+      "category": "일반곤충",
+      "title": "충북농기원, 국내 첫 장수풍뎅이 신품종 '붉은장수' 개발",
+      "source": "핫콘뉴스",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1uVUZNX0pIZXBxNnZjcUpTX0JlbTF1aVY2UExSS1BzblpfVmFoc293anJ3QWFGZmR6b3pVRkdhUnRyc2ZnWDJCOHFfNlBvYnd1ellSWEtZRm1iRy1xRHJ3LThrejFuVXBYcjhN0gFvQVVfeXFMUEFaUi1TcjVla2Y0Z1ltSlFxZ0ktb0FWeDA5Tnl4QUY5cDNDdldNX2ZiRTE1djc0OF9aRVZzWkFaODZuY1VQSldiLUd4OGZ4TExjemNPeGhPWGFZU0sxTm5XdWdEblpuNC10NlNOclhn?oc=5",
+      "published_ts": 1796801269,
+      "published_label": "2026.12.09"
+    },
+    {
       "id": "ee27554361f0e9a1",
       "category": "대체식품",
       "title": "전국 최초 식물성 대체식품 연구거점 익산에 준공",
@@ -381,15 +390,6 @@
       "published_label": "2026.12.09"
     },
     {
-      "id": "4ccb06ff0b7ac0f5",
-      "category": "일반곤충",
-      "title": "충북농기원, 국내 첫 장수풍뎅이 품종 '붉은장수' 등록…진한 적색·미니 체형",
-      "source": "국제뉴스",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5tMHFScHpqLTFTWm1zZUp0SGo4WjRtMDVVdjlCM0prS05mUXdSMnp0cXZUczIzZ1RrSmd0VUo4a1ZzWi04WlJ3ZGhmZlNkTHdJR0dNWEtDR3NwRkJoQnZjdTE3clBucFRaWlhCbk93?oc=5",
-      "published_ts": 1796798800,
-      "published_label": "2026.12.09"
-    },
-    {
       "id": "1051c3121fea72f6",
       "category": "대체식품",
       "title": "'식물성 대체식품 개발'…전북도, 익산에 푸드테크연구센터 준공",
@@ -405,24 +405,6 @@
       "source": "세계일보",
       "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5xNkkydHAxV0swQTlkZ0dyeHU3b0RFX2Rhc0dFeUl0Q0lPRjYxRXJXUUtEZ1VlczJEa1l3cFVTVnVGa2RLODQ0QlBuTHhyMkh6?oc=5",
       "published_ts": 1796787230,
-      "published_label": "2026.12.09"
-    },
-    {
-      "id": "8fbc87f52eab4d13",
-      "category": "대체식품",
-      "title": "게터, 식물성 단백질 활용한 ‘클린라벨 쉐이크’ 선보인다",
-      "source": "이투뉴스",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBvSzhSNDNuMmk4Y0RzZldxVGNTVU9IdHgxX3AzZzJYeTFiaFpBcXYxWVBrMzlYTDFJSUtsSS1SXy15QzhDWmhVRHpISnZCRXduT1BMSXU2a01ib1R0NGsxdk55cUM0LU1UQTJJ0gFrQVVfeXFMUG9LOFI0M24yaThjRHNmV3FUY1NVT0h0eDFfcDNnMlh5MWJoWkFxdjFZUGszOVhMMUlJS2xJLVJfLXlDOENaaFVEekhKdkJFd25PUExJdTZrTWJvVHQ0azF2TnlxQzQtTVRBMkk?oc=5",
-      "published_ts": 1796784220,
-      "published_label": "2026.12.09"
-    },
-    {
-      "id": "8b73cf0f90cc6cbd",
-      "category": "일반곤충",
-      "title": "충북농기원, 국내 첫 애완 장수풍뎅이 신품종 ‘붉은장수’ 개발",
-      "source": "경향신문",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5hWDNBbVAzS1lTbl9WU05jZnFHSmx6eHI1OXNwcmEtdTNpN2ZlTlhIenpBaWM0eGpCREI1bHdYdkdDWm56M0U3OEY5VFJfTTFERXZOOTExS3p4dw?oc=5",
-      "published_ts": 1796781600,
       "published_label": "2026.12.09"
     },
     {
@@ -513,6 +495,15 @@
       "source": "부산일보",
       "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1IRDZDYTV4U2p0blh5NEZSUXFjUWdkUGNLODE0VlV3TWJfSjFBdWd0Z2FHNHJrRHY1clMtZzZobFBiZ2M1dExEaWFkc2xlXzNINEVyd0w0eXNoN251cFRJZXpNcjVCQmZXUEdxZi15eFRQbzFU?oc=5",
       "published_ts": 1796633534,
+      "published_label": "2026.12.07"
+    },
+    {
+      "id": "e18d4d28e9a47171",
+      "category": "대체식품",
+      "title": "'국내최초' 식물성 대체식품 푸드테크 연구센터 익산에 문 연다",
+      "source": "연합뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5FaVpOS1k5U3huYzF5N0lfZ2JRSUF3ckh3WlNhbThESUtDd2lLNlp2UUcxTC15cjZWNExqczZTVm1DbTU1RmJ5Q0prWTVUa2JjZXJZVmVsTUZEOEnSAWBBVV95cUxNb1pIdmI1ZDF3S0s0OC10N19UNHJ3WFhSRl91d2NYNDBCZnZIb2FuZ3JnVk5makM0QUtzZ2kweklzNy1Ud2RtdUpIcTI0OFZnQ0pOalNVZTFiR1BRY2hfTUg?oc=5",
+      "published_ts": 1796620622,
       "published_label": "2026.12.07"
     },
     {
@@ -1242,6 +1233,15 @@
       "species": "갈색거저리"
     },
     {
+      "id": "fccda1f14027cacc",
+      "category": "일반곤충",
+      "title": "강원도 자연환경연구공원서 17일 '곤충체험'…생물다양성 이해",
+      "source": "연합뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBYNW0xMHdVUzI5YVV3ajRWUGZxdFlLb0Q3Wk50TFhYT2NMblBzQXJWRzV3SFRQbmRUcEExb2xzOFJzd29PT1pjVm9SdFhYVEl2bWlaal95VE1QbTTSAWBBVV95cUxNUUxlcTlBbjBKMXZtZjdfelpXYXBIeTkxRXBMSVBkLTByQ0hVbkxUcTk2QVdaNEhuXzJCcGltSkNsN0dYcF94XzVhR3JFWXYtZWdvOHRxaFVVWWZ6WTFXM2g?oc=5",
+      "published_ts": 1791270000,
+      "published_label": "2026.10.06"
+    },
+    {
       "id": "d00eb6524a6f61c1",
       "category": "식용곤충",
       "title": "[전문가의 눈] ‘개미사건’과 식용곤충산업",
@@ -1278,15 +1278,6 @@
       "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPbGxrbEJsOEJaZ0hHa1NuTExOSng1cUdLWl9BbkZLdlRFUnhJLUJPbUVWX3RLaXFMT0Z1aEttMnhjQ2tOLTkzS21MRGhEdWFuN2JvUU1fUGFSbnBRZU1BR0dzM0tEdVlCcjF0cW9BNi10Q1R3WVdxUGVaMWIwMllncUFTTzRXcVl5MVE?oc=5",
       "published_ts": 1790751600,
       "published_label": "2026.09.30"
-    },
-    {
-      "id": "05d3e9453d2e7798",
-      "category": "해외 동향",
-      "title": "‘Lovebug Recipe’ Appears … Is the Age of Edible Insects Really Coming?",
-      "source": "헬스조선",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQeFdfMUVBZl9yUzN0ODNtbWdUVEhZTlhrQzRZMU1uRlFaNmhMWDRyajh1cGJBaW44VV9oVmlwRUxBc1NqRU4zY2Z0RV9uZU5CMmZhdGx5UkNtTU1WYnhMTHR6NU5wTmEwTUdJYjZzOUpLY2RmX0NTNVFSQ1NJdDdXcDVvWDF5eXBsMUE?oc=5",
-      "published_ts": 1790665200,
-      "published_label": "2026.09.29"
     },
     {
       "id": "d8c854749beda125",
@@ -1455,6 +1446,15 @@
       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNOWY1LTNTZHo4Z1hnaEI1Tm5lM0dwYlpqUmxVLThKdHlDYUhvQ3pKMDk2bS1POFAzb29NZWVTSkpDcm1mc1I4TEtyYUp4Y2UtMEppcDlIN010M01xVjJRd2NsU3h1cTlrcG5mOVdhaEV4OTFSYmZOU0dkaXNuM2Jtd3ZqWFNwenFOSUlqOEhKR2FKQUphREdNWEtudjNQWVBGUUNXRGRmODZzdGRiejR5STk5eHR3dDgyZXc?oc=5",
       "published_ts": 1787295600,
       "published_label": "2026.08.21"
+    },
+    {
+      "id": "bf48b0140641c2d2",
+      "category": "해외 동향",
+      "title": "New Research Launched on Safety of Edible Insects and Other Novel Foods",
+      "source": "International Atomic Energy Agency",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSUpfN3BfOHBwX2FxYXJYTWJDNWRjSHZsNnlHNzRvSTJiWDVLZjFEaTVCTm9JdEVzaC14NWg5SHVMZ2o4eTlqY181a0hPTkU3TTZLWlB6V1hLYlRHS05EUnBuZDhZNUhwNm0yR1dhXzZkdHJmRElfLW9OaXlHdUhGd3dwSVA1SEdlRkRIM1VNTFA0T1FET25pRjJaLVRCZXp3bmJzaWJDX2tJNEk?oc=5",
+      "published_ts": 1787122800,
+      "published_label": "2026.08.19"
     },
     {
       "id": "16eac9241d017808",
