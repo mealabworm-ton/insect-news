@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026.12.11 17:23",
+  "updated_at": "2026.12.11 19:23",
   "articles": [
     {
       "id": "9a1f32ed18ae7da1",
@@ -63,7 +63,7 @@
       "category": "대체식품",
       "title": "샘표, 식물성 단백질 사업 확대…홈쇼핑 채널 진출",
       "source": "팍스경제TV",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBvR1ZKTW80cy1USzYtMmZTZ3B3TldzVGhmdnJVSzlDZi1tRXF1MVZqdzhacmw1Ujhfa1BTaEcwdk5QRE1nVHNKY29ucGdBaHlXclNPM3ROWnh5NVM5WDExVWhTUUxCX0E?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9RdnlMR3VMUm83WV9QRWhZWFNsOWdxUjNYemRIQ1ZtR1pJZUJpek5zUERsRkdaTUxicFFjZ1B2dGpJN3RqYVU2MkIyNkU2a04wdmJDOU9QbVNrWUdPWGkydkZWWE9QY0JE?oc=5",
       "published_ts": 1796964163,
       "published_label": "2026.12.11"
     },
@@ -74,16 +74,6 @@
       "source": "전자신문",
       "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1zdXhxQ3psY05uTTVKRWxIcDdzWVF6RXE0WktXTDVKb1AwZ2VrWGxxbi00UG1sLVZmcDdSNWU0NzhlTDlFTXJIUnAwQTlUZw?oc=5",
       "published_ts": 1796961480,
-      "published_label": "2026.12.11",
-      "species": ""
-    },
-    {
-      "id": "0b84cc8101124eb0",
-      "category": "식용곤충",
-      "title": "일반경제신문 국민매일",
-      "source": "busynews.net",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0zSTJVN1R5V243YnRsQ2pnaVR1ZDhZek9aaUlpaHA4bUpCUm54RkJ0YWlBRjFKVnBmTnJwZHBKa2hiS2ZwMWx5REZuZ01JY01OVHZOZmZpX2FXSHZJU1Q3Wi02TFY?oc=5",
-      "published_ts": 1796954760,
       "published_label": "2026.12.11",
       "species": ""
     },
@@ -111,7 +101,7 @@
       "category": "식용곤충",
       "title": "식용곤충도 사육단계부터 HACCP 원칙 적용…첫 안전관리인증 농가 5곳 탄생",
       "source": "푸드아이콘",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE84MzVBNHVrV3RUMWtSWnZDNDdRbjN1T1hrbVVBT3hvTVloLWd4MDcxT0RLem5TQW9PdzZjd01TUVJuSEt1U0pGVm43bVNGREhET3FsM01vRU9nd0w4UHJTNl9ENDVZbFdYd0x0aQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE13c3puMUp6a3ZOUTM1cHo0bklDb2FZQkVwUlhDOC1lNFJUQ0tXeFBsclZlSFNOZ01BYWladGtFSWRkWEU0cDlQX2oxbnRwUTdRMF85UHVZV2o5QkRPRjE3c09RY0NrWGc?oc=5",
       "published_ts": 1796953253,
       "published_label": "2026.12.11",
       "species": ""
@@ -123,6 +113,16 @@
       "source": "푸드투데이",
       "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5WblVYeXRkVFYycGJsWGI5Yy16U1pTME1qRHNUUnZvQnlxOG9zWTVtcTFvUFhzVkR2dlN3ak1fR28xTmo1OXNjY20wV1ZoR0ZqNU1DcEFkZjd0NThydDdEcFFNWml4dw?oc=5",
       "published_ts": 1796952269,
+      "published_label": "2026.12.11",
+      "species": ""
+    },
+    {
+      "id": "b418c03cd96854ec",
+      "category": "식용곤충",
+      "title": "한국식품안전관리인증원, 미래 먹거리 ‘식용곤충’의 안전성을 사육단계부터 확보...올해 최초 5개소 인증",
+      "source": "시사코리아",
+      "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9kWm8zZHZoWGdyQlloWURGUVV2Q3ZWNlhqazZpWnhjcUNWdmk0SGxyX1E3MUQwbkVUYWFoTWIxWmJLS180cHc?oc=5",
+      "published_ts": 1796951940,
       "published_label": "2026.12.11",
       "species": ""
     },
@@ -159,8 +159,8 @@
       "category": "대체식품",
       "title": "익산에 대체육 개발 거점 들어섰다",
       "source": "세이프타임즈",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBCc3FiN293MGxVUlVqcUVPV0NiZngwbnhDaS0xdWhMekRSVG1naVg3OEVKSXBsanc4YjRmX1hBVTljVHdIYTZVTFVfN05yanFYU204dl9ueUFFeDJJTHBreEhSSXh2WGJocVdFWVJabHhBNXPSAXNBVV95cUxQQnNxYjdvdzBsVVJVanFFT1dDYmZ4MG54Q2ktMXVoTHpEUlRtZ2lYNzhFSklwbGp3OGI0Zl9YQVU5Y1R3SGE2VUxVXzdOcmpxWFNtOHZfbnlBRXgySUxwa3hIUkl4dlhiaHFXRVlSWmx4QTVz?oc=5",
-      "published_ts": 1796869556,
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9mRUl5YUxXQlh5UXNfby04ZHlQTVBYQUFYT29fRnhKcmJGNmt6NGxMSWVpSXQyeDR2X3U2N0hmeHFUS253Y05wZlNIU21pVndUdDVlOFhjYTA3UDlfT0haSDZ0ZmxIRlhOV2MySVBSTdIBc0FVX3lxTFBCc3FiN293MGxVUlVqcUVPV0NiZngwbnhDaS0xdWhMekRSVG1naVg3OEVKSXBsanc4YjRmX1hBVTljVHdIYTZVTFVfN05yanFYU204dl9ueUFFeDJJTHBreEhSSXh2WGJocVdFWVJabHhBNXM?oc=5",
+      "published_ts": 1796868656,
       "published_label": "2026.12.10"
     },
     {
@@ -538,15 +538,6 @@
       "species": ""
     },
     {
-      "id": "2d2eb3fa5554574a",
-      "category": "대체식품",
-      "title": "버섯 균사체 가죽 시트에 제지 공정 쓰는 이유",
-      "source": "비건뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1ROWlHelhpSkpRcE1TV0xBRWtvckZqdXhIWmxyajNOV2pKSmdvOVg1ZDNnbGItMFpUc0JRSi1yYjZnSWl4UnEwVGlrRWhZUGZVTnR6RVBnNkZNdjU4SnhxSi1DNnE2QQ?oc=5",
-      "published_ts": 1796512669,
-      "published_label": "2026.12.06"
-    },
-    {
       "id": "84fd29048b8e3dbd",
       "category": "대체식품",
       "title": "잉글랜드 학교급식, 대체육 제품 주 2회까지…두부·템페는 제외",
@@ -580,6 +571,15 @@
       "source": "푸드투데이",
       "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9zUnpvNFBxNURrNEhhQVY0Ql9rSDEyTk9OYnlNM1dmVGUwV1kwY2VySWZpYVdkMlVxMW12OEFXeVg4LVR4ZF9TRFo2aExYSFkwOEV5OGQxdGgzMXZuNG9wa2ZZQzh5Zw?oc=5",
       "published_ts": 1796373815,
+      "published_label": "2026.12.04"
+    },
+    {
+      "id": "b903efd7ec20941c",
+      "category": "대체식품",
+      "title": "배양육, 연구실 넘어 시장으로…7년 연구 끝내고 상용화 승부수",
+      "source": "식약일보",
+      "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9kaUZiQXRhMmpQU3RCZm11ZDdoOFhqUmoxNWhHSGpmMV9wb0l2TFpiUTREbXJma09McUpz?oc=5",
+      "published_ts": 1796363640,
       "published_label": "2026.12.04"
     },
     {
@@ -1045,16 +1045,6 @@
       "published_ts": 1793430000,
       "published_label": "2026.10.31",
       "species": "갈색거저리"
-    },
-    {
-      "id": "81f96bbe81188371",
-      "category": "식용곤충",
-      "title": "감귤꽃꿀 크림에 수벌번데기까지…카페 후식으로 넓힌 양봉산물",
-      "source": "한국영농신문",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1UVTNHN3dKQ2puY2RYWjZ4THpTbE1WcTBrRnhfekhmMFNrYldhYm1NMG9LRWN6SnkyUm1jUEl2TnBIT3V2OVc5cUxSQXBIWW5sZGwtMjRJaDRJVHNoWmExUnRjMk1wSVg5Zm1WYVRB?oc=5",
-      "published_ts": 1793343600,
-      "published_label": "2026.10.30",
-      "species": "수벌번데기"
     },
     {
       "id": "3aff8fc43e240b47",
@@ -1526,16 +1516,6 @@
       "species": "풀무치"
     },
     {
-      "id": "405fb90dee887eed",
-      "category": "식용곤충",
-      "title": "풀무치, 10번째 식용곤충 등재 \"단백질 불포화지방산 풍부\"",
-      "source": "소셜타임스",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1JM2ZNenNWSEljYWNBSnRSd01Qa19HSGdhYnp3X1RlRVNTWU5TaHIxTW5UZm5TTlhEM3BaQU1ZZnpObDdtdm1LNDJvRDQ1UUt5M0hkSEdYRnFkNFVoZ3gzZHRxY1BrZWFrb1g0cjRwVQ?oc=5",
-      "published_ts": 1780470000,
-      "published_label": "2026.06.03",
-      "species": "풀무치"
-    },
-    {
       "id": "f8896e6f64c45992",
       "category": "식용곤충",
       "title": "'풀무치' 일반식품 원료 등재…10번째 식용곤충 됐다",
@@ -1551,6 +1531,16 @@
       "title": "‘풀무치 초콜릿’ 나오나…메뚜기·귀뚜라미 이어 ‘식품원료’로 인정",
       "source": "한겨레",
       "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBzTUlOeXRvdWxpU3BPMVVnbXRoSHllOVA0ZElWX3h0WTRoZjEzSmRFSzJaSG1ZNElabENRbnp0NVM3Y1VDd3JYd25Ub3FSd001TGx3OEFQekR6OWxweUlYRmZsbGdxZw?oc=5",
+      "published_ts": 1780383600,
+      "published_label": "2026.06.02",
+      "species": "풀무치"
+    },
+    {
+      "id": "c8801b5f6f389e8a",
+      "category": "식용곤충",
+      "title": "‘풀무치’ 국내 10번째 식용곤충 등재",
+      "source": "세계일보",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9hQmxrNGNsdEh3VUkya1Y4MWJUU2V0cFh0QjFfTHNCLTRLTElfTjlOeV9uZVF1WjB6OTZOajNMUWdza2x4WkxHNmdJWGJiNzFXaFJKem1TbXbSAVRBVV95cUxNUzM1SVdtdVhZVHBVYUQ1OFVNcExHSGxjRno0T0g1dXFNb21tcWZkU2prd1pKOHhuSVhMbW9FV3BMX1B3R0NueFFUN2hhM1VLd0ZFbFI?oc=5",
       "published_ts": 1780383600,
       "published_label": "2026.06.02",
       "species": "풀무치"
@@ -1600,6 +1590,16 @@
       "title": "버려지던 수벌번데기, 이젠 자원으로",
       "source": "대한급식신문",
       "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBETDdiWjBWRXljU2R5dkRXeXBaRU9RSEJhZDlvR1NxVFBobDByTVNlNTM5NjE4YkhlYzRoNFo0WlJjV2pKQXBxLWFnbnd4RTJ5a01kMjZtcWVGckVWTW9abHBJdDA?oc=5",
+      "published_ts": 1775977200,
+      "published_label": "2026.04.12",
+      "species": "수벌번데기"
+    },
+    {
+      "id": "667140fc90e0f8fb",
+      "category": "식용곤충",
+      "title": "버려지던 수벌번데기, 양봉농가 새로운 소득원으로 변신",
+      "source": "뉴시스",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE80YlI5Qmh0VDlYSm9QNXN1TE83dHozaE1lNXRnYmZFRUR3cEYyeGljWHdLRGZGTkhHOXRyWldxbVpLcGhHZ1ZWc25sRENMRy05NE9MWWtLeC0wYmFvbm5YONIBeEFVX3lxTE8taEQ0WGtwQTR5bGswQ3o3cE10MjRkMVZVbmx6TElVeERDX0Z1UkktV3hIbURWMENaYkg1Ukg5QjF1SkxfY0w0VG9SbmIxQ2N0WUZwNGF5ZFU1Q3QzOWo5TFFhak1PTVFDeTBqODdFWlJCTVdqRTBGdg?oc=5",
       "published_ts": 1775977200,
       "published_label": "2026.04.12",
       "species": "수벌번데기"
