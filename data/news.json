@@ -1,6 +1,44 @@
 {
-  "updated_at": "2026.12.11 15:23",
+  "updated_at": "2026.12.11 17:23",
   "articles": [
+    {
+      "id": "9a1f32ed18ae7da1",
+      "category": "대체식품",
+      "title": "[익산시] 국산 콩으로 식물성 대체식품 산업 키운다",
+      "source": "투데이안",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBtUG04SENOeXdSMVhmSG5uMDVEZ2JCc1VYUzY5bzJfLXZwZXphc0xSY2V0MVA0c0JPbG9jcnlfQUhGYUlCR3RfZGp2OENOX0dpTVhuNzFRU3NoYW5tYmNkcDhpLU9uWXF1?oc=5",
+      "published_ts": 1796975775,
+      "published_label": "2026.12.11"
+    },
+    {
+      "id": "446a1c091e266233",
+      "category": "식용곤충",
+      "title": "해썹인증원, ‘식용곤충 생산단계 안전관리인증’ 5개소 부여",
+      "source": "이뉴스투데이",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBfZUhkalk3dVIzZEctU21hWUpOSUhWS09nV3RDT3dzZ0FYT2daQVd3Y1lJMlZzQzQ2TEVnczhBMlRlcU1lWWdKbHJ2MExmb095azYzVXhBUDllVUJPX0xyRjluQnRBa2ZmZUtoX1BrWWrSAXRBVV95cUxPTld3am1zbl8wQV9ScVdVQktmZVBQZG92YW9vSm1rRXQxN21wemFQUjVBS2g5RlRmWXRZM1hZWWJaUE12NThLNmwwMjhVN3hYTi1aN093N0pUMzlPaF9Cd2x6bkhxMkEtVUtteTlwbnIyVUd2Rg?oc=5",
+      "published_ts": 1796975177,
+      "published_label": "2026.12.11",
+      "species": ""
+    },
+    {
+      "id": "682c1fc706a93213",
+      "category": "대체식품",
+      "title": "익산시, 콩 기반 대체식품 산업 생태계 조성한다",
+      "source": "아이뉴스24",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9nX3F1b0JNdXJub1NlbFlROHlOTDNYZ19WMmpNLTVpLW83ZFUwVXd6ZnluU00wU2JjVDJrTVNFUmNIbHJhTGtlNmpMWQ?oc=5",
+      "published_ts": 1796973600,
+      "published_label": "2026.12.11"
+    },
+    {
+      "id": "c7e5d21585d3ab17",
+      "category": "식용곤충",
+      "title": "국내 최초 식용곤충 생산단계 안전관리인증 5개 농가 획득",
+      "source": "파이낸스투데이",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1oS2NwZm5ObWRwT2sxbkFYOGd2WVVsT3ZERGs4WEwzSktMODcxT1BKU2dvNWpaTVZrZndNUTdoS09Rc2lBb3kxREdrVDBOLVN3MHMtRmFob29RWmYyT3FuYmdjWFFsbWJJdktqNw?oc=5",
+      "published_ts": 1796973267,
+      "published_label": "2026.12.11",
+      "species": ""
+    },
     {
       "id": "51e8dd4886b3c54d",
       "category": "식용곤충",
@@ -38,15 +76,6 @@
       "published_ts": 1796961480,
       "published_label": "2026.12.11",
       "species": ""
-    },
-    {
-      "id": "a86981994bb74e08",
-      "category": "대체식품",
-      "title": "익산시, 국산 콩 기반 식물성 대체식품 생태계 구축",
-      "source": "아시아뉴스전북",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9wTDlHdzBNVmpMMFZ3eTVSYWd5UUpORmRKOVRGWENHZWlmZl9hc1l4V01HYW41Sy1EaGw2VV9kaVJsT2FFN0xxUkd6NFJCM2NLTHpGM1FEbWZZdmVpakkyU3pranFGY0NaQ1Jj0gFuQVVfeXFMTUV2UmJxa19ybnN6empmcUNDcThXUWFSc0VsVjZja2trdHlQLUdOb3UyNkdIWUxYQU40NUIyU01GU21wSXZOUnRESGc2VmR2elUyMk9iMDUxNVd5UXlvOFhzWGdmNEFJLTJSMDYwNnc?oc=5",
-      "published_ts": 1796960339,
-      "published_label": "2026.12.11"
     },
     {
       "id": "0b84cc8101124eb0",
@@ -130,8 +159,8 @@
       "category": "대체식품",
       "title": "익산에 대체육 개발 거점 들어섰다",
       "source": "세이프타임즈",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9mRUl5YUxXQlh5UXNfby04ZHlQTVBYQUFYT29fRnhKcmJGNmt6NGxMSWVpSXQyeDR2X3U2N0hmeHFUS253Y05wZlNIU21pVndUdDVlOFhjYTA3UDlfT0haSDZ0ZmxIRlhOV2MySVBSTdIBc0FVX3lxTFBCc3FiN293MGxVUlVqcUVPV0NiZngwbnhDaS0xdWhMekRSVG1naVg3OEVKSXBsanc4YjRmX1hBVTljVHdIYTZVTFVfN05yanFYU204dl9ueUFFeDJJTHBreEhSSXh2WGJocVdFWVJabHhBNXM?oc=5",
-      "published_ts": 1796868656,
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBCc3FiN293MGxVUlVqcUVPV0NiZngwbnhDaS0xdWhMekRSVG1naVg3OEVKSXBsanc4YjRmX1hBVTljVHdIYTZVTFVfN05yanFYU204dl9ueUFFeDJJTHBreEhSSXh2WGJocVdFWVJabHhBNXPSAXNBVV95cUxQQnNxYjdvdzBsVVJVanFFT1dDYmZ4MG54Q2ktMXVoTHpEUlRtZ2lYNzhFSklwbGp3OGI0Zl9YQVU5Y1R3SGE2VUxVXzdOcmpxWFNtOHZfbnlBRXgySUxwa3hIUkl4dlhiaHFXRVlSWmx4QTVz?oc=5",
+      "published_ts": 1796869556,
       "published_label": "2026.12.10"
     },
     {
@@ -217,21 +246,30 @@
       "published_label": "2026.12.10"
     },
     {
+      "id": "c3f648b70653276d",
+      "category": "해외 동향",
+      "title": "Mealworm shell chitin was palatable in dry cat food feeding trial",
+      "source": "PetfoodIndustry",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPdFk5MFpqMy00Q2d1MzlZYU5KVERhWnlOaUxHQWYxOUZMekVZMHlocU5QbmZDQUFmMV9jUklVZHhpNU9QeWhkRnhDRmVBS3Q1bDZ5VWVaWE1RRzJ3ZTgzSVB0ZU9jdzE5STJqUmVYNEI1TnNuSDNnOXRFd3B4aGdVcHdnQ2phNVg5bUs1QVU1QUl1RjdqdWNIZ2pYSlNSc3kxS1BxTW44YUFjTUtKTFZteC05TG9yRzZwOU55aHFVY3FTXzl4cUdfdHl3VlViZGhGd0Y4SkxR?oc=5",
+      "published_ts": 1796837945,
+      "published_label": "2026.12.10"
+    },
+    {
+      "id": "a43d6d2c00fb348b",
+      "category": "대체식품",
+      "title": "익산 식물성 대체식품 거점 준공",
+      "source": "전북중앙",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1kQWhmV3JWX284TnZ2cXBRUVN2dVZIa0stb1ZfVGJwcFdBV0RqRk1FajVWVjBORkRoU2pxRWJRX040Q08yWlNpTlR5emVsMWRLZzZWc0FoUlRac1ZkUTl4MWZfb25QOHZaVkRZ0gFrQVVfeXFMTWRBaGZXclZfbzhOdnZxcFFRU3Z1VkhrSy1vVl9UYnBwV0FXRGpGTUVqNVZWME5GRGhTanFFYlFfTjRDTzJaU2lOVHl6ZWwxZEtnNlZzQWhSVFpzVmRROXgxZl9vblA4dlpWRFk?oc=5",
+      "published_ts": 1796817908,
+      "published_label": "2026.12.09"
+    },
+    {
       "id": "c1197574d81bd938",
       "category": "대체식품",
       "title": "푸드테크 연구 거점…대체 식품 산업 키운다",
       "source": "KBS 뉴스",
       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9tXzlyMlNUN0tXZEJ0SkhYaTd5dmFST2ZsaHZjMFNnb0hsa190YTcyLTF4S3hrRHlqZDN6M1dSd29aLWxFdndJNlU5czF1ZkpCcHRiZTRvMF9takk?oc=5",
       "published_ts": 1796813160,
-      "published_label": "2026.12.09"
-    },
-    {
-      "id": "cd5c414e20949420",
-      "category": "대체식품",
-      "title": "전북도, 식물성 대체식품 산업 육성 본격화… 푸드테크 연구지원센터 준공",
-      "source": "천지일보",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE10cmp3eWlpVUd3WjFOOE1TUm0yaTVxQ1M3VmYyMWYwc1ZmMmlWQU5fQklTQ3dFRm9JNmNZcllwRGNYLW81VUlyV1I3S3R1NEh2WEZyUkJTTENPcU5YblVzMno5RzVuWEUwbHc?oc=5",
-      "published_ts": 1796811300,
       "published_label": "2026.12.09"
     },
     {
@@ -244,15 +282,6 @@
       "published_label": "2026.12.09"
     },
     {
-      "id": "7669f6d1ba8b7175",
-      "category": "대체식품",
-      "title": "익산시, 국내 첫 식물성 대체식품 연구·실증 거점 구축",
-      "source": "내외뉴스통신",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5hMTZ0NTVYZEhTcGlBWFRCQUdHc0w0Mml0N1N0LVFjZTc4UndsSHpfUzM5LVhEVnJ2a19qYmxHWFd6Wm12bzZ2NW50SXYxeXdVMDV2RGtIUFg0RUg0U29oa2UyOWNIN2hwa0RKQw?oc=5",
-      "published_ts": 1796807621,
-      "published_label": "2026.12.09"
-    },
-    {
       "id": "0860bd29d6829faa",
       "category": "대체식품",
       "title": "대체식품 포장에 ‘식물성·콩’ 표시하는 까닭",
@@ -262,30 +291,12 @@
       "published_label": "2026.12.09"
     },
     {
-      "id": "96c6f64ee2fe640c",
-      "category": "대체식품",
-      "title": "전북도, 식물성 대체식품 산업 거점 구축… 원료 국산화 추진",
-      "source": "전라일보",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB2R3NBRldfOFRvOWFVeUlYbWpTd0xyaElhSlFWY1FJWUV1ckdIR0NJbEJIb2xYMktYd2ptMDZZWGxuRzhCNDFfZjVINnktVTRBam40WVFjTVlvYUlpYnZtenZmR0Z2dlhITkpXUnZ30gFwQVVfeXFMTTVmRHV1N2VsWG53UjNHT1U3RkxPNmg0ZVNiODZ2Smc5MTlORkF2YU1UZU9VWDduTklzNENTWWJTMTM3dTVrQTlsZTJROXJzbDVyUVFaMGxIaUl3YTRrUEFWQ1ozRDRRcHA4bW5DTVVfNw?oc=5",
-      "published_ts": 1796806472,
-      "published_label": "2026.12.09"
-    },
-    {
       "id": "97a8f78f75fbcb2a",
       "category": "대체식품",
       "title": "\"대체단백질 원료 국산화\"…익산 푸드테크 연구센터 개관",
       "source": "뉴시스",
       "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBVOEpKOURFWng4UVpweU5hLUg5Vlh5eGcxR1VIN3RJSlh3NlpjM0Q0bzcwUlliSlI3WkJ1aXpOMWREYS1PTkhGamNnSjhVQnFTb1ViRHNldXk4UV9YY19SNGhwWl9BUHpPQ3hvRm96WGI2M1JTZUExZ9IBeEFVX3lxTFBVOEpKOURFWng4UVpweU5hLUg5Vlh5eGcxR1VIN3RJSlh3NlpjM0Q0bzcwUlliSlI3WkJ1aXpOMWREYS1PTkhGamNnSjhVQnFTb1ViRHNldXk4UV9YY19SNGhwWl9BUHpPQ3hvRm96WGI2M1JTZUExZw?oc=5",
       "published_ts": 1796804580,
-      "published_label": "2026.12.09"
-    },
-    {
-      "id": "3494ea54985e7fb9",
-      "category": "대체식품",
-      "title": "익산에 식물성 대체식품 연구센터 준공…공동장비 142대",
-      "source": "비건뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE11a081aGFod0tlWGxqd09LOWkyQkpUS2k3SlhzZjgydzlGUEdRdGVPcERuMmJQY2Zad3U5SUpoeFluRjVjUlNzREZRS0RJOUtLcGNOTWY5NGpWR09DbVBobk44RWh1dw?oc=5",
-      "published_ts": 1796803786,
       "published_label": "2026.12.09"
     },
     {
@@ -307,24 +318,6 @@
       "published_label": "2026.12.09"
     },
     {
-      "id": "ee27554361f0e9a1",
-      "category": "대체식품",
-      "title": "전국 최초 식물성 대체식품 연구거점 익산에 준공",
-      "source": "연합뉴스TV",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5VLTA5dmIxbWh5dUV3Q1VFWGl4Q1NqYTdTN1NMUXE0clE5RFJZUURLbGhBY1hHS3F0Y2xzQUpsRzdnWkQ5bnpISTU2UVdQaWJTMTl4bFlJM040eDJnVkJiTUFGVDNzcTA?oc=5",
-      "published_ts": 1796800020,
-      "published_label": "2026.12.09"
-    },
-    {
-      "id": "a68740ffde06c740",
-      "category": "대체식품",
-      "title": "[익산시] 국내 첫 식물성 대체식품 전문 연구지원센터 준공",
-      "source": "투데이안",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5nUjgyZUtoZktNd3puX3liM0lWN3BRcWM2RkYza3JKMzR0SEJhZ0V0ekdaVmN2eE1uTHlRbUFwdlFPc1FidFVjalptYkFDaXp2TVlOcllwdmhUYXIydXFfUE1DN1Rwa08zcHc?oc=5",
-      "published_ts": 1796799927,
-      "published_label": "2026.12.09"
-    },
-    {
       "id": "6e016837bde80852",
       "category": "대체식품",
       "title": "익산 푸드테크센터 가동…대체식품 전 과정 기업 지원",
@@ -343,12 +336,12 @@
       "published_label": "2026.12.09"
     },
     {
-      "id": "1051c3121fea72f6",
+      "id": "1dbcae02b93b04e4",
       "category": "대체식품",
-      "title": "'식물성 대체식품 개발'…전북도, 익산에 푸드테크연구센터 준공",
-      "source": "연합뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9zZHk1RUp5YTNqc3o3aVQ4eTF1aURZX1BTQWRiM2h1S0hJb1NFaG84Z1U5UUZBZmZYNERneTJobjh3N3FXYTNPRFkzZHRsV3NtcTRpU29HQ0RWRDjSAWBBVV95cUxQRFVjQlR3dW9EWUYtUmg4bU9DanpNTUdZSkZ6djNFX2JaOXNIM1R2QVhlSTVLeHc2dzNVNS1PT2tTMk4zUUdCQ2xILU5YVlBWMDk0MF84NXNjalJ0SmtZOFA?oc=5",
-      "published_ts": 1796792129,
+      "title": "익산시, 국가식품클러스터 `푸드테크 연구지원센터` 준공",
+      "source": "전북금강일보",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5yR2hvVXpuTDNGNjBrSF8yclJUMnAxRUFJTFZRY3E5ZUZJWUcyOGtieW5RdHA3VWhtQmFkX0xPcWVTekRTeUNieWs0cmE?oc=5",
+      "published_ts": 1796798580,
       "published_label": "2026.12.09"
     },
     {
@@ -451,12 +444,12 @@
       "published_label": "2026.12.07"
     },
     {
-      "id": "14a6475ce1bd5401",
+      "id": "414095b789cb60ef",
       "category": "대체식품",
-      "title": "식물성 대체식품 개발 연구센터 준공…식품진흥원, 국가식품클러스터 내 조성",
-      "source": "부산일보",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1IRDZDYTV4U2p0blh5NEZSUXFjUWdkUGNLODE0VlV3TWJfSjFBdWd0Z2FHNHJrRHY1clMtZzZobFBiZ2M1dExEaWFkc2xlXzNINEVyd0w0eXNoN251cFRJZXpNcjVCQmZXUEdxZi15eFRQbzFU?oc=5",
-      "published_ts": 1796633534,
+      "title": "식품진흥원, 전국 최초 식물성 대체식품 푸드테크 연구거점 문 연다",
+      "source": "익산시민뉴스",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9TM3E5UlFEbmRhV0tVWU9wWExXNHdjMHVMVXRrQnp0eFNMZ3FCaGFuZkxKU3dmM1B1b2tBbjdNLXlVVlV3NW1vaWEyUkE0dF9EVjB4R2JCa2pKd2s1dmxpbDNLRC1aS0tSSm5z?oc=5",
+      "published_ts": 1796622497,
       "published_label": "2026.12.07"
     },
     {
@@ -554,6 +547,15 @@
       "published_label": "2026.12.06"
     },
     {
+      "id": "84fd29048b8e3dbd",
+      "category": "대체식품",
+      "title": "잉글랜드 학교급식, 대체육 제품 주 2회까지…두부·템페는 제외",
+      "source": "비건뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9JaFFqVEViME8wZGdKb2hoYzdGekVjRzJMV0ZHZDBFYm5xbWZRVXh5ZFB0SEZkaGRlSTRTX0VVNGN4UWpieHRmRW96NjRXc1pZeEZDMjVWck1UUGRVc3VoWk42QVpiUQ?oc=5",
+      "published_ts": 1796504770,
+      "published_label": "2026.12.06"
+    },
+    {
       "id": "6e0e84736b04751b",
       "category": "일반곤충",
       "title": "청암엔 곤충젤리 사슴벌레 장수풍뎅이, 혼합형, 60개, 1개",
@@ -561,6 +563,33 @@
       "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE5qMVZkS1F1NkZvdmkzeDlISEM4S0o5bTE2dTBoUnhMY1hJcmlGM0NoMXRXWGJwVlBIT056QUxmVlo?oc=5",
       "published_ts": 1796435812,
       "published_label": "2026.12.05"
+    },
+    {
+      "id": "f2eae547243c4c00",
+      "category": "대체식품",
+      "title": "인공 소·돼지고기 상용화 성큼…산업부, 배양육 사업 성과 공개",
+      "source": "브릿지경제",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1QdUlpNkM3Q2t4aGJVamFVcUhMaWMwQmFTU3ZfOFVENzVpQ2JhNm9VWXE0R0lkMmZlUmFqYlFvWkVkck9FZ3VUR1o5aUdubWg0ZTJ3NXNTbW5fdw?oc=5",
+      "published_ts": 1796377920,
+      "published_label": "2026.12.04"
+    },
+    {
+      "id": "a412bd50937e9cda",
+      "category": "대체식품",
+      "title": "산업부, 배양육 7년 연구성과 공개…후속 실증·사업화 추진",
+      "source": "푸드투데이",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9zUnpvNFBxNURrNEhhQVY0Ql9rSDEyTk9OYnlNM1dmVGUwV1kwY2VySWZpYVdkMlVxMW12OEFXeVg4LVR4ZF9TRFo2aExYSFkwOEV5OGQxdGgzMXZuNG9wa2ZZQzh5Zw?oc=5",
+      "published_ts": 1796373815,
+      "published_label": "2026.12.04"
+    },
+    {
+      "id": "fe34c2bfeb5c72f5",
+      "category": "대체식품",
+      "title": "서울, 배양육 7년 도전 성과 공개... 시장 진출 신호탄",
+      "source": "피디언뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBiY18td3RwRG9lTmZBejJUNHd0bDZQNEhEUy13QkxDRHZLM19kZkpmbzZrMWppUEc1Q2kxRURaemV2cm5ySXpJcGhVLUwtY2F5bldsTmZtRy1UQ0xi?oc=5",
+      "published_ts": 1796353695,
+      "published_label": "2026.12.04"
     },
     {
       "id": "73e8efa0021ad459",
@@ -981,16 +1010,6 @@
       "species": ""
     },
     {
-      "id": "43a6e25a23aafb72",
-      "category": "식용곤충",
-      "title": "여주 ‘밀웜나라’, 식용곤충 첫 HACCP 인증",
-      "source": "한국농어민신문",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9YOFF0YXRJS0IwVXNyeW9QcGdsRFNOVkc4VWc1T3QtVnFTUDMzRndfMmZWREVIdXg1NnlPVzZhUXgwcjFSc3hqbTVyamNLWE1kZ3JtN3ZfOWQyakZ0S0cxSXI0cVFBRDFpRDhDWg?oc=5",
-      "published_ts": 1793692800,
-      "published_label": "2026.11.03",
-      "species": "갈색거저리"
-    },
-    {
       "id": "5ff792572d74a55c",
       "category": "일반곤충",
       "title": "비단벌레·바구미 등 희귀곤충 다 모였다",
@@ -1307,6 +1326,16 @@
       "published_label": "2026.09.28"
     },
     {
+      "id": "8127bcf17b79bbfc",
+      "category": "식용곤충",
+      "title": "[녹색] 식용곤충 고소애, '근력 개선' 기능성 원료 됐다",
+      "source": "YTN",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0wNDJzeEhTX0FzVzlsY2N2aFh6eU5NcHkxb0NwRVI2VEk3QU9FaDhhdHh4UUNwd0lQbkVhWUxSbUZqS05iRUd6dzhqQ05hNGJGTzBiNlBnV09IektOZlc4LWhVRDVSQm1QaFlWWm15Yw?oc=5",
+      "published_ts": 1790233200,
+      "published_label": "2026.09.24",
+      "species": "갈색거저리"
+    },
+    {
       "id": "adcb6ebb616c7e56",
       "category": "곤충산업·정책",
       "title": "귀뚜라미 키워 수출?...취업 대신 ‘곤충 스마트팜’ 택한 청년 CEO",
@@ -1392,16 +1421,6 @@
       "published_label": "2026.09.09"
     },
     {
-      "id": "84d53d3f7fb7c24d",
-      "category": "식용곤충",
-      "title": "식용곤충도 AI와로봇이 맡는다",
-      "source": "대한급식신문",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9kWk02LTFXSExDaG4ycERnWHRQbnpwZWhOeGNfM3J1MjQyZ184UERwVmYxR085X05rN0JIaXdJbXVpenY1RlQxMi03M2FGUHphVEwtaC1kTzJNS2JSRnVoZU5XcUFlQ3hQZ2c?oc=5",
-      "published_ts": 1788937200,
-      "published_label": "2026.09.09",
-      "species": ""
-    },
-    {
       "id": "aedd21881da1ce34",
       "category": "곤충산업·정책",
       "title": "스마트팜·첨단 로봇으로 식용 곤충 키운다…1호 곤충산업 거점단지 완공",
@@ -1438,15 +1457,6 @@
       "published_label": "2026.08.25"
     },
     {
-      "id": "0a0828b8864404df",
-      "category": "해외 동향",
-      "title": "IAEA research project to develop hazard detection for edible insects",
-      "source": "American Nuclear Society -- ANS",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNOWY1LTNTZHo4Z1hnaEI1Tm5lM0dwYlpqUmxVLThKdHlDYUhvQ3pKMDk2bS1POFAzb29NZWVTSkpDcm1mc1I4TEtyYUp4Y2UtMEppcDlIN010M01xVjJRd2NsU3h1cTlrcG5mOVdhaEV4OTFSYmZOU0dkaXNuM2Jtd3ZqWFNwenFOSUlqOEhKR2FKQUphREdNWEtudjNQWVBGUUNXRGRmODZzdGRiejR5STk5eHR3dDgyZXc?oc=5",
-      "published_ts": 1787295600,
-      "published_label": "2026.08.21"
-    },
-    {
       "id": "16eac9241d017808",
       "category": "식용곤충",
       "title": "미래 식량은 소고기 대신에 곤충? 메뚜기 과자, 귀뚜라미 초콜릿, 풀무치 햄버거 먹을 수 있대요",
@@ -1474,16 +1484,6 @@
       "published_ts": 1781074800,
       "published_label": "2026.06.10",
       "species": "메뚜기"
-    },
-    {
-      "id": "59ce0b7446c27c7b",
-      "category": "식용곤충",
-      "title": "식용곤충, 미래식량 넘어 메디푸드로",
-      "source": "대한급식신문",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBXNTdyamJUYk5hNmdhYVgtSjZsVEFhaEpMTWp6dEo0ams3U2xsZEJjSGM2N21vRk02ME9sWlE5M0Qta2p5LTNxRGx1SXJSWWNmbzJFY0RwOTZYc05KTGVQdW0xZS12eWVwdGc?oc=5",
-      "published_ts": 1780902000,
-      "published_label": "2026.06.08",
-      "species": ""
     },
     {
       "id": "ba8cee3ab065a791",
