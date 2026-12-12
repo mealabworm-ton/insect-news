@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026.12.13 03:23",
+  "updated_at": "2026.12.13 05:23",
   "articles": [
     {
       "id": "9749eb6f6211450a",
@@ -268,7 +268,7 @@
       "category": "일반곤충",
       "title": "붉은 옷 입은 장수풍뎅이… 국내 첫 신품종 탄생",
       "source": "동아일보",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1RX2swZmRkOUppQ2VaQkVuZ3ZodHo1ckY3cjlSQnktQ19xWlFKTThSTmNURGN3d2tNUFpudmpja1FXSE9wdVFPQ2hzaDJQNVB3RUNDdnU4b2NwMDZER3dJQl93Q2dGQdIBZkFVX3lxTE1RX2swZmRkOUppQ2VaQkVuZ3ZodHo1ckY3cjlSQnktQ19xWlFKTThSTmNURGN3d2tNUFpudmpja1FXSE9wdVFPQ2hzaDJQNVB3RUNDdnU4b2NwMDZER3dJQl93Q2dGQQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1RQlNsVzdCVEQ0Z3RnVldZZHhnbl9RU3hYUVZkSGRQSTRlOVoyTU11eE9rX2hUWkxOUGFGTDNlN0xVVkd4dmtETDhXRmhJRnppYkp2T1hyQnRrZ1J4U0Y4ckZQby1oMHlFNk5ERGJZeFhseXpBRUHSAWZBVV95cUxNUV9rMGZkZDlKaUNlWkJFbmd2aHR6NXJGN3I5UkJ5LUNfcVpRSk04Uk5jVERjd3drTVBabnZqY2tRV0hPcHVRT0Noc2gyUDVQd0VDQ3Z1OG9jcDA2REd3SUJfd0NnRkE?oc=5",
       "published_ts": 1796844600,
       "published_label": "2026.12.10"
     },
@@ -453,15 +453,6 @@
       "published_label": "2026.12.09"
     },
     {
-      "id": "27cfaa8a9df5258b",
-      "category": "대체식품",
-      "title": "새로운 3D 프린터 잉크로 배양육을 더 저렴하게 만들 수 있습니다.",
-      "source": "3Druck.com",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPQzNFRzQtUzJVSWs2TVZwU3pxUFUyaGprZXZxMnhtY2NIdnNXYUFZZGtRMVBkZ19sVlltS2NIRm5SNWoyMHBkVjE3NS1VTWo2WjR1eHJQaWdzQ1JSbzJ6SXpYekR0S252ZUR6QklFS182T2FHTTVzYTNSNVZsQ1RYM19yeXFybS1COVhlcldOcUY0NjhUMDBVSmFTbXdib3I1OHRoY1hTVktNaHBQVFZIN2YxODFMZmcwTDNFMGtMaHFvZFJsdFJHVVBFdTJIdGtwUEE?oc=5",
-      "published_ts": 1796758079,
-      "published_label": "2026.12.09"
-    },
-    {
       "id": "f5feb82bb371f0f8",
       "category": "일반곤충",
       "title": "곤충용 젤리, 장수풍뎅이 사슴벌레용, 16g, 10개입, 1개",
@@ -590,6 +581,15 @@
       "published_ts": 1796546181,
       "published_label": "2026.12.06",
       "species": ""
+    },
+    {
+      "id": "84fd29048b8e3dbd",
+      "category": "대체식품",
+      "title": "잉글랜드 학교급식, 대체육 제품 주 2회까지…두부·템페는 제외",
+      "source": "비건뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9JaFFqVEViME8wZGdKb2hoYzdGekVjRzJMV0ZHZDBFYm5xbWZRVXh5ZFB0SEZkaGRlSTRTX0VVNGN4UWpieHRmRW96NjRXc1pZeEZDMjVWck1UUGRVc3VoWk42QVpiUQ?oc=5",
+      "published_ts": 1796504770,
+      "published_label": "2026.12.06"
     },
     {
       "id": "018d5526c2cf4fa1",
@@ -808,15 +808,6 @@
       "published_label": "2026.11.12"
     },
     {
-      "id": "449afe194da84ddc",
-      "category": "일반곤충",
-      "title": "사슴벌레 늘리고, 할미꽃 심고...국가 손길 먼 곳 챙긴 영월",
-      "source": "뉴스펭귄",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBLdjhUNDdaenZHbmoyMl9TUEVVOTlKUzRGU0RwMEkzekllaExGS1lfcW9UdEhjUDZhZ291OWotM2tPQVNMTXVwQkFtdDIzNUpHLUUyaDZ4MXNiMWZQSjRReWNEa1VfZlFGUVY0NmhB0gFyQVVfeXFMTWxucElWRm54eGRFN0tTMm5RVkx3MkUxWXdqT1ZUTTQxYl9MTGsyMkphXzdrellmMHFla1dXQnluOTNEdWozSmZlZExsNVZCZ1NIOVVSZDg5aG5EQ2NfUHFXdndzQ3RhM19aekMxNG55NXhB?oc=5",
-      "published_ts": 1794470400,
-      "published_label": "2026.11.12"
-    },
-    {
       "id": "fea91557f078a76b",
       "category": "곤충산업·정책",
       "title": "곤충산업, '동애등' 판매액 590억 원... 65.3% 급성장",
@@ -867,6 +858,15 @@
       "title": "[농식품부] 사료용 곤충 급성장에 힘입어 591억 원 돌파한 국내 곤충산업",
       "source": "월간친환경",
       "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE01bndIRU9Vd2F3UnlGN013d0s0N3EtUjdQVWpLOWFMNU56TVdaTVF5VW0yT3Zyc1Vxc29kdVNYVGpaLWN4S2liNmZaYm9DNmJnU1Fkb25xU3g3cmRHQ2dTYzFwOEp4V2FKV2xoMWZ1czdEdw?oc=5",
+      "published_ts": 1794297600,
+      "published_label": "2026.11.10"
+    },
+    {
+      "id": "49669666ad27cabf",
+      "category": "곤충산업·정책",
+      "title": "[농담] 곤충은 돈이 되는데, 농가는 왜 줄어들까",
+      "source": "머니투데이",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE00eWNEdlhnTlZVTUtVLThGRGFQZnF3Nmx5SW5USlNBb01Xdy1oZW1jRDJaQ2VTNlhOaUxYVDl3UTVlWm9XZDlKeXRiYnVWbHdRQ0VsYnQ3dHBGSTR1MU1hbGZIVjg0VFdlZlFj0gFwQVVfeXFMUFpuZ0JjYVhCRlFIU18xMlVIUVhUMTZJb2lzWUF2UFBwTHJMZjlJVmxZYkw3WS1YdGtGSE45MjZlMGtmT1VQeTQ2aUlWOE1HRDBwM3k4bkpMNEcxSVB5NEotQUNGMU1sQmZDaVJiUWlXNw?oc=5",
       "published_ts": 1794297600,
       "published_label": "2026.11.10"
     },
@@ -1195,15 +1195,6 @@
       "published_label": "2026.10.15"
     },
     {
-      "id": "6a78f4b6f5863911",
-      "category": "일반곤충",
-      "title": "여주곤충박물관 둘러싼 업무방해...피고인 5명 모두 ‘유죄’ 확정",
-      "source": "전국매일신문",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1KcHNEQzNWZVpkd1gyMFZmVWEyQ2l5UVpJUHl0em1wdndjdUtuaU94cTljeWwwcVFvcTBQTXpBdTdKeS1acWp5VG1RN29ZRWR1Z1dNZWphSnUyMUZJUW5XSlJ1SnpnSkhKdFJzQzJB?oc=5",
-      "published_ts": 1792047600,
-      "published_label": "2026.10.15"
-    },
-    {
       "id": "75b887c38396f6cd",
       "category": "해외 동향",
       "title": "Edible Insects Market Size, Share, Trends, Growth Analysis [2035]",
@@ -1232,6 +1223,15 @@
       "published_label": "2026.10.09"
     },
     {
+      "id": "a96b78a5ffd03c34",
+      "category": "일반곤충",
+      "title": "'곤충을 그리면, 지구가 보인다'...어린이의 눈과 생각으로 그린 곤충",
+      "source": "양평시민의소리",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1QVm80RUlLcWd2ZDBNd1k3M2V2S2xMX1daMVQzNzJsT05XZjdmRG51Y2lCcGJabFBYZGpyNWQxeTY2c0V0cjZfaWNqd2QyenR3TWtjMXpzVUJXNlN4U1V1OG15blZnUUU?oc=5",
+      "published_ts": 1791529200,
+      "published_label": "2026.10.09"
+    },
+    {
       "id": "0e2e46ba04879fc6",
       "category": "식용곤충",
       "title": "눈썰미 아닌 AI 눈으로… 밀웜 성장 ㎜단위 관리",
@@ -1240,6 +1240,15 @@
       "published_ts": 1791356400,
       "published_label": "2026.10.07",
       "species": "갈색거저리"
+    },
+    {
+      "id": "fccda1f14027cacc",
+      "category": "일반곤충",
+      "title": "강원도 자연환경연구공원서 17일 '곤충체험'…생물다양성 이해",
+      "source": "연합뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBYNW0xMHdVUzI5YVV3ajRWUGZxdFlLb0Q3Wk50TFhYT2NMblBzQXJWRzV3SFRQbmRUcEExb2xzOFJzd29PT1pjVm9SdFhYVEl2bWlaal95VE1QbTTSAWBBVV95cUxNUUxlcTlBbjBKMXZtZjdfelpXYXBIeTkxRXBMSVBkLTByQ0hVbkxUcTk2QVdaNEhuXzJCcGltSkNsN0dYcF94XzVhR3JFWXYtZWdvOHRxaFVVWWZ6WTFXM2g?oc=5",
+      "published_ts": 1791270000,
+      "published_label": "2026.10.06"
     },
     {
       "id": "f51b7ee4debb3b0f",
@@ -1605,25 +1614,6 @@
       "species": ""
     },
     {
-      "id": "a54a97037ade127e",
-      "category": "곤충산업·정책",
-      "title": "폐기물 없는 스마트팜, 여주에서 시작된 순환경제",
-      "source": "에너지경제신문",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5PcDUxNWZSajl3bU9oM3MtM19IZElWdm1rb2c2dDVLdFFmd3FvODFHSXprUUxSdndiNnpRM0xpdEljdHZIV3Nwa1Y3VGtDM2lGbllvV2piM2tDaW8?oc=5",
-      "published_ts": 1769068800,
-      "published_label": "2026.01.22"
-    },
-    {
-      "id": "fdcf05167fbebc36",
-      "category": "식용곤충",
-      "title": "농진청, 뚱보귀뚜라미 발굴…파충류 먹이 귀뚜라미 편중 완화 추진",
-      "source": "네이트",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBjb2ZmNnJrZTRhLWNKU3I1NEV2b1lZc1NmUnZQUDNSQWQxNGNmaERBcjljQ1F6cElXUlJ6VGZUQ1BMWEw2R0hZblBNS20ycTdDQWNV?oc=5",
-      "published_ts": 1768896000,
-      "published_label": "2026.01.20",
-      "species": ""
-    },
-    {
       "id": "dfe86edd0eac1706",
       "category": "식용곤충",
       "title": "농진청, 쌍별귀뚜라미 대체할 국내 서식종 ‘뚱보귀뚜라미’ 발굴",
@@ -1714,6 +1704,16 @@
       "species": "장수풍뎅이유충"
     },
     {
+      "id": "7b59532fd26405fe",
+      "category": "식용곤충",
+      "title": "충북농기원, 덴소바이러스 피해 농가에 쌍별귀뚜라미 보급:중수청일보",
+      "source": "중수청일보",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBWckpaY1pVaEF5QmJpVm5SX0xTQmdoTDAzME5oR0xSV2E1eWNFYTd3UVdWMnQ4bzFqWXlQZm1BYUp0bGUwcTFWUNIBZEFVX3lxTFBFcWlXR0oyc0ltS1dDa2tBV080NmgzZW5ZOUItb0ZBVHRzYXZaYTc5bktoUVIxcGtGQ1VuUldoTTk2NGdLUGlhWDlJc2FNUzktTTJucXkzcXBxblVuV0hVUGRsdEU?oc=5",
+      "published_ts": 1744786800,
+      "published_label": "2025.04.16",
+      "species": "쌍별귀뚜라미"
+    },
+    {
       "id": "dfc6546b3015e871",
       "category": "식용곤충",
       "title": "가을의 전객, 메뚜기가 사라졌습니다",
@@ -1724,16 +1724,6 @@
       "species": "메뚜기"
     },
     {
-      "id": "5f209e738df48949",
-      "category": "식용곤충",
-      "title": "㈜239바이오, 식용곤충 쌍별귀뚜라미를 대중음식 파스타와 떡갈비 소재로 탄생시켜",
-      "source": "테크월드",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1ZTHpmeGdfS3RmVEY4bTFzZ2pOVU9wTHVEZ1phNm5RMUF3Z0k0ZGFmVkRUYUc2TXo3VnVwY254aHRXVkJTMXN4LW4yYzJudTI2a2ZxMUJzSkRJdDRDQWxjTjVJRzlfWlRs?oc=5",
-      "published_ts": 1728025200,
-      "published_label": "2024.10.04",
-      "species": "쌍별귀뚜라미"
-    },
-    {
       "id": "9973e1b33634199d",
       "category": "식용곤충",
       "title": "영화 ‘내 나이가 어때서’ 배우 장수애, ‘제2회 국제스타영화제’ 여우조연상",
@@ -1742,6 +1732,16 @@
       "published_ts": 1710918000,
       "published_label": "2024.03.20",
       "species": "장수풍뎅이유충"
+    },
+    {
+      "id": "5057d6bac568fb3e",
+      "category": "식용곤충",
+      "title": "경상국립대, ㈜엠씨이에 ‘슈퍼밀웜 기반 폐플라스틱 분해기술’ 이전",
+      "source": "뉴스경남",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9hYWhBSTgwUkN6Xy1RdW45R0tvZmp6eUhkeEJnRXA4SFpvcmhsRzZXel9VdnRxcnR4Q21ZRWJ5bGw1MkpOd09tMnpXVmxaMkI0NERYYkhLWm55Wk9lOWtqcENOUmhxWG9S?oc=5",
+      "published_ts": 1691305200,
+      "published_label": "2023.08.06",
+      "species": "아메리카왕거저리"
     },
     {
       "id": "428cd383b9f0bbd4",
