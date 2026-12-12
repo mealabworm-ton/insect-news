@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026.12.12 21:23",
+  "updated_at": "2026.12.12 23:23",
   "articles": [
     {
       "id": "9749eb6f6211450a",
@@ -186,8 +186,8 @@
       "category": "대체식품",
       "title": "익산에 대체육 개발 거점 들어섰다",
       "source": "세이프타임즈",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBCc3FiN293MGxVUlVqcUVPV0NiZngwbnhDaS0xdWhMekRSVG1naVg3OEVKSXBsanc4YjRmX1hBVTljVHdIYTZVTFVfN05yanFYU204dl9ueUFFeDJJTHBreEhSSXh2WGJocVdFWVJabHhBNXPSAXNBVV95cUxQQnNxYjdvdzBsVVJVanFFT1dDYmZ4MG54Q2ktMXVoTHpEUlRtZ2lYNzhFSklwbGp3OGI0Zl9YQVU5Y1R3SGE2VUxVXzdOcmpxWFNtOHZfbnlBRXgySUxwa3hIUkl4dlhiaHFXRVlSWmx4QTVz?oc=5",
-      "published_ts": 1796869556,
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9mRUl5YUxXQlh5UXNfby04ZHlQTVBYQUFYT29fRnhKcmJGNmt6NGxMSWVpSXQyeDR2X3U2N0hmeHFUS253Y05wZlNIU21pVndUdDVlOFhjYTA3UDlfT0haSDZ0ZmxIRlhOV2MySVBSTdIBc0FVX3lxTFBCc3FiN293MGxVUlVqcUVPV0NiZngwbnhDaS0xdWhMekRSVG1naVg3OEVKSXBsanc4YjRmX1hBVTljVHdIYTZVTFVfN05yanFYU204dl9ueUFFeDJJTHBreEhSSXh2WGJocVdFWVJabHhBNXM?oc=5",
+      "published_ts": 1796868656,
       "published_label": "2026.12.10"
     },
     {
@@ -268,7 +268,7 @@
       "category": "일반곤충",
       "title": "붉은 옷 입은 장수풍뎅이… 국내 첫 신품종 탄생",
       "source": "동아일보",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1RQlNsVzdCVEQ0Z3RnVldZZHhnbl9RU3hYUVZkSGRQSTRlOVoyTU11eE9rX2hUWkxOUGFGTDNlN0xVVkd4dmtETDhXRmhJRnppYkp2T1hyQnRrZ1J4U0Y4ckZQby1oMHlFNk5ERGJZeFhseXpBRUHSAWZBVV95cUxNUV9rMGZkZDlKaUNlWkJFbmd2aHR6NXJGN3I5UkJ5LUNfcVpRSk04Uk5jVERjd3drTVBabnZqY2tRV0hPcHVRT0Noc2gyUDVQd0VDQ3Z1OG9jcDA2REd3SUJfd0NnRkE?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1RX2swZmRkOUppQ2VaQkVuZ3ZodHo1ckY3cjlSQnktQ19xWlFKTThSTmNURGN3d2tNUFpudmpja1FXSE9wdVFPQ2hzaDJQNVB3RUNDdnU4b2NwMDZER3dJQl93Q2dGQdIBZkFVX3lxTE1RX2swZmRkOUppQ2VaQkVuZ3ZodHo1ckY3cjlSQnktQ19xWlFKTThSTmNURGN3d2tNUFpudmpja1FXSE9wdVFPQ2hzaDJQNVB3RUNDdnU4b2NwMDZER3dJQl93Q2dGQQ?oc=5",
       "published_ts": 1796844600,
       "published_label": "2026.12.10"
     },
@@ -489,15 +489,6 @@
       "published_label": "2026.12.07"
     },
     {
-      "id": "ef3f7325a04e2692",
-      "category": "대체식품",
-      "title": "2035년 식물성 단백질 음료 시장: 피트니스와 편의성 수요가 성장 견인 - 뉴스 및 통계",
-      "source": "IndexBox",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOeGlJVmF2d1o3M2UwQVlMZHdtcjVZeXdyaXJaZ2c2aUJLYVF2SThqS01hdDRBU2stbkN0aVhtNnRmYlBIMjJvRU9XclF1NFhzTkdSRmMzeFlXNHFfM04zZ0hHVmpqbmszMVdPaVJGOVZaeEFKVVpmMmVENjhUNVl6TDVmd0ZDQmNlWlFCWU9WM0QtYUFYZndNY24xb1FBSk9Kb0htWHJrNHJIVHZpZExETGt1TVZEaTNoMndqV0pBNERpYjNFb2c?oc=5",
-      "published_ts": 1796643072,
-      "published_label": "2026.12.07"
-    },
-    {
       "id": "14a6475ce1bd5401",
       "category": "대체식품",
       "title": "식물성 대체식품 개발 연구센터 준공…식품진흥원, 국가식품클러스터 내 조성",
@@ -570,6 +561,15 @@
       "published_ts": 1796599260,
       "published_label": "2026.12.07",
       "species": "메뚜기"
+    },
+    {
+      "id": "fdaeb5e826fb2861",
+      "category": "대체식품",
+      "title": "세포 붙을 '방'에 영양분 '복도'까지 뚫었다… 배양육·피부재건 새 길 여는 입체 틀 [언박싱 연구실]",
+      "source": "파이낸셜뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ja21OY1VpcmtZWEZSZXNneTNRY293NGN1S2huSVRPT0lwb2dyUnFmaGpwOHhmZHBRUXF0ZE9SY043d0d2UHFCdVkyWENUN1lFLXE2aW1RampFZw?oc=5",
+      "published_ts": 1796590560,
+      "published_label": "2026.12.07"
     },
     {
       "id": "4d08202a0bfe6e6a",
@@ -1000,16 +1000,6 @@
       "species": ""
     },
     {
-      "id": "43a6e25a23aafb72",
-      "category": "식용곤충",
-      "title": "여주 ‘밀웜나라’, 식용곤충 첫 HACCP 인증",
-      "source": "한국농어민신문",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9YOFF0YXRJS0IwVXNyeW9QcGdsRFNOVkc4VWc1T3QtVnFTUDMzRndfMmZWREVIdXg1NnlPVzZhUXgwcjFSc3hqbTVyamNLWE1kZ3JtN3ZfOWQyakZ0S0cxSXI0cVFBRDFpRDhDWg?oc=5",
-      "published_ts": 1793692800,
-      "published_label": "2026.11.03",
-      "species": "갈색거저리"
-    },
-    {
       "id": "5ff792572d74a55c",
       "category": "일반곤충",
       "title": "비단벌레·바구미 등 희귀곤충 다 모였다",
@@ -1250,6 +1240,16 @@
       "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOaXZwXzh5OFFWOThwT1FkNzZ3Z3VnUkd0Qmd6cE1EVl9LN3hHSjVQb1dvd0I2dE9iWms2MW5IekpqNTI0U0JjbjByZlYyZWdfdElkT295Y0F2MnVFVFNKeGRscjVMd2MxUjBZVlRpMWpXUHBHRlJaVjRUN0loSDB4ODJpcERHQ2pVcDRpZGlRQnpockIwdTVtdDlQYm5QaFpaS1dwS3h2bkI4cWVNYmR6SHhaRHBJWkRpNTQzVVFKalJ3cUZJUWI2X2RFajRabGpvQVhMYXI2VVE2QzA?oc=5",
       "published_ts": 1790838000,
       "published_label": "2026.10.01"
+    },
+    {
+      "id": "5c47ddccf0105325",
+      "category": "식용곤충",
+      "title": "고소애, ‘근력 유지’ 기능성 인정",
+      "source": "대한급식신문",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE94dTB6RmptRWQ5bVlPRWFmWll5WS0xUnh2MmwtdmFBanBkLWMxeHRCSTEzQVZNNGs0R2ZmYTQzT3NNZGJmcE1qZ1ByWjdaazlzam1Td1BkRW1YNE8zVFczTU0xRUllUV9G?oc=5",
+      "published_ts": 1790751600,
+      "published_label": "2026.09.30",
+      "species": "갈색거저리"
     },
     {
       "id": "54008daa49a55c2a",
