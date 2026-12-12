@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026.12.12 15:23",
+  "updated_at": "2026.12.12 17:23",
   "articles": [
     {
       "id": "814acbbe68768e25",
@@ -15,7 +15,7 @@
       "category": "식용곤충",
       "title": "한국식품안전관리인증원, 미래 먹거리 ‘식용곤충’의 안전성을 사육단계부터 확보...올해 최초 5개소 인증",
       "source": "청주일보",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1GbVoxeDFodUNQQWxHTnlCa2lDWmdvODFHWVU5anRlVC1WNWhQVFRieThvOG1yX2xDYlZjc3JIZG1GYjdaYnJqYnJrLW5zRWFta3ZGdi1iVGZaSUd6WDJHaFhUWVZxb2doQ1E?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE45Z2JEWXYxRzh5VkJtc0ZYWExYZWVFVVBIakVjN2ZuSDhjdE43MHVqaWJzTERzNGxXX0w3MWVtYTU0SnpMX1lxQzl0QW9PZlFxS0tZb1RRbEJ6WHN2VU1RS1plb0wzUG1VYy1B?oc=5",
       "published_ts": 1797045161,
       "published_label": "2026.12.12",
       "species": ""
@@ -322,7 +322,7 @@
       "category": "대체식품",
       "title": "전북도, 식물성 대체식품 산업 거점 구축… 원료 국산화 추진",
       "source": "전라일보",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB2R3NBRldfOFRvOWFVeUlYbWpTd0xyaElhSlFWY1FJWUV1ckdIR0NJbEJIb2xYMktYd2ptMDZZWGxuRzhCNDFfZjVINnktVTRBam40WVFjTVlvYUlpYnZtenZmR0Z2dlhITkpXUnZ30gFwQVVfeXFMTTVmRHV1N2VsWG53UjNHT1U3RkxPNmg0ZVNiODZ2Smc5MTlORkF2YU1UZU9VWDduTklzNENTWWJTMTM3dTVrQTlsZTJROXJzbDVyUVFaMGxIaUl3YTRrUEFWQ1ozRDRRcHA4bW5DTVVfNw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9UWEZWT0ZKS1hJeDIwMkNJd2RzRGtaQ2xuNGlLTlRwby1IUGFvaE1NU2JlYU5mZmtOLV9nRy1pQlF6ejZDOEszQ3dXTlZUdF9kWjJPcG9XVjZtWF9FNUx6ZjZXUTB2ZlRhVC0zYtIBcEFVX3lxTE01ZkR1dTdlbFhud1IzR09VN0ZMTzZoNGVTYjg2dkpnOTE5TkZBdmFNVGVPVVg3bk5JczRDU1liUzEzN3U1a0E5bGUyUTlyc2w1clFRWjBsSGlJd2E0a1BBVkNaM0Q0UXBwOG1uQ01VXzc?oc=5",
       "published_ts": 1796806472,
       "published_label": "2026.12.09"
     },
@@ -583,6 +583,15 @@
       "species": ""
     },
     {
+      "id": "018d5526c2cf4fa1",
+      "category": "일반곤충",
+      "title": "예천군, `책장 속으로 날아든 나비` 특별전… 곤충페스티벌 열기 9월까지 잇는다",
+      "source": "경북뉴스",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE03QWptV2R1WllmV0Vjd1VYNThuM2NidVI2ZE45Q3BIVTJrNFVDRDlmaVJidEY3eXNJZTFPd2dFeUFkajJNTXR4ZmFpbDdBLXB5eWpXTmx1dDBnLXVRcm5jbFdvX25TcGV6dTFhcEZCNlhyZERKR2ZySy13Nkh3QQ?oc=5",
+      "published_ts": 1796439836,
+      "published_label": "2026.12.05"
+    },
+    {
       "id": "6e0e84736b04751b",
       "category": "일반곤충",
       "title": "청암엔 곤충젤리 사슴벌레 장수풍뎅이, 혼합형, 60개, 1개",
@@ -618,6 +627,15 @@
       "published_ts": 1795766400,
       "published_label": "2026.11.27",
       "species": ""
+    },
+    {
+      "id": "aefb3a9e70a73e14",
+      "category": "일반곤충",
+      "title": "영암곤충박물관, 기찬랜드 안 곤충·파충류 체험 4개 전시관",
+      "source": "famtimes.co.kr",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE53MmEtckpfX0dpQjJfODc4bWhLVkpfOWc1eE9IV0c3MWVWQ2NKZDczZkJfaGRfLWM2UVRNUG90QW5DcHZHS0VVbWtoUlNvbzFrZjdlajJiWHVZZXJUTDc1cS16bndleEFwT3YwMUt3?oc=5",
+      "published_ts": 1795648140,
+      "published_label": "2026.11.26"
     },
     {
       "id": "3b9f26ba5fbd22fa",
@@ -1224,15 +1242,6 @@
       "species": "갈색거저리"
     },
     {
-      "id": "fccda1f14027cacc",
-      "category": "일반곤충",
-      "title": "강원도 자연환경연구공원서 17일 '곤충체험'…생물다양성 이해",
-      "source": "연합뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBYNW0xMHdVUzI5YVV3ajRWUGZxdFlLb0Q3Wk50TFhYT2NMblBzQXJWRzV3SFRQbmRUcEExb2xzOFJzd29PT1pjVm9SdFhYVEl2bWlaal95VE1QbTTSAWBBVV95cUxNUUxlcTlBbjBKMXZtZjdfelpXYXBIeTkxRXBMSVBkLTByQ0hVbkxUcTk2QVdaNEhuXzJCcGltSkNsN0dYcF94XzVhR3JFWXYtZWdvOHRxaFVVWWZ6WTFXM2g?oc=5",
-      "published_ts": 1791270000,
-      "published_label": "2026.10.06"
-    },
-    {
       "id": "d00eb6524a6f61c1",
       "category": "식용곤충",
       "title": "[전문가의 눈] ‘개미사건’과 식용곤충산업",
@@ -1269,24 +1278,6 @@
       "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPbGxrbEJsOEJaZ0hHa1NuTExOSng1cUdLWl9BbkZLdlRFUnhJLUJPbUVWX3RLaXFMT0Z1aEttMnhjQ2tOLTkzS21MRGhEdWFuN2JvUU1fUGFSbnBRZU1BR0dzM0tEdVlCcjF0cW9BNi10Q1R3WVdxUGVaMWIwMllncUFTTzRXcVl5MVE?oc=5",
       "published_ts": 1790751600,
       "published_label": "2026.09.30"
-    },
-    {
-      "id": "51f92db595773506",
-      "category": "일반곤충",
-      "title": "“넓적 사슴벌레야, 청정 영월서 행복해~” 곤충도 방사한다..살아있는 생물학습도감 되찾기[함영훈의 멋·맛·쉼]",
-      "source": "헤럴드경제",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBmVzFZdVZaeThDUkYyZWtqSU51TXpUTFNVajZZVUF1QnR1SF9UNk1TdGlkSFA1dmJ4NGJJOGpJeDBITTlXNnlHQWRJZHJ4dnNOczF5RUpB?oc=5",
-      "published_ts": 1790665200,
-      "published_label": "2026.09.29"
-    },
-    {
-      "id": "05d3e9453d2e7798",
-      "category": "해외 동향",
-      "title": "‘Lovebug Recipe’ Appears … Is the Age of Edible Insects Really Coming?",
-      "source": "헬스조선",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQeFdfMUVBZl9yUzN0ODNtbWdUVEhZTlhrQzRZMU1uRlFaNmhMWDRyajh1cGJBaW44VV9oVmlwRUxBc1NqRU4zY2Z0RV9uZU5CMmZhdGx5UkNtTU1WYnhMTHR6NU5wTmEwTUdJYjZzOUpLY2RmX0NTNVFSQ1NJdDdXcDVvWDF5eXBsMUE?oc=5",
-      "published_ts": 1790665200,
-      "published_label": "2026.09.29"
     },
     {
       "id": "d8c854749beda125",
@@ -1445,6 +1436,15 @@
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUWlJdVVoOWRyaEhaN2hXQWdQYl8yNlo1REQ4RGpUWHNRQUdzY1lmWHRQZ3lGU2N3Y2MwRFNDUlY0ZlZGb2pBaHh0VkZxVlhtYmhMSi1KNkZMejk3QlRXU2RUQmdzWENmcHVBSkIwSUV1LWZIRm9hM053bWF3TGpyU0tHaHp1TmZvZ2RHTm9hSmxDY3VsTmx4eDE1aE01WUpLZjdORDNoVmtDOHBBOEE?oc=5",
       "published_ts": 1787641200,
       "published_label": "2026.08.25"
+    },
+    {
+      "id": "0a0828b8864404df",
+      "category": "해외 동향",
+      "title": "IAEA research project to develop hazard detection for edible insects",
+      "source": "American Nuclear Society -- ANS",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNOWY1LTNTZHo4Z1hnaEI1Tm5lM0dwYlpqUmxVLThKdHlDYUhvQ3pKMDk2bS1POFAzb29NZWVTSkpDcm1mc1I4TEtyYUp4Y2UtMEppcDlIN010M01xVjJRd2NsU3h1cTlrcG5mOVdhaEV4OTFSYmZOU0dkaXNuM2Jtd3ZqWFNwenFOSUlqOEhKR2FKQUphREdNWEtudjNQWVBGUUNXRGRmODZzdGRiejR5STk5eHR3dDgyZXc?oc=5",
+      "published_ts": 1787295600,
+      "published_label": "2026.08.21"
     },
     {
       "id": "16eac9241d017808",
