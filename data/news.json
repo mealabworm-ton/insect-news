@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026.12.13 05:23",
+  "updated_at": "2026.12.13 07:23",
   "articles": [
     {
       "id": "9749eb6f6211450a",
@@ -340,17 +340,8 @@
       "category": "대체식품",
       "title": "\"대체단백질 원료 국산화\"…익산 푸드테크 연구센터 개관",
       "source": "뉴시스",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBVOEpKOURFWng4UVpweU5hLUg5Vlh5eGcxR1VIN3RJSlh3NlpjM0Q0bzcwUlliSlI3WkJ1aXpOMWREYS1PTkhGamNnSjhVQnFTb1ViRHNldXk4UV9YY19SNGhwWl9BUHpPQ3hvRm96WGI2M1JTZUExZ9IBeEFVX3lxTFBVOEpKOURFWng4UVpweU5hLUg5Vlh5eGcxR1VIN3RJSlh3NlpjM0Q0bzcwUlliSlI3WkJ1aXpOMWREYS1PTkhGamNnSjhVQnFTb1ViRHNldXk4UV9YY19SNGhwWl9BUHpPQ3hvRm96WGI2M1JTZUExZw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9BUGp5WWRSUUt3MktkUTgtTEp0dE1wT2J5bzhfR3k2Qjd2RTdyc0hLSDk0ZDU4c0lfQ1lMcjF6b0FFZjlObExGYTBmdWJJM0Focno1QjJlMjN0RHQ0WDRZRdIBeEFVX3lxTFBVOEpKOURFWng4UVpweU5hLUg5Vlh5eGcxR1VIN3RJSlh3NlpjM0Q0bzcwUlliSlI3WkJ1aXpOMWREYS1PTkhGamNnSjhVQnFTb1ViRHNldXk4UV9YY19SNGhwWl9BUHpPQ3hvRm96WGI2M1JTZUExZw?oc=5",
       "published_ts": 1796804580,
-      "published_label": "2026.12.09"
-    },
-    {
-      "id": "8f0ffc23cb477843",
-      "category": "대체식품",
-      "title": "식물성 대체식품 연구·실증 거점 ‘익산 푸드테크 연구지원센터’ 문 열었다",
-      "source": "전북도민일보",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNbGRnc0FkT3Y1S05QNldVUWk0MUt3NjVxVlEtWGNybHdOTUJSYWgwS2ZxeFVFcnZQUTRlUXlJZ1BTcVNHOWszQ0UtcVVLNnY0SnRNcXpMWTJ3R2xRcmUyeC02aE4ycHZ5cUprZk5rSzVFQVpDbFlMZDJCbGtRa1hKZ2I5T2RlakduWWEzekRNTTc3T2M?oc=5",
-      "published_ts": 1796804040,
       "published_label": "2026.12.09"
     },
     {
@@ -608,6 +599,15 @@
       "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE5qMVZkS1F1NkZvdmkzeDlISEM4S0o5bTE2dTBoUnhMY1hJcmlGM0NoMXRXWGJwVlBIT056QUxmVlo?oc=5",
       "published_ts": 1796435812,
       "published_label": "2026.12.05"
+    },
+    {
+      "id": "a412bd50937e9cda",
+      "category": "대체식품",
+      "title": "산업부, 배양육 7년 연구성과 공개…후속 실증·사업화 추진",
+      "source": "푸드투데이",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9zUnpvNFBxNURrNEhhQVY0Ql9rSDEyTk9OYnlNM1dmVGUwV1kwY2VySWZpYVdkMlVxMW12OEFXeVg4LVR4ZF9TRFo2aExYSFkwOEV5OGQxdGgzMXZuNG9wa2ZZQzh5Zw?oc=5",
+      "published_ts": 1796373815,
+      "published_label": "2026.12.04"
     },
     {
       "id": "73e8efa0021ad459",
@@ -1084,6 +1084,16 @@
       "species": "갈색거저리"
     },
     {
+      "id": "b7b8d78263ca027d",
+      "category": "식용곤충",
+      "title": "​‘식용곤충 사육도 해썹’…여주 밀웜나라, 전국 최초 생산단계 안전인증",
+      "source": "경기신문",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE4yMW9vUnRmcnlRLTZEZjBHUGxhMmloUFdzeWZVWXBuRnAxTDZWX0I0WGFiM1MyQ2p0UTJqWlRmSi1WMTlISXVWN2MxdGtrd0F6SXZVS21aYkhFRGZBNXFhQ1lR?oc=5",
+      "published_ts": 1793257200,
+      "published_label": "2026.10.29",
+      "species": "갈색거저리"
+    },
+    {
       "id": "244b4c1fd76a14dd",
       "category": "식용곤충",
       "title": "전남광주통합특별시농업기술원, 고소애·콩 단백질로 대체육 함박스테이크 개발",
@@ -1260,16 +1270,6 @@
       "published_label": "2026.10.01"
     },
     {
-      "id": "5c47ddccf0105325",
-      "category": "식용곤충",
-      "title": "고소애, ‘근력 유지’ 기능성 인정",
-      "source": "대한급식신문",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE94dTB6RmptRWQ5bVlPRWFmWll5WS0xUnh2MmwtdmFBanBkLWMxeHRCSTEzQVZNNGs0R2ZmYTQzT3NNZGJmcE1qZ1ByWjdaazlzam1Td1BkRW1YNE8zVFczTU0xRUllUV9G?oc=5",
-      "published_ts": 1790751600,
-      "published_label": "2026.09.30",
-      "species": "갈색거저리"
-    },
-    {
       "id": "54008daa49a55c2a",
       "category": "해외 동향",
       "title": "“70% Protein Content” Migratory Locust Listed as Korea’s 10th Edible Insect",
@@ -1380,6 +1380,16 @@
       "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1oRm9pekhPQ1VZT1pjTnlDVEVZa21udEhQbTUzZ2hNTV9sQk9oMlZVUWZ0azRDRGppS2tsYy00YmtoaVg4d2tmRzhoNXBFRzBxUEswSThwV3JybUlvMUxVUTMzVXg1YXpwOGNZ?oc=5",
       "published_ts": 1788937200,
       "published_label": "2026.09.09"
+    },
+    {
+      "id": "84d53d3f7fb7c24d",
+      "category": "식용곤충",
+      "title": "식용곤충도 AI와로봇이 맡는다",
+      "source": "대한급식신문",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9kWk02LTFXSExDaG4ycERnWHRQbnpwZWhOeGNfM3J1MjQyZ184UERwVmYxR085X05rN0JIaXdJbXVpenY1RlQxMi03M2FGUHphVEwtaC1kTzJNS2JSRnVoZU5XcUFlQ3hQZ2c?oc=5",
+      "published_ts": 1788937200,
+      "published_label": "2026.09.09",
+      "species": ""
     },
     {
       "id": "aedd21881da1ce34",
@@ -1584,16 +1594,6 @@
       "species": "수벌번데기"
     },
     {
-      "id": "667140fc90e0f8fb",
-      "category": "식용곤충",
-      "title": "버려지던 수벌번데기, 양봉농가 새로운 소득원으로 변신",
-      "source": "뉴시스",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE80YlI5Qmh0VDlYSm9QNXN1TE83dHozaE1lNXRnYmZFRUR3cEYyeGljWHdLRGZGTkhHOXRyWldxbVpLcGhHZ1ZWc25sRENMRy05NE9MWWtLeC0wYmFvbm5YONIBeEFVX3lxTE8taEQ0WGtwQTR5bGswQ3o3cE10MjRkMVZVbmx6TElVeERDX0Z1UkktV3hIbURWMENaYkg1Ukg5QjF1SkxfY0w0VG9SbmIxQ2N0WUZwNGF5ZFU1Q3QzOWo5TFFhak1PTVFDeTBqODdFWlJCTVdqRTBGdg?oc=5",
-      "published_ts": 1775977200,
-      "published_label": "2026.04.12",
-      "species": "수벌번데기"
-    },
-    {
       "id": "bec105ab82198392",
       "category": "식용곤충",
       "title": "‘쌍별’ 독점 파충류 먹이 곤충 시장에 제주 자생 ‘뚱보’ 도전장",
@@ -1602,16 +1602,6 @@
       "published_ts": 1769414400,
       "published_label": "2026.01.26",
       "species": "쌍별귀뚜라미"
-    },
-    {
-      "id": "7cb08a4beca9b64c",
-      "category": "식용곤충",
-      "title": "[농진청] 사료 곤충 ‘뚱보귀뚜라미’ 실내 사육",
-      "source": "월간친환경",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1ab3N2YzJiSlpja2RudTJGZ3VNYUlpT3VDNHBjWDBod1hvaDRDb09xcUczNDBJemJsWENiU2NwcGw4aUJQcHM5NmRLQ25mb1RsRUJ4TkJCcDFNUU9SeTdhbThiZENqcjNEaVpmblYtYzZvZw?oc=5",
-      "published_ts": 1769155200,
-      "published_label": "2026.01.23",
-      "species": ""
     },
     {
       "id": "dfe86edd0eac1706",
@@ -1632,6 +1622,16 @@
       "published_ts": 1768896000,
       "published_label": "2026.01.20",
       "species": "쌍별귀뚜라미"
+    },
+    {
+      "id": "60da11037a6a2367",
+      "category": "식용곤충",
+      "title": "수벌번데기 분말 고령층 근육 개선 효과",
+      "source": "농업인신문",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE92NDFOMEFGZHBXYUp5UDctZ0Jac3huV0plUTNYckVuc3I4NXRtUHRDRHo1TVY3a3ppNW5BWXdvckwwNDJjY2hPS0NNX0h2OFpTMUdid1FrZmZnRU1xSFRRektXb01kZ1NKczNQQWZB?oc=5",
+      "published_ts": 1764921600,
+      "published_label": "2025.12.05",
+      "species": "수벌번데기"
     },
     {
       "id": "4260a3735c93d323",
