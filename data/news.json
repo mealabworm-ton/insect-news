@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026.12.12 13:23",
+  "updated_at": "2026.12.12 15:23",
   "articles": [
     {
       "id": "814acbbe68768e25",
@@ -9,6 +9,16 @@
       "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9EVXBJRHo5Ti0zTF9xMnFuWFVmRjVJUVV0bnJHMEZaNkFtYkdxMnF4LUtvdW82cEE3ajYwLWFlUWVabGJwV3BoeWw0MmtteHJWbUxnYnhIWUE5WDYtMWxoMlNYUF9ycm84OXc?oc=5",
       "published_ts": 1797046368,
       "published_label": "2026.12.12"
+    },
+    {
+      "id": "08ff12e507729740",
+      "category": "식용곤충",
+      "title": "한국식품안전관리인증원, 미래 먹거리 ‘식용곤충’의 안전성을 사육단계부터 확보...올해 최초 5개소 인증",
+      "source": "청주일보",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1GbVoxeDFodUNQQWxHTnlCa2lDWmdvODFHWVU5anRlVC1WNWhQVFRieThvOG1yX2xDYlZjc3JIZG1GYjdaYnJqYnJrLW5zRWFta3ZGdi1iVGZaSUd6WDJHaFhUWVZxb2doQ1E?oc=5",
+      "published_ts": 1797045161,
+      "published_label": "2026.12.12",
+      "species": ""
     },
     {
       "id": "b7f7ebc03ab3d2d6",
@@ -122,16 +132,6 @@
       "source": "푸드투데이",
       "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5WblVYeXRkVFYycGJsWGI5Yy16U1pTME1qRHNUUnZvQnlxOG9zWTVtcTFvUFhzVkR2dlN3ak1fR28xTmo1OXNjY20wV1ZoR0ZqNU1DcEFkZjd0NThydDdEcFFNWml4dw?oc=5",
       "published_ts": 1796952269,
-      "published_label": "2026.12.11",
-      "species": ""
-    },
-    {
-      "id": "b418c03cd96854ec",
-      "category": "식용곤충",
-      "title": "한국식품안전관리인증원, 미래 먹거리 ‘식용곤충’의 안전성을 사육단계부터 확보...올해 최초 5개소 인증",
-      "source": "시사코리아",
-      "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9kWm8zZHZoWGdyQlloWURGUVV2Q3ZWNlhqazZpWnhjcUNWdmk0SGxyX1E3MUQwbkVUYWFoTWIxWmJLS180cHc?oc=5",
-      "published_ts": 1796951940,
       "published_label": "2026.12.11",
       "species": ""
     },
@@ -322,7 +322,7 @@
       "category": "대체식품",
       "title": "전북도, 식물성 대체식품 산업 거점 구축… 원료 국산화 추진",
       "source": "전라일보",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9UWEZWT0ZKS1hJeDIwMkNJd2RzRGtaQ2xuNGlLTlRwby1IUGFvaE1NU2JlYU5mZmtOLV9nRy1pQlF6ejZDOEszQ3dXTlZUdF9kWjJPcG9XVjZtWF9FNUx6ZjZXUTB2ZlRhVC0zYtIBcEFVX3lxTE01ZkR1dTdlbFhud1IzR09VN0ZMTzZoNGVTYjg2dkpnOTE5TkZBdmFNVGVPVVg3bk5JczRDU1liUzEzN3U1a0E5bGUyUTlyc2w1clFRWjBsSGlJd2E0a1BBVkNaM0Q0UXBwOG1uQ01VXzc?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB2R3NBRldfOFRvOWFVeUlYbWpTd0xyaElhSlFWY1FJWUV1ckdIR0NJbEJIb2xYMktYd2ptMDZZWGxuRzhCNDFfZjVINnktVTRBam40WVFjTVlvYUlpYnZtenZmR0Z2dlhITkpXUnZ30gFwQVVfeXFMTTVmRHV1N2VsWG53UjNHT1U3RkxPNmg0ZVNiODZ2Smc5MTlORkF2YU1UZU9VWDduTklzNENTWWJTMTM3dTVrQTlsZTJROXJzbDVyUVFaMGxIaUl3YTRrUEFWQ1ozRDRRcHA4bW5DTVVfNw?oc=5",
       "published_ts": 1796806472,
       "published_label": "2026.12.09"
     },
@@ -1001,16 +1001,6 @@
       "species": ""
     },
     {
-      "id": "43a6e25a23aafb72",
-      "category": "식용곤충",
-      "title": "여주 ‘밀웜나라’, 식용곤충 첫 HACCP 인증",
-      "source": "한국농어민신문",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9YOFF0YXRJS0IwVXNyeW9QcGdsRFNOVkc4VWc1T3QtVnFTUDMzRndfMmZWREVIdXg1NnlPVzZhUXgwcjFSc3hqbTVyamNLWE1kZ3JtN3ZfOWQyakZ0S0cxSXI0cVFBRDFpRDhDWg?oc=5",
-      "published_ts": 1793692800,
-      "published_label": "2026.11.03",
-      "species": "갈색거저리"
-    },
-    {
       "id": "5ff792572d74a55c",
       "category": "일반곤충",
       "title": "비단벌레·바구미 등 희귀곤충 다 모였다",
@@ -1260,6 +1250,16 @@
       "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOaXZwXzh5OFFWOThwT1FkNzZ3Z3VnUkd0Qmd6cE1EVl9LN3hHSjVQb1dvd0I2dE9iWms2MW5IekpqNTI0U0JjbjByZlYyZWdfdElkT295Y0F2MnVFVFNKeGRscjVMd2MxUjBZVlRpMWpXUHBHRlJaVjRUN0loSDB4ODJpcERHQ2pVcDRpZGlRQnpockIwdTVtdDlQYm5QaFpaS1dwS3h2bkI4cWVNYmR6SHhaRHBJWkRpNTQzVVFKalJ3cUZJUWI2X2RFajRabGpvQVhMYXI2VVE2QzA?oc=5",
       "published_ts": 1790838000,
       "published_label": "2026.10.01"
+    },
+    {
+      "id": "5c47ddccf0105325",
+      "category": "식용곤충",
+      "title": "고소애, ‘근력 유지’ 기능성 인정",
+      "source": "대한급식신문",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE94dTB6RmptRWQ5bVlPRWFmWll5WS0xUnh2MmwtdmFBanBkLWMxeHRCSTEzQVZNNGs0R2ZmYTQzT3NNZGJmcE1qZ1ByWjdaazlzam1Td1BkRW1YNE8zVFczTU0xRUllUV9G?oc=5",
+      "published_ts": 1790751600,
+      "published_label": "2026.09.30",
+      "species": "갈색거저리"
     },
     {
       "id": "54008daa49a55c2a",
