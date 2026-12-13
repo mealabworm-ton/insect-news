@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026.12.13 23:23",
+  "updated_at": "2026.12.14 01:23",
   "articles": [
     {
       "id": "967c8eb2d77bf914",
@@ -241,7 +241,7 @@
       "category": "식용곤충",
       "title": "식용곤충 안전성 사육단계서 검증…5개 농가 첫 인증",
       "source": "식약일보",
-      "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE05b0kzWktXZWZJU204NVBVT25fTzNhaTNDbERiQWpNWlVhelBmSnBfRHhyeE5ORzc3N3FOOG0tZlE?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1makMzaVVpV3RsbGlocXRjbGZxX2RyRXY3ZEZBenFqQXQtQ3k4T2hBTHNJbnkwZjlNMGJJ?oc=5",
       "published_ts": 1796951340,
       "published_label": "2026.12.11",
       "species": ""
@@ -398,15 +398,6 @@
       "source": "천지일보",
       "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE10cmp3eWlpVUd3WjFOOE1TUm0yaTVxQ1M3VmYyMWYwc1ZmMmlWQU5fQklTQ3dFRm9JNmNZcllwRGNYLW81VUlyV1I3S3R1NEh2WEZyUkJTTENPcU5YblVzMno5RzVuWEUwbHc?oc=5",
       "published_ts": 1796811300,
-      "published_label": "2026.12.09"
-    },
-    {
-      "id": "07d177d5b97a0d83",
-      "category": "대체식품",
-      "title": "푸드테크연구지원센터 준공식… 식물성 대체식품 핵심거점",
-      "source": "전북중앙",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE03RDZveGlXMTczRzNqMm0xRlBqNklxT1RUNnE0d2JoYnZzRzBXOHNOS2NjSTA1SWh5UHVLalAtaHJEeGxKSjh2eXV1bi1iSGtobFJfMnVJTkhISnI0SHVDQ0JVTGg4djjSAWtBVV95cUxOY1ZlRzhTQV9adkM0WERaQzdhNUZnUDdKYmRCMVI1cEwycER4S0o3MkFsaVNBeXNhVTZ2SEVCcjJ5WHUwMGM0RnRBTC1SYVVnR0w5QXpQR3hJelVlT0JodEJqeXloOEd0UzQxTQ?oc=5",
-      "published_ts": 1796808897,
       "published_label": "2026.12.09"
     },
     {
@@ -572,6 +563,15 @@
       "published_label": "2026.12.07"
     },
     {
+      "id": "14a6475ce1bd5401",
+      "category": "대체식품",
+      "title": "식물성 대체식품 개발 연구센터 준공…식품진흥원, 국가식품클러스터 내 조성",
+      "source": "부산일보",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1IRDZDYTV4U2p0blh5NEZSUXFjUWdkUGNLODE0VlV3TWJfSjFBdWd0Z2FHNHJrRHY1clMtZzZobFBiZ2M1dExEaWFkc2xlXzNINEVyd0w0eXNoN251cFRJZXpNcjVCQmZXUEdxZi15eFRQbzFU?oc=5",
+      "published_ts": 1796633534,
+      "published_label": "2026.12.07"
+    },
+    {
       "id": "b142f1a303cffa62",
       "category": "해외 동향",
       "title": "Entumoro Turns Food Waste Into Fish Feed With Insect Protein",
@@ -579,6 +579,16 @@
       "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1vdXRmYzVfSzk1M1B1TVA1OHc2a3o0WkRPRWFLcG5lSHJ0NWxOclhYQzRsUHNKejVscUI2QjdpTlYtckdqS0I3WFQ3eVJoTHd3QnZR?oc=5",
       "published_ts": 1796609612,
       "published_label": "2026.12.07"
+    },
+    {
+      "id": "9dfe8e16ed9a21fb",
+      "category": "식용곤충",
+      "title": "음식물 폐기물을 양어사료로…엔투모로, 곤충 단백질로 사료 시장 바꾼다",
+      "source": "매일경제",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE11c0hjS0tTSHJBaWxWV2VpeUUxWlBxS2FqTDZhT3E4YmxMYXhTY2ZIbzU2S3A4R1ZSMzRmekowbjFSM2JIT0p6eVNLMGpnM0I2ZWVqdFVB?oc=5",
+      "published_ts": 1796609612,
+      "published_label": "2026.12.07",
+      "species": ""
     },
     {
       "id": "2490e0cfe9e45f0f",
@@ -602,12 +612,13 @@
     },
     {
       "id": "418d58daef96830b",
-      "category": "곤충산업·정책",
+      "category": "식용곤충",
       "title": "차세대 사료 원료로 뜨는 곤충…건기식 소재로 영토 넓힌다",
       "source": "한국경제",
       "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5rR0FnQmFaVkN6eFU3eG0tNG5zRWJkMDNrcHRnZjNwVDZIYzlRODN3b0hSVkNISmpHcm8yQXp5LVYwUWVJRmhJWENYUjdUMVJyRXF5VXBEZUI5QQ?oc=5",
       "published_ts": 1796546181,
-      "published_label": "2026.12.06"
+      "published_label": "2026.12.06",
+      "species": ""
     },
     {
       "id": "018d5526c2cf4fa1",
@@ -738,16 +749,6 @@
       "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNcmU3RzRJdHdqTW9lek9WTGg2eUYwRkwzTDdscGlGU09wTWJtSDl2S2sxbmRVa2diMHk2aU5BVEZPV1Vqa0plQ21UejZaOXVQU3MzYUYyVFhTb094b1plSFZ4aXdjWHlSMkl6MmFqTl93WEFIVFNrM3J0OVZONWxaZnNEZmtfLWNt?oc=5",
       "published_ts": 1794988800,
       "published_label": "2026.11.18"
-    },
-    {
-      "id": "0cce00fee1e65994",
-      "category": "식용곤충",
-      "title": "김명우 시의원 “곤충식품, 상품 개발 넘어 농가 소득으로 이어져야”",
-      "source": "담양군민신문",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1xenk2Qm1zY2FoTzR6WlE5OTJtV0l1UEs5aUNDMi04QzZZcXZIdTlVTjlXc3dpWk9JQnNuR3kyVzdNTEJNbi1uQ0VBYTJhbDE0eWo5WVZhMXg0Q1IzTUctSUxkcm9wZ3ItbWc?oc=5",
-      "published_ts": 1794902400,
-      "published_label": "2026.11.17",
-      "species": ""
     },
     {
       "id": "c29c4952474f50ce",
@@ -898,15 +899,6 @@
       "published_label": "2026.11.10"
     },
     {
-      "id": "e4d7a57f12b720df",
-      "category": "곤충산업·정책",
-      "title": "곤충산업 591억 규모로 성장세 … 사료용 '등애등에' 식용 '고소애' 견인",
-      "source": "뉴데일리 경제",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE15UTdhbFJVczQxTmVQeFczT1N1MmMxeXdTX2p6eVZ6TWN1cE9Hb202eVBEN3RZbnFXc2xfc01HNV9YeThSWVBMcXRsWVBLQTBqNkJ3dEJ2cm1Uc0E1Ums4bHJLeTQ0dzdXN1o1WkVrTzRDWVVtb2pRY3A0b9IBgAFBVV95cUxQaWhZN0dFSDEwdVM3WkNXNGttcjRuQWR4cmROellFQWNRN1NvY3NzVFJILVFiVUZmbllWM2owRkpoT3BJd1N5czJMdzh5ajRwMFY3dVRBSGNZSS1oNU9FeVc0SGU3Z3VXdTg0UWFuV01zdEJMampvUGtQOVdFODBzMQ?oc=5",
-      "published_ts": 1794211200,
-      "published_label": "2026.11.09"
-    },
-    {
       "id": "e23fe7a0f929e899",
       "category": "곤충산업·정책",
       "title": "사료용 곤충 '동애등에' 판매액 65% 급증…곤충산업 매출 1위 등극",
@@ -958,6 +950,15 @@
       "title": "591억 원으로 커진 곤충산업…식용·사료용이 62%",
       "source": "데이터뉴스",
       "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1PRjk2OUY5WWxhV3J4blFWX3VNeDg2N3BQSDdTX2I0QXJTYU94WTdDVFBuTkluQldUNElJVUF4WjZ4cXNkM2pfaUJTMElST2lVb3lWUlFFVjVldldWRHB2ZlhNYTQ?oc=5",
+      "published_ts": 1794211200,
+      "published_label": "2026.11.09"
+    },
+    {
+      "id": "82c3e15ff197b51e",
+      "category": "곤충산업·정책",
+      "title": "작년 곤충산업 591억원…사료용 ‘동애등에’ 식용 ‘고소애’ 성장세",
+      "source": "부산일보",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9OMlRkRXJNaW1hZkFjcllSRHVnclAyTndIYWgzdzRHVnRsWmJCWkZhVDBCWVZYT1BCc3VuYkJVVlBUMElvRjZneU43LXAxeHFBQ0F4RzhFYnNyMUJtQ1l3T3ZMM1QxNkFzSkFWejVXWUhSbjd6?oc=5",
       "published_ts": 1794211200,
       "published_label": "2026.11.09"
     },
@@ -1204,15 +1205,6 @@
       "published_label": "2026.10.18"
     },
     {
-      "id": "df29e4aa566771ab",
-      "category": "일반곤충",
-      "title": "[독자 한마당/동시] 넓적사슴벌레",
-      "source": "어린이동아",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1tQTN0MUE3M2JRV2VtclZjeWxxXzA4Yk02MV9ScTROSFJ6NUhkUkdoajBiQ0V5UXlUWGNuUnktOXRKS242MXdOUTBURnRzVVdYTDN6VUFsR0RBQzdpb25senlvM0ZoblZT?oc=5",
-      "published_ts": 1792047600,
-      "published_label": "2026.10.15"
-    },
-    {
       "id": "75b887c38396f6cd",
       "category": "해외 동향",
       "title": "Edible Insects Market Size, Share, Trends, Growth Analysis [2035]",
@@ -1237,6 +1229,15 @@
       "title": "강원도 자연환경연구공원, 17일 곤충체험 행사 ::::: 기사",
       "source": "춘천MBC",
       "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1Tck90YkppSUQ4dXRQdXAta21ickRERzF4emVKNlEzSngxSENaa1dZZFJrZXVYaUlvSFZYTWRueWE4QVlyYm45R2VfdExENzVRZmZxSE1vd1I?oc=5",
+      "published_ts": 1791529200,
+      "published_label": "2026.10.09"
+    },
+    {
+      "id": "a96b78a5ffd03c34",
+      "category": "일반곤충",
+      "title": "'곤충을 그리면, 지구가 보인다'...어린이의 눈과 생각으로 그린 곤충",
+      "source": "양평시민의소리",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1QVm80RUlLcWd2ZDBNd1k3M2V2S2xMX1daMVQzNzJsT05XZjdmRG51Y2lCcGJabFBYZGpyNWQxeTY2c0V0cjZfaWNqd2QyenR3TWtjMXpzVUJXNlN4U1V1OG15blZnUUU?oc=5",
       "published_ts": 1791529200,
       "published_label": "2026.10.09"
     },
@@ -1338,7 +1339,7 @@
       "category": "식용곤충",
       "title": "‘밤꿀ㆍ수벌번데기’로 차린 한가위 별미 한상",
       "source": "우리문화신문",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5xZmR6eXo5VU1FQjhWb2JSaml5OTBFMjQ3N2FPQUZ3SllnVzJVYWpNT1hCSmhiTkZES1dLZkV4TFJhb2hmYzhaekg1NW9FTUdIdzQ3VFlMMkpGaVdPN2JVd3ZyQTk?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5Ma05yZUVqSlBDQWcxcGtOam1fRDQzbFVKcFJ4MklCZWt4VUc5NFBVTXFvNnpXbXlQYndUcXcxdTd2a2NRY0ktamRoTzlENEFSeGRWMFNVTWt0TzlEWTdDM3ZIZHAydjA?oc=5",
       "published_ts": 1789196400,
       "published_label": "2026.09.12",
       "species": "수벌번데기"
@@ -1604,6 +1605,15 @@
       "species": ""
     },
     {
+      "id": "a54a97037ade127e",
+      "category": "곤충산업·정책",
+      "title": "폐기물 없는 스마트팜, 여주에서 시작된 순환경제",
+      "source": "에너지경제신문",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5PcDUxNWZSajl3bU9oM3MtM19IZElWdm1rb2c2dDVLdFFmd3FvODFHSXprUUxSdndiNnpRM0xpdEljdHZIV3Nwa1Y3VGtDM2lGbllvV2piM2tDaW8?oc=5",
+      "published_ts": 1769068800,
+      "published_label": "2026.01.22"
+    },
+    {
       "id": "fdcf05167fbebc36",
       "category": "식용곤충",
       "title": "농진청, 뚱보귀뚜라미 발굴…파충류 먹이 귀뚜라미 편중 완화 추진",
@@ -1622,16 +1632,6 @@
       "published_ts": 1768896000,
       "published_label": "2026.01.20",
       "species": "쌍별귀뚜라미"
-    },
-    {
-      "id": "6848a3a22bd474ee",
-      "category": "식용곤충",
-      "title": "농진청, 토종 '뚱보귀뚜라미' 상용화 속도…파충류 먹이용 쏠림 해소",
-      "source": "뉴시스",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE84NHg0SGwwa2pMdTJIZzE2Si1kOFUxUjZWTm9ybnZ0NkEySEt4andTaDhjanRzQmNxbVR3MWowMzB4WjNOdDVta0dmaVRRZ3RianJ1OEJYcEstbi1UM1FXZdIBeEFVX3lxTE5iQVE0Y2FNaVJBSUJ0MS1tOHNwR1hfak1YVl9WMGVBM1NRbmxKYmt4Wm0xMHBGMThhZi1zMnhycTdkU3loMWV5SHFXUEhEVkExTzQ2T2dISmQ0NlVmb25IaTNHQUl6ZXdjLU5lNkkzODdXRXVMTGx6OQ?oc=5",
-      "published_ts": 1768896000,
-      "published_label": "2026.01.20",
-      "species": ""
     },
     {
       "id": "40491dc5329ecc43",
