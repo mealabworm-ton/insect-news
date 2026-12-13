@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026.12.13 19:23",
+  "updated_at": "2026.12.13 21:23",
   "articles": [
     {
       "id": "62066c83af8d5873",
@@ -8,6 +8,15 @@
       "source": "경북일보",
       "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBGN253Z2JwOGJNVFYxQlVCMVJkVUladGdFOTVpRUQ3RTJwT0lWamVicW1UaFRaTkxkS1ZPaFU4am12SGc5SFpJVDVaSExKdFFZdk1WZXQ2SV8zWE44V3V3YmVKWU1nOHUxUTk1OUJyTQ?oc=5",
       "published_ts": 1797150831,
+      "published_label": "2026.12.13"
+    },
+    {
+      "id": "137c5e39a22a48a5",
+      "category": "대체식품",
+      "title": "포항시, 대체식품산업 글로벌 포럼 개최…미래식품산업 성장 모색",
+      "source": "대한투데이",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1EOFQ0ZXBzQlhtalFsaGwzamtfc3d3MFNuOU1yS2hhU01NSnFVdURqS3dmVnlGV0RTakdmd1BjLTVoVF9pcUl1Tmx5ZHd3Xy1UTS1PMjJmZFUxUmxZWmRyWi04UVRuaXk1U1E?oc=5",
+      "published_ts": 1797148477,
       "published_label": "2026.12.13"
     },
     {
@@ -35,15 +44,6 @@
       "source": "전북중앙",
       "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5LY2lXM2hUcTRMNFYzMXAtR0JlOEFxOXVEcUlRVVdvSFR2dFgtX09VTWVFa1M1d2wwTGdoTUs3OUpoX0VabE9yS1FBSGJJbVZlRGhBRUpNODFqVTE2TzYwSzJQajlBa1RXVWpz0gFrQVVfeXFMTktjaVczaFRxNEw0VjMxcC1HQmU4QXE5dURxSVFVV29IVHZ0WC1fT1VNZUVrUzV3bDBMZ2hNSzc5SmhfRVpsT3JLUUFIYkltVmVEaEFFSk04MWpVMTZPNjBLMlBqOUFrVFdVanM?oc=5",
       "published_ts": 1797145084,
-      "published_label": "2026.12.13"
-    },
-    {
-      "id": "f3d44d77c1de027a",
-      "category": "대체식품",
-      "title": "포항시, 제4회 대체식품산업 글로벌 포럼 열고 푸드테크 전략 모색",
-      "source": "글로벌경제신문",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5BbDFyVW1ub2JmR0YwallTZzdrMUVpUkFoQTdfNXYyT2c1WTdHMEVWeTg4Ni0tSnMzODFNZTViTGNtNHcxVkhNQjRKNE41R0RJOWJMa3pMMExPaDF3TjVqRGtQYXV1OE9UWjZtbXU4bGzSAXBBVV95cUxOQWwxclVtbm9iZkdGMGpZU2c3azFFaVJBaEE3XzV2Mk9nNVk3RzBFVnk4ODYtLUpzMzgxTWU1YkxjbTR3MVZITUI0SjRONUdESTliTGt6TDBMT2gxd041akRrUGF1dThPVFo2bW11OGxs?oc=5",
-      "published_ts": 1797143993,
       "published_label": "2026.12.13"
     },
     {
@@ -273,21 +273,21 @@
       "published_label": "2026.12.10"
     },
     {
-      "id": "2e96a8a79e852390",
-      "category": "대체식품",
-      "title": "익산시, 국내 첫 식물성 대체식품 거점 준공",
-      "source": "더최고신문",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5VZXNtTk1KYXdkWnNMX05NOHZISGNiNGlhdEVkRHR5cFFxS3FLbENxTnNEQ0dST2QxbTNPR0R2MUlHaWwyTFZCaVU3WmdBTDVxUm9uOVhqSFRqWHBucFlBZlhkZG9MY0E3b0pPbtIBcEFVX3lxTE1fMGwzUDRLZ1Framphc2JHME8wcXdZa1ExRWFfcDhWVURwSExYejBYZUlCYmFsRnNTdHRTNXdpdmxTOVBXazh1eWg1eGxCRVlxVFNMNEF1SVVBYzdaWk81TXJOR1NyR3FtVlhSeVRXYm4?oc=5",
-      "published_ts": 1796873081,
-      "published_label": "2026.12.10"
-    },
-    {
       "id": "a7ecb7733b922c15",
       "category": "대체식품",
       "title": "익산에 대체육 개발 거점 들어섰다",
       "source": "세이프타임즈",
       "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9mRUl5YUxXQlh5UXNfby04ZHlQTVBYQUFYT29fRnhKcmJGNmt6NGxMSWVpSXQyeDR2X3U2N0hmeHFUS253Y05wZlNIU21pVndUdDVlOFhjYTA3UDlfT0haSDZ0ZmxIRlhOV2MySVBSTdIBc0FVX3lxTFBCc3FiN293MGxVUlVqcUVPV0NiZngwbnhDaS0xdWhMekRSVG1naVg3OEVKSXBsanc4YjRmX1hBVTljVHdIYTZVTFVfN05yanFYU204dl9ueUFFeDJJTHBreEhSSXh2WGJocVdFWVJabHhBNXM?oc=5",
       "published_ts": 1796868656,
+      "published_label": "2026.12.10"
+    },
+    {
+      "id": "e79e2d6b65389874",
+      "category": "대체식품",
+      "title": "익산시, 국내 첫 식물성 대체식품 거점 준공",
+      "source": "ecojournal.co.kr",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBGZ0RRZjV5NU9JMFFudXFmRFNkbnZKSE92dTJhY3RtcEM0alVvc2xnSXZSbFh1aHRoUFRSNk80UlNPNzZJN080TGVUNnBRdF9zM3Z1VFl1WHRhR2VRYmpBZk9wVm1fMHM5UE54NDdoMndZZw?oc=5",
+      "published_ts": 1796868073,
       "published_label": "2026.12.10"
     },
     {
@@ -517,6 +517,15 @@
       "published_label": "2026.12.09"
     },
     {
+      "id": "260606a49d8358f4",
+      "category": "대체식품",
+      "title": "전북자치도, 105억 투입 푸드테크센터 준공…대체식품 산업 육성 '본격 시동'",
+      "source": "충청뉴스큐",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBQb2xSNFpJWGRXNGl2bWU1RXl6RmtVTnF6MG9xVC11QmZvaTNKc21tT2tScmMyc0VUTFlMSmpOUmJhZFcyY1pJZnZ6eXdaZlRZUzlpVUxkQlk?oc=5",
+      "published_ts": 1796780008,
+      "published_label": "2026.12.09"
+    },
+    {
       "id": "690647e32ddba194",
       "category": "일반곤충",
       "title": "충북서 탄생한 ‘붉은장수’… 장수풍뎅이 품종 새 역사",
@@ -550,15 +559,6 @@
       "source": "아시아통신",
       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA4S1ZXZ1N5X1o0YndOXzVxb2FiSTM3eUJQSkRCOTZGTVlGbXBWYWtyZGFJTDVCN3A4eC16ZW4zMGJ6UE0xM1Z3UmtmM3RIcE1GQUw5bWtTeTJQSFE?oc=5",
       "published_ts": 1796653197,
-      "published_label": "2026.12.07"
-    },
-    {
-      "id": "14a6475ce1bd5401",
-      "category": "대체식품",
-      "title": "식물성 대체식품 개발 연구센터 준공…식품진흥원, 국가식품클러스터 내 조성",
-      "source": "부산일보",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1IRDZDYTV4U2p0blh5NEZSUXFjUWdkUGNLODE0VlV3TWJfSjFBdWd0Z2FHNHJrRHY1clMtZzZobFBiZ2M1dExEaWFkc2xlXzNINEVyd0w0eXNoN251cFRJZXpNcjVCQmZXUEdxZi15eFRQbzFU?oc=5",
-      "published_ts": 1796633534,
       "published_label": "2026.12.07"
     },
     {
