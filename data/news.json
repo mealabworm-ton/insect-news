@@ -1,6 +1,16 @@
 {
-  "updated_at": "2026.12.13 21:23",
+  "updated_at": "2026.12.13 23:23",
   "articles": [
+    {
+      "id": "967c8eb2d77bf914",
+      "category": "식용곤충",
+      "title": "식용곤충, 사육부터 안전 챙긴다",
+      "source": "대한급식신문",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5kUHU3eGJxQXJHWW1mVVpYV1dFSmdmcFlFWWFlT1ppNmF5SF85c212dWlfb3pLUFdoN2dYUVE2QWRlU0xMOWw0YXJNSWRVUDc1OEF6UnZQajI0OVBudkRGek1aYjBLTG8tNlE?oc=5",
+      "published_ts": 1797168705,
+      "published_label": "2026.12.13",
+      "species": ""
+    },
     {
       "id": "62066c83af8d5873",
       "category": "일반곤충",
@@ -231,7 +241,7 @@
       "category": "식용곤충",
       "title": "식용곤충 안전성 사육단계서 검증…5개 농가 첫 인증",
       "source": "식약일보",
-      "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1makMzaVVpV3RsbGlocXRjbGZxX2RyRXY3ZEZBenFqQXQtQ3k4T2hBTHNJbnkwZjlNMGJJ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE05b0kzWktXZWZJU204NVBVT25fTzNhaTNDbERiQWpNWlVhelBmSnBfRHhyeE5ORzc3N3FOOG0tZlE?oc=5",
       "published_ts": 1796951340,
       "published_label": "2026.12.11",
       "species": ""
@@ -569,16 +579,6 @@
       "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1vdXRmYzVfSzk1M1B1TVA1OHc2a3o0WkRPRWFLcG5lSHJ0NWxOclhYQzRsUHNKejVscUI2QjdpTlYtckdqS0I3WFQ3eVJoTHd3QnZR?oc=5",
       "published_ts": 1796609612,
       "published_label": "2026.12.07"
-    },
-    {
-      "id": "9dfe8e16ed9a21fb",
-      "category": "식용곤충",
-      "title": "음식물 폐기물을 양어사료로…엔투모로, 곤충 단백질로 사료 시장 바꾼다",
-      "source": "매일경제",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE11c0hjS0tTSHJBaWxWV2VpeUUxWlBxS2FqTDZhT3E4YmxMYXhTY2ZIbzU2S3A4R1ZSMzRmekowbjFSM2JIT0p6eVNLMGpnM0I2ZWVqdFVB?oc=5",
-      "published_ts": 1796609612,
-      "published_label": "2026.12.07",
-      "species": ""
     },
     {
       "id": "2490e0cfe9e45f0f",
@@ -1338,7 +1338,7 @@
       "category": "식용곤충",
       "title": "‘밤꿀ㆍ수벌번데기’로 차린 한가위 별미 한상",
       "source": "우리문화신문",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5Ma05yZUVqSlBDQWcxcGtOam1fRDQzbFVKcFJ4MklCZWt4VUc5NFBVTXFvNnpXbXlQYndUcXcxdTd2a2NRY0ktamRoTzlENEFSeGRWMFNVTWt0TzlEWTdDM3ZIZHAydjA?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5xZmR6eXo5VU1FQjhWb2JSaml5OTBFMjQ3N2FPQUZ3SllnVzJVYWpNT1hCSmhiTkZES1dLZkV4TFJhb2hmYzhaekg1NW9FTUdIdzQ3VFlMMkpGaVdPN2JVd3ZyQTk?oc=5",
       "published_ts": 1789196400,
       "published_label": "2026.09.12",
       "species": "수벌번데기"
@@ -1515,6 +1515,16 @@
       "species": "풀무치"
     },
     {
+      "id": "405fb90dee887eed",
+      "category": "식용곤충",
+      "title": "풀무치, 10번째 식용곤충 등재 \"단백질 불포화지방산 풍부\"",
+      "source": "소셜타임스",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1JM2ZNenNWSEljYWNBSnRSd01Qa19HSGdhYnp3X1RlRVNTWU5TaHIxTW5UZm5TTlhEM3BaQU1ZZnpObDdtdm1LNDJvRDQ1UUt5M0hkSEdYRnFkNFVoZ3gzZHRxY1BrZWFrb1g0cjRwVQ?oc=5",
+      "published_ts": 1780470000,
+      "published_label": "2026.06.03",
+      "species": "풀무치"
+    },
+    {
       "id": "f8896e6f64c45992",
       "category": "식용곤충",
       "title": "'풀무치' 일반식품 원료 등재…10번째 식용곤충 됐다",
@@ -1530,16 +1540,6 @@
       "title": "‘풀무치 초콜릿’ 나오나…메뚜기·귀뚜라미 이어 ‘식품원료’로 인정",
       "source": "한겨레",
       "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBzTUlOeXRvdWxpU3BPMVVnbXRoSHllOVA0ZElWX3h0WTRoZjEzSmRFSzJaSG1ZNElabENRbnp0NVM3Y1VDd3JYd25Ub3FSd001TGx3OEFQekR6OWxweUlYRmZsbGdxZw?oc=5",
-      "published_ts": 1780383600,
-      "published_label": "2026.06.02",
-      "species": "풀무치"
-    },
-    {
-      "id": "c8801b5f6f389e8a",
-      "category": "식용곤충",
-      "title": "‘풀무치’ 국내 10번째 식용곤충 등재",
-      "source": "세계일보",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9hQmxrNGNsdEh3VUkya1Y4MWJUU2V0cFh0QjFfTHNCLTRLTElfTjlOeV9uZVF1WjB6OTZOajNMUWdza2x4WkxHNmdJWGJiNzFXaFJKem1TbXbSAVRBVV95cUxNUzM1SVdtdVhZVHBVYUQ1OFVNcExHSGxjRno0T0g1dXFNb21tcWZkU2prd1pKOHhuSVhMbW9FV3BMX1B3R0NueFFUN2hhM1VLd0ZFbFI?oc=5",
       "published_ts": 1780383600,
       "published_label": "2026.06.02",
       "species": "풀무치"
