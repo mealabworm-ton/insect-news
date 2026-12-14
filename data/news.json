@@ -1,6 +1,15 @@
 {
-  "updated_at": "2026.12.14 11:23",
+  "updated_at": "2026.12.14 13:23",
   "articles": [
+    {
+      "id": "1391e1795b0ad59d",
+      "category": "대체식품",
+      "title": "콩 단백질 대체육, 소금물 담금 뒤 경도 낮아져",
+      "source": "비건뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1sazFyeEc0aTZKeGlrbWtNVUltQW1qQ0d1eVVwZ3lUdkNfMm9ZUGpoaFN3UDdqQ3dKS213R0s2emV0ODFzTEZuQVRhalp1cDl5OFFxU1h3M1dkcFF2dVhaa0dYUXUzZw?oc=5",
+      "published_ts": 1797219778,
+      "published_label": "2026.12.14"
+    },
     {
       "id": "9fc08de432d490a7",
       "category": "식용곤충",
@@ -36,7 +45,7 @@
       "category": "일반곤충",
       "title": "의령곤충생태학습관-국립부산과학관, 특별기획전 열어",
       "source": "LG헬로비전",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1jXzV1RGFUelkyQ2h2OFppS1QxX1ZGTER4dTZtc05YV1hnRWQ5OXl2YnIyLTRuTzQtSElDcF9jd29Hems1Z0R4bE84Y0pxZjVoaHByeTBtZjdoVGEzbjZSU0tybmd3RzFfdEJFYTVBemhtZUHSAXZBVV95cUxOeTVoU0NHMGRoRDJuaXlMRVhxNmR4RDAybDhOOVAwTFVGVzdfeFRzMVk3am8yNG1JQkdWZjhMQ3ZqczAzT3hYSGd2eGppM2IwdGVNRUNQS3NyTjFHb3VWeHFNQnBiMnN4UUJDM1NiMGprUVdmM2d3?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBIN3BVTTNOd2lUSUk0T1h2TEl2UWxpbjhLdC1TcFRRMUxBZ1ZYZXZ4M0xhTGlReDlIZ0taMlM2aDk2TlU0eERsWEJadlRnYnhwcjhuanVHejRaZlFPUU9xam5pTmNVNHhjOHlzX3BiVjc3QdIBdkFVX3lxTE55NWhTQ0cwZGhEMm5peUxFWHE2ZHhEMDJsOE45UDBMVUZXN194VHMxWTdqbzI0bUlCR1ZmOExDdmpzMDNPeFhIZ3Z4amkzYjB0ZU1FQ1BLc3JOMUdvdVZ4cU1CcGIyc3hRQkMzU2IwamtRV2YzZ3c?oc=5",
       "published_ts": 1797209995,
       "published_label": "2026.12.14"
     },
@@ -583,15 +592,6 @@
       "species": "갈색거저리"
     },
     {
-      "id": "c519b9aec9fc3c43",
-      "category": "대체식품",
-      "title": "유제품·식물성 대체식품을 한 라인에서…액상식품 제조의 경계 파괴",
-      "source": "푸드아이콘",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBjREdLWkV1SWc1c3c5NUxjaFp0SUF2OFBTLTFyaHhIUVlGeXE3czNfVEh3ajY5MzQ1X3AyaTNTY1NNbm03bncwV0pMYVhZX05SeXBKSVNfbVp5cWs0OG9mcEhXaUJiOWFsNmNZWg?oc=5",
-      "published_ts": 1796677200,
-      "published_label": "2026.12.08"
-    },
-    {
       "id": "e451f66a8b78eca7",
       "category": "일반곤충",
       "title": "부안누에타운, 14년 곤충 전시 역사를 한자리에… 제25회 특별전 ‘다시 만나는 곤충들’ 개최 !",
@@ -627,15 +627,6 @@
       "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5rR0FnQmFaVkN6eFU3eG0tNG5zRWJkMDNrcHRnZjNwVDZIYzlRODN3b0hSVkNISmpHcm8yQXp5LVYwUWVJRmhJWENYUjdUMVJyRXF5VXBEZUI5QQ?oc=5",
       "published_ts": 1796546181,
       "published_label": "2026.12.06"
-    },
-    {
-      "id": "da39b00936b54903",
-      "category": "일반곤충",
-      "title": "무심코 지나쳤던 산속 비탈길…삽으로 파내자 놀라운 광경 펼쳐졌다 (사진)",
-      "source": "위키트리",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE50R29CTTJnTXI0UkxackhJeF9TMFltYVhWcGR3a2FnSjN6S012d0hJdkdic2xqckJ0cWNSUWMtLVFZdHkwa2ZxWm5zbk5FVjdibnpZZDhR?oc=5",
-      "published_ts": 1796475600,
-      "published_label": "2026.12.05"
     },
     {
       "id": "018d5526c2cf4fa1",
@@ -1188,6 +1179,15 @@
       "title": "[독자 한마당/동시] 넓적사슴벌레",
       "source": "어린이동아",
       "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1tQTN0MUE3M2JRV2VtclZjeWxxXzA4Yk02MV9ScTROSFJ6NUhkUkdoajBiQ0V5UXlUWGNuUnktOXRKS242MXdOUTBURnRzVVdYTDN6VUFsR0RBQzdpb25senlvM0ZoblZT?oc=5",
+      "published_ts": 1792047600,
+      "published_label": "2026.10.15"
+    },
+    {
+      "id": "6a78f4b6f5863911",
+      "category": "일반곤충",
+      "title": "여주곤충박물관 둘러싼 업무방해...피고인 5명 모두 ‘유죄’ 확정",
+      "source": "전국매일신문",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1KcHNEQzNWZVpkd1gyMFZmVWEyQ2l5UVpJUHl0em1wdndjdUtuaU94cTljeWwwcVFvcTBQTXpBdTdKeS1acWp5VG1RN29ZRWR1Z1dNZWphSnUyMUZJUW5XSlJ1SnpnSkhKdFJzQzJB?oc=5",
       "published_ts": 1792047600,
       "published_label": "2026.10.15"
     },
