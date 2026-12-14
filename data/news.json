@@ -1,6 +1,15 @@
 {
-  "updated_at": "2026.12.14 07:23",
+  "updated_at": "2026.12.14 09:23",
   "articles": [
+    {
+      "id": "1dd425b90efcfa88",
+      "category": "대체식품",
+      "title": "포항시, 대체식품산업 글로벌 포럼 개최…미래식품산업 성장 모색",
+      "source": "OMATE 시니어",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9oZEJtSTd3N3ZLbWNncVFrbWc0cTJDY2JfbENBX3E5WmRlYmZpZjQ1M1lTM1FBeEVBdFpTZFdLbHlwM2tYX1dmcUVjV19mYW4xTmJZRHVEaHltX3RyenlpNWxMOXk?oc=5",
+      "published_ts": 1797201401,
+      "published_label": "2026.12.14"
+    },
     {
       "id": "ee9b84c162ac5b3b",
       "category": "대체식품",
@@ -27,15 +36,6 @@
       "source": "경북일보",
       "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBGN253Z2JwOGJNVFYxQlVCMVJkVUladGdFOTVpRUQ3RTJwT0lWamVicW1UaFRaTkxkS1ZPaFU4am12SGc5SFpJVDVaSExKdFFZdk1WZXQ2SV8zWE44V3V3YmVKWU1nOHUxUTk1OUJyTQ?oc=5",
       "published_ts": 1797150831,
-      "published_label": "2026.12.13"
-    },
-    {
-      "id": "137c5e39a22a48a5",
-      "category": "대체식품",
-      "title": "포항시, 대체식품산업 글로벌 포럼 개최…미래식품산업 성장 모색",
-      "source": "대한투데이",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1EOFQ0ZXBzQlhtalFsaGwzamtfc3d3MFNuOU1yS2hhU01NSnFVdURqS3dmVnlGV0RTakdmd1BjLTVoVF9pcUl1Tmx5ZHd3Xy1UTS1PMjJmZFUxUmxZWmRyWi04UVRuaXk1U1E?oc=5",
-      "published_ts": 1797148477,
       "published_label": "2026.12.13"
     },
     {
@@ -265,10 +265,10 @@
       "published_label": "2026.12.10"
     },
     {
-      "id": "2788b1a016d2a9d2",
+      "id": "b90cbc79d2005ae2",
       "category": "대체식품",
       "title": "삼성웰스토리, 2027 F&B 키워드 선정…“대체식품·AI 소비자”",
-      "source": "www.dt.co.kr",
+      "source": "dt.co.kr",
       "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9vVVBXTnFnRzdobHUyQlF0bVUxQUJnTWU4b3lfSGF0MWdTV3BJOUNEUnI1TVdzQzY3NURZY0xqRlA0b25OdEpMQjJJMkZMdw?oc=5",
       "published_ts": 1796880765,
       "published_label": "2026.12.10"
@@ -1194,15 +1194,6 @@
       "published_label": "2026.10.15"
     },
     {
-      "id": "6a78f4b6f5863911",
-      "category": "일반곤충",
-      "title": "여주곤충박물관 둘러싼 업무방해...피고인 5명 모두 ‘유죄’ 확정",
-      "source": "전국매일신문",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1KcHNEQzNWZVpkd1gyMFZmVWEyQ2l5UVpJUHl0em1wdndjdUtuaU94cTljeWwwcVFvcTBQTXpBdTdKeS1acWp5VG1RN29ZRWR1Z1dNZWphSnUyMUZJUW5XSlJ1SnpnSkhKdFJzQzJB?oc=5",
-      "published_ts": 1792047600,
-      "published_label": "2026.10.15"
-    },
-    {
       "id": "75b887c38396f6cd",
       "category": "해외 동향",
       "title": "Edible Insects Market Size, Share, Trends, Growth Analysis [2035]",
@@ -1227,6 +1218,15 @@
       "title": "강원도 자연환경연구공원, 17일 곤충체험 행사 ::::: 기사",
       "source": "춘천MBC",
       "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1Tck90YkppSUQ4dXRQdXAta21ickRERzF4emVKNlEzSngxSENaa1dZZFJrZXVYaUlvSFZYTWRueWE4QVlyYm45R2VfdExENzVRZmZxSE1vd1I?oc=5",
+      "published_ts": 1791529200,
+      "published_label": "2026.10.09"
+    },
+    {
+      "id": "a96b78a5ffd03c34",
+      "category": "일반곤충",
+      "title": "'곤충을 그리면, 지구가 보인다'...어린이의 눈과 생각으로 그린 곤충",
+      "source": "양평시민의소리",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1QVm80RUlLcWd2ZDBNd1k3M2V2S2xMX1daMVQzNzJsT05XZjdmRG51Y2lCcGJabFBYZGpyNWQxeTY2c0V0cjZfaWNqd2QyenR3TWtjMXpzVUJXNlN4U1V1OG15blZnUUU?oc=5",
       "published_ts": 1791529200,
       "published_label": "2026.10.09"
     },
@@ -1644,6 +1644,16 @@
       "species": ""
     },
     {
+      "id": "64cb6d0eacdca7b7",
+      "category": "식용곤충",
+      "title": "고단백·고무기질 ‘미래 식량’ 식용곤충",
+      "source": "대한급식신문",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE14ZXcxX25sMFhBOXczYjNfOGQ3b3JsQ2Y3dkV4NjE5N3BUS2YzQ1VVVWh0N1UtQmV3azVxeVB3a056Qk43OWFkd0E0TVZxUXQxN3dFSFVrZzFBY0VVVHpEZ2trSXRaV3lO?oc=5",
+      "published_ts": 1758610800,
+      "published_label": "2025.09.23",
+      "species": ""
+    },
+    {
       "id": "4260a3735c93d323",
       "category": "식용곤충",
       "title": "수입 ‘백강잠’, 국내 종균·대량생산 기술로 국산화 지원",
@@ -1722,16 +1732,6 @@
       "published_ts": 1728543600,
       "published_label": "2024.10.10",
       "species": "메뚜기"
-    },
-    {
-      "id": "5057d6bac568fb3e",
-      "category": "식용곤충",
-      "title": "경상국립대, ㈜엠씨이에 ‘슈퍼밀웜 기반 폐플라스틱 분해기술’ 이전",
-      "source": "뉴스경남",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9hYWhBSTgwUkN6Xy1RdW45R0tvZmp6eUhkeEJnRXA4SFpvcmhsRzZXel9VdnRxcnR4Q21ZRWJ5bGw1MkpOd09tMnpXVmxaMkI0NERYYkhLWm55Wk9lOWtqcENOUmhxWG9S?oc=5",
-      "published_ts": 1691305200,
-      "published_label": "2023.08.06",
-      "species": "아메리카왕거저리"
     },
     {
       "id": "428cd383b9f0bbd4",
