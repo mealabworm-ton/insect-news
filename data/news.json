@@ -1,6 +1,63 @@
 {
-  "updated_at": "2026.12.14 09:23",
+  "updated_at": "2026.12.14 11:23",
   "articles": [
+    {
+      "id": "9fc08de432d490a7",
+      "category": "식용곤충",
+      "title": "‘식용곤충 생산단계 안전관리인증’ 5개 농가 최종 선정",
+      "source": "농축유통신문",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9RdHB3bzAxaUxSOFhEckNCQ0U5eG1OOTJoQ2d0V2R6Z2dUX0oxc1JlamkxYThHQjg0YmpLcHF1OFBHTURYSlA1d2V5UmNaYVhaUF9MVWowdzdKb2htbFJ0YjhnVXB3SkdO?oc=5",
+      "published_ts": 1797213849,
+      "published_label": "2026.12.14",
+      "species": ""
+    },
+    {
+      "id": "fd1384d9d9ec0c8b",
+      "category": "식용곤충",
+      "title": "올해 5개 농장 식용곤충 생산단계 HACCP 인증",
+      "source": "축산신문",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE96dEk0ZTJjZHZuekFNZWpqQ0ZHdjlkWmVYUU9ncndtZVV5UDV0Qnc1V2ZGZ2NiWlF6QXpPd1Fvb2hlcFZ1UzU3UGUtbkM2U2dLck9uVTFuQWJMdkZlUG9yeF81Wm1EdS1s?oc=5",
+      "published_ts": 1797212930,
+      "published_label": "2026.12.14",
+      "species": ""
+    },
+    {
+      "id": "0c814c5f4ca3c71c",
+      "category": "식용곤충",
+      "title": "식용곤충 안전성 사육단계부터 확보",
+      "source": "보건신문",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBIMDZlSV9wd2Y4dGJBSWRCaWUxc0h3Nm5HckJzQlRWNzhWVUxmVThsd0N4dVp2dWFXUDc5TU9IRUJWdDhiOEwtckk0dENCaDlyS0RMeXFTZU4xZTBfSE5DSktVTQ?oc=5",
+      "published_ts": 1797211412,
+      "published_label": "2026.12.14",
+      "species": ""
+    },
+    {
+      "id": "5b372712ad018ad1",
+      "category": "일반곤충",
+      "title": "의령곤충생태학습관-국립부산과학관, 특별기획전 열어",
+      "source": "LG헬로비전",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1jXzV1RGFUelkyQ2h2OFppS1QxX1ZGTER4dTZtc05YV1hnRWQ5OXl2YnIyLTRuTzQtSElDcF9jd29Hems1Z0R4bE84Y0pxZjVoaHByeTBtZjdoVGEzbjZSU0tybmd3RzFfdEJFYTVBemhtZUHSAXZBVV95cUxOeTVoU0NHMGRoRDJuaXlMRVhxNmR4RDAybDhOOVAwTFVGVzdfeFRzMVk3am8yNG1JQkdWZjhMQ3ZqczAzT3hYSGd2eGppM2IwdGVNRUNQS3NyTjFHb3VWeHFNQnBiMnN4UUJDM1NiMGprUVdmM2d3?oc=5",
+      "published_ts": 1797209995,
+      "published_label": "2026.12.14"
+    },
+    {
+      "id": "8af8f8c29a26e50c",
+      "category": "대체식품",
+      "title": "녹두 식물성 달걀, 전분은 조리수율·강황은 색",
+      "source": "비건뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE16cXhYaFc2UmJubzN3X3lCbFJ3MG0xcEJ6dTdEMjJSd2pWMjk1elAydENfRU54SHV2NTZBQmlvbU5RdTB0dktwTG9xSVVZdkFxYkhFclJsbE9iZWVaM2o5VVpFbGVvQQ?oc=5",
+      "published_ts": 1797207877,
+      "published_label": "2026.12.14"
+    },
+    {
+      "id": "b583830323e101c2",
+      "category": "대체식품",
+      "title": "익산 국가식품클러스터에 국내 첫 '식물성 대체식품' 연구 거점 문 열어",
+      "source": "한국안전신문",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBDS2VjOWg3b1ZRazhFc19MZy1BU1NfZXVoeXFPM0M3OE4zVzhhYUw2RWJqSTl1ck1XSkEyMFFMdFhiX0Y4cnc2TVhmVnJDTEx1aUF0NUZCQ01qUTcxYy0xMGRrYTJsTWxN?oc=5",
+      "published_ts": 1797206100,
+      "published_label": "2026.12.14"
+    },
     {
       "id": "1dd425b90efcfa88",
       "category": "대체식품",
@@ -112,16 +169,6 @@
       "published_label": "2026.12.12"
     },
     {
-      "id": "08ff12e507729740",
-      "category": "식용곤충",
-      "title": "한국식품안전관리인증원, 미래 먹거리 ‘식용곤충’의 안전성을 사육단계부터 확보...올해 최초 5개소 인증",
-      "source": "청주일보",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE45Z2JEWXYxRzh5VkJtc0ZYWExYZWVFVVBIakVjN2ZuSDhjdE43MHVqaWJzTERzNGxXX0w3MWVtYTU0SnpMX1lxQzl0QW9PZlFxS0tZb1RRbEJ6WHN2VU1RS1plb0wzUG1VYy1B?oc=5",
-      "published_ts": 1797045161,
-      "published_label": "2026.12.12",
-      "species": ""
-    },
-    {
       "id": "b7f7ebc03ab3d2d6",
       "category": "대체식품",
       "title": "익산시, 국산 콩으로 대체식품 산업 키운다…농업·식품산업 연계 강화",
@@ -146,16 +193,6 @@
       "source": "이뉴스투데이",
       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBfZUhkalk3dVIzZEctU21hWUpOSUhWS09nV3RDT3dzZ0FYT2daQVd3Y1lJMlZzQzQ2TEVnczhBMlRlcU1lWWdKbHJ2MExmb095azYzVXhBUDllVUJPX0xyRjluQnRBa2ZmZUtoX1BrWWrSAXRBVV95cUxPTld3am1zbl8wQV9ScVdVQktmZVBQZG92YW9vSm1rRXQxN21wemFQUjVBS2g5RlRmWXRZM1hZWWJaUE12NThLNmwwMjhVN3hYTi1aN093N0pUMzlPaF9Cd2x6bkhxMkEtVUtteTlwbnIyVUd2Rg?oc=5",
       "published_ts": 1796975177,
-      "published_label": "2026.12.11",
-      "species": ""
-    },
-    {
-      "id": "c7e5d21585d3ab17",
-      "category": "식용곤충",
-      "title": "국내 최초 식용곤충 생산단계 안전관리인증 5개 농가 획득",
-      "source": "파이낸스투데이",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1oS2NwZm5ObWRwT2sxbkFYOGd2WVVsT3ZERGs4WEwzSktMODcxT1BKU2dvNWpaTVZrZndNUTdoS09Rc2lBb3kxREdrVDBOLVN3MHMtRmFob29RWmYyT3FuYmdjWFFsbWJJdktqNw?oc=5",
-      "published_ts": 1796973267,
       "published_label": "2026.12.11",
       "species": ""
     },
@@ -292,15 +329,6 @@
       "published_label": "2026.12.10"
     },
     {
-      "id": "e79e2d6b65389874",
-      "category": "대체식품",
-      "title": "익산시, 국내 첫 식물성 대체식품 거점 준공",
-      "source": "ecojournal.co.kr",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBGZ0RRZjV5NU9JMFFudXFmRFNkbnZKSE92dTJhY3RtcEM0alVvc2xnSXZSbFh1aHRoUFRSNk80UlNPNzZJN080TGVUNnBRdF9zM3Z1VFl1WHRhR2VRYmpBZk9wVm1fMHM5UE54NDdoMndZZw?oc=5",
-      "published_ts": 1796868073,
-      "published_label": "2026.12.10"
-    },
-    {
       "id": "0653dea05963b62d",
       "category": "식용곤충",
       "title": "NHK, 한국 식용곤충 산업 조명…한미양행, 미래식량 밸류체인 구축 속도",
@@ -428,15 +456,6 @@
       "published_label": "2026.12.09"
     },
     {
-      "id": "8f0ffc23cb477843",
-      "category": "대체식품",
-      "title": "식물성 대체식품 연구·실증 거점 ‘익산 푸드테크 연구지원센터’ 문 열었다",
-      "source": "전북도민일보",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQTFBubE1icFRsV3oxLWk4M1NGbjhJWkRkUlVBTUltNTNnVzFzTGFGdXVYZDBkSUozZTFaWmt3X0FHY1g4elZ1YXd1ZXRQVXJJSzYzVXNwWm94RVRCVF9fenNxVlViZC1nejN2b1pPRHVIVy05ajIyTmNEZUFZTllKTDFtbHFvZDQ?oc=5",
-      "published_ts": 1796804040,
-      "published_label": "2026.12.09"
-    },
-    {
       "id": "3494ea54985e7fb9",
       "category": "대체식품",
       "title": "익산에 식물성 대체식품 연구센터 준공…공동장비 142대",
@@ -461,6 +480,15 @@
       "source": "뉴시스",
       "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBpSHJYS2NBSUJsWlRRcktoVWJ2WG1Bc1N0RVZwMkdZOUoxS3FhMnpVU3YxUlpPaVlJRHB0MEUzbFJsV3ZHb3VSWVI4MGVKV2lZMmo0WGRDc2RxUlEyd3V3TtIBeEFVX3lxTE0tbHVoamQwUm5JNktOckRRenU5LWlJRGxGMGFVcFNMMThFeGRoYmgweGw1dTZldzhyU04tSlVFY1RfamNfS054QlNGamZkM05FWTBXTVVjendEQy1MeDZGaVNaOVRUQzBLaW1pbkdyd1ZNa3hfd1doUg?oc=5",
       "published_ts": 1796803200,
+      "published_label": "2026.12.09"
+    },
+    {
+      "id": "8f0447d9178eff25",
+      "category": "대체식품",
+      "title": "익산시, 식물성 대체식품 산업 거점 확보…국내 최초 전문 연구센터 준공",
+      "source": "한스경제",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB2VGxOMjJNN05ldVpaZnIxVGd1T0QxaG9LNkp4Vkt5YmlyQUJrUmJOOTFMZUY5cjgzUHdtRlg2VGxhTWp4TzdGdnl3R1VZcHR6RnFXVVctb2Zjb0x6STN1Ym95dHFMZmhUcXBB0gFvQVVfeXFMT1lGa0o0MHd3TVJVWU9wVU90TkJHRUNHZnA1eUVVS2VpZzMycm9VUm53V2o0ck5leW95elZ0VE1pSGdIZ1F4OVBfbDJlMDdFVEZlUUc5Mld4UHdPOEx0Ul9SUW9WeVJxYlBUdGpoLTRn?oc=5",
+      "published_ts": 1796801694,
       "published_label": "2026.12.09"
     },
     {
@@ -573,15 +601,6 @@
       "published_label": "2026.12.07"
     },
     {
-      "id": "14a6475ce1bd5401",
-      "category": "대체식품",
-      "title": "식물성 대체식품 개발 연구센터 준공…식품진흥원, 국가식품클러스터 내 조성",
-      "source": "부산일보",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1IRDZDYTV4U2p0blh5NEZSUXFjUWdkUGNLODE0VlV3TWJfSjFBdWd0Z2FHNHJrRHY1clMtZzZobFBiZ2M1dExEaWFkc2xlXzNINEVyd0w0eXNoN251cFRJZXpNcjVCQmZXUEdxZi15eFRQbzFU?oc=5",
-      "published_ts": 1796633534,
-      "published_label": "2026.12.07"
-    },
-    {
       "id": "b142f1a303cffa62",
       "category": "해외 동향",
       "title": "Entumoro Turns Food Waste Into Fish Feed With Insect Protein",
@@ -608,6 +627,15 @@
       "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5rR0FnQmFaVkN6eFU3eG0tNG5zRWJkMDNrcHRnZjNwVDZIYzlRODN3b0hSVkNISmpHcm8yQXp5LVYwUWVJRmhJWENYUjdUMVJyRXF5VXBEZUI5QQ?oc=5",
       "published_ts": 1796546181,
       "published_label": "2026.12.06"
+    },
+    {
+      "id": "da39b00936b54903",
+      "category": "일반곤충",
+      "title": "무심코 지나쳤던 산속 비탈길…삽으로 파내자 놀라운 광경 펼쳐졌다 (사진)",
+      "source": "위키트리",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE50R29CTTJnTXI0UkxackhJeF9TMFltYVhWcGR3a2FnSjN6S012d0hJdkdic2xqckJ0cWNSUWMtLVFZdHkwa2ZxWm5zbk5FVjdibnpZZDhR?oc=5",
+      "published_ts": 1796475600,
+      "published_label": "2026.12.05"
     },
     {
       "id": "018d5526c2cf4fa1",
@@ -970,16 +998,6 @@
       "published_label": "2026.11.09"
     },
     {
-      "id": "6524a7adb6bf574d",
-      "category": "식용곤충",
-      "title": "전국 첫 ‘흰점박이꽃무지’ 생산 관리 인증",
-      "source": "KBS 뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5Dc050OXFaRmQ3cklFeXVRUnZmbDNWLTdvRGdJd2t0cnpyNE5QWEowNXhZbC1oWU5VNXlSTWZkbTVvNWZ5Rkg3RGE4eWkzSjB6eHZFOXZpOVpjazg?oc=5",
-      "published_ts": 1794211200,
-      "published_label": "2026.11.09",
-      "species": "흰점박이꽃무지"
-    },
-    {
       "id": "52b32f417fd6daa3",
       "category": "곤충산업·정책",
       "title": "미래 식량자원, 곤충산업 지속 성장세",
@@ -1024,16 +1042,6 @@
       "published_ts": 1793865600,
       "published_label": "2026.11.05",
       "species": ""
-    },
-    {
-      "id": "43a6e25a23aafb72",
-      "category": "식용곤충",
-      "title": "여주 ‘밀웜나라’, 식용곤충 첫 HACCP 인증",
-      "source": "한국농어민신문",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9YOFF0YXRJS0IwVXNyeW9QcGdsRFNOVkc4VWc1T3QtVnFTUDMzRndfMmZWREVIdXg1NnlPVzZhUXgwcjFSc3hqbTVyamNLWE1kZ3JtN3ZfOWQyakZ0S0cxSXI0cVFBRDFpRDhDWg?oc=5",
-      "published_ts": 1793692800,
-      "published_label": "2026.11.03",
-      "species": "갈색거저리"
     },
     {
       "id": "5ff792572d74a55c",
@@ -1097,16 +1105,6 @@
       "title": "​‘식용곤충 사육도 해썹’…여주 밀웜나라, 전국 최초 생산단계 안전인증",
       "source": "경기신문",
       "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE4yMW9vUnRmcnlRLTZEZjBHUGxhMmloUFdzeWZVWXBuRnAxTDZWX0I0WGFiM1MyQ2p0UTJqWlRmSi1WMTlISXVWN2MxdGtrd0F6SXZVS21aYkhFRGZBNXFhQ1lR?oc=5",
-      "published_ts": 1793257200,
-      "published_label": "2026.10.29",
-      "species": "갈색거저리"
-    },
-    {
-      "id": "244b4c1fd76a14dd",
-      "category": "식용곤충",
-      "title": "전남광주통합특별시농업기술원, 고소애·콩 단백질로 대체육 함박스테이크 개발",
-      "source": "순천독립신문",
-      "link": "https://news.google.com/rss/articles/CBMi7gNBVV95cUxPTEJZMjdtSm00OUNLcUZkVmFSTDF1OEh1TU53Y3hTTW9qZFphM3JGNWtkZXVDdm9JLXdIelAyZXpYTmxWTW5zVzM2LUd1X1dzdENwenFYa24wbW5ad1Q0VzlwQzZhWU5lRHVBc2MzNXhMa1BlMXMzYzFjNDZEaHpPb0I2b1l4NVBQLWNrbHpWNFFoWGZfYUNYZFVRVFEtazR2dVN5VXdKRjBsa21KU1c4aTVwNXBWVEM4Mm5BcWRwMm9KTURNNVp2WGVzUms3VllzZm1FT2tZdkZ3V1JHVENubFVJTUhsLVlMUm1rU05xOHh6M1ZJTWRwU1AxMEJWd3pOdlYtVnVhdnZRNFZzQ3VaNUptZDd0cXBUTzNyUTNKRk9md211LXJTV0I5bjhVTzJvM2lOLWJZeU9ITjdnQWx6TE5ybGZ3YmRYRkpjZmxHSHBjRG80Q0VMTGQta2szenY2YzA2MjYwdWtVRGt5WHJWWnJjTlc1VFQ4Z013aUh0OTExSVBWeXNmVU5NUUhFRE9PNGpnaTJabk91SEJQWHctd01mTzhBcWJzUVBvRngtNmFzeE5jVDdxQ3pfeGtycTZoRWpVd3RWODNiZDF2YlhrOXlQenZyNkF5R1Y4VXdKQmNPbTVxSkVaX2FTNk5ldw?oc=5",
       "published_ts": 1793257200,
       "published_label": "2026.10.29",
       "species": "갈색거저리"
@@ -1213,22 +1211,14 @@
       "species": ""
     },
     {
-      "id": "e84c6d452d55e4cd",
-      "category": "일반곤충",
-      "title": "강원도 자연환경연구공원, 17일 곤충체험 행사 ::::: 기사",
-      "source": "춘천MBC",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1Tck90YkppSUQ4dXRQdXAta21ickRERzF4emVKNlEzSngxSENaa1dZZFJrZXVYaUlvSFZYTWRueWE4QVlyYm45R2VfdExENzVRZmZxSE1vd1I?oc=5",
-      "published_ts": 1791529200,
-      "published_label": "2026.10.09"
-    },
-    {
-      "id": "a96b78a5ffd03c34",
-      "category": "일반곤충",
-      "title": "'곤충을 그리면, 지구가 보인다'...어린이의 눈과 생각으로 그린 곤충",
-      "source": "양평시민의소리",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1QVm80RUlLcWd2ZDBNd1k3M2V2S2xMX1daMVQzNzJsT05XZjdmRG51Y2lCcGJabFBYZGpyNWQxeTY2c0V0cjZfaWNqd2QyenR3TWtjMXpzVUJXNlN4U1V1OG15blZnUUU?oc=5",
-      "published_ts": 1791529200,
-      "published_label": "2026.10.09"
+      "id": "0e2e46ba04879fc6",
+      "category": "식용곤충",
+      "title": "눈썰미 아닌 AI 눈으로… 밀웜 성장 ㎜단위 관리",
+      "source": "조선일보",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOVHpyVVYxNF9IYXo4TXFPaFJsajFoV0UwdHpaQ3VfQ19xTk9VOGxnQ1JGRndHUDdsc1c3TGpGa2diWng3aDRtYWRfMWJmeEFHX2xtajM1YTEtWUhVMC1LOUs4OHZfQ0tnYWlYVXJpVTlBd1dQejJfcFBOUVRrWW5ueU9ySQ?oc=5",
+      "published_ts": 1791356400,
+      "published_label": "2026.10.07",
+      "species": "갈색거저리"
     },
     {
       "id": "f51b7ee4debb3b0f",
@@ -1247,6 +1237,16 @@
       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRkI0dkJ1LVhPTmRuZDRNSm1KTGhFTDh5aVNyYTVjSkxBSW9qbjdQdy00SkM4eVFZX0RHT3VXeVlkRUVaMkFBYzc0eUVDZGhMdjNmazRkeUtaYi1lUDhyRjZiYTFYb0hOYksxdGF2elFRcTFNMm4xTEg3R195VkZLZ3pPWThLdFZ6Q1BIZDYxY3ZfVzlaS2lDTnRodTZiNFZ3QUJOZkhkRjdUQ09sOTVqVzFTY1hTZl9RRURiMjJla2c?oc=5",
       "published_ts": 1790838000,
       "published_label": "2026.10.01"
+    },
+    {
+      "id": "5c47ddccf0105325",
+      "category": "식용곤충",
+      "title": "고소애, ‘근력 유지’ 기능성 인정",
+      "source": "대한급식신문",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE94dTB6RmptRWQ5bVlPRWFmWll5WS0xUnh2MmwtdmFBanBkLWMxeHRCSTEzQVZNNGs0R2ZmYTQzT3NNZGJmcE1qZ1ByWjdaazlzam1Td1BkRW1YNE8zVFczTU0xRUllUV9G?oc=5",
+      "published_ts": 1790751600,
+      "published_label": "2026.09.30",
+      "species": "갈색거저리"
     },
     {
       "id": "54008daa49a55c2a",
