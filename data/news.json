@@ -1,6 +1,15 @@
 {
-  "updated_at": "2026.12.14 17:23",
+  "updated_at": "2026.12.14 19:23",
   "articles": [
+    {
+      "id": "db1850846062ce39",
+      "category": "대체식품",
+      "title": "포항시, 제4회 대체식품산업 글로벌 포럼 개최",
+      "source": "국제i저널",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1jbFRyZ0hOdjUwVVo5MkVITGo3VTdQWkhlOXRobjRhRGJ4akR2Sm9xLW44TzdNUy1VeG8ydE1STllIRV9LVUQzeFdqY3ZPeE9fT0d1TGpLM1o3TUZpRVdSdDlzZE1LOEk?oc=5",
+      "published_ts": 1797236367,
+      "published_label": "2026.12.14"
+    },
     {
       "id": "1391e1795b0ad59d",
       "category": "대체식품",
@@ -65,15 +74,6 @@
       "source": "한국안전신문",
       "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBDS2VjOWg3b1ZRazhFc19MZy1BU1NfZXVoeXFPM0M3OE4zVzhhYUw2RWJqSTl1ck1XSkEyMFFMdFhiX0Y4cnc2TVhmVnJDTEx1aUF0NUZCQ01qUTcxYy0xMGRrYTJsTWxN?oc=5",
       "published_ts": 1797206100,
-      "published_label": "2026.12.14"
-    },
-    {
-      "id": "1dd425b90efcfa88",
-      "category": "대체식품",
-      "title": "포항시, 대체식품산업 글로벌 포럼 개최…미래식품산업 성장 모색",
-      "source": "OMATE 시니어",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9oZEJtSTd3N3ZLbWNncVFrbWc0cTJDY2JfbENBX3E5WmRlYmZpZjQ1M1lTM1FBeEVBdFpTZFdLbHlwM2tYX1dmcUVjV19mYW4xTmJZRHVEaHltX3RyenlpNWxMOXk?oc=5",
-      "published_ts": 1797201401,
       "published_label": "2026.12.14"
     },
     {
@@ -348,15 +348,6 @@
       "published_label": "2026.12.10"
     },
     {
-      "id": "e36563e15c72776a",
-      "category": "대체식품",
-      "title": "[이슈] 배양육 7년 성과 공개, 식품·소재 기업 실무가 받는 변화",
-      "source": "willawip.com",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUGNyY1hIMjNNUHNVTll5VXlvOVplb1E5QmczYmVYOV9RNWFYcFBiSHR1SEZPZjJoZFV1Nl93YXJycW04cUN5cG9Tc010TURKcXhhcDBtVmJSdElnNFh4Mjl5akdJMG9wTXFjOXFNcU82YTVNZzdGR1hOXzNLVnBGcEhKZEp6dnhCZnR1bThGdmJybzNqWDk2OWVRcw?oc=5",
-      "published_ts": 1796860800,
-      "published_label": "2026.12.10"
-    },
-    {
       "id": "0bbd888519a42b4d",
       "category": "대체식품",
       "title": "삼성웰스토리, 2027년 식음산업 9대 트렌드 제시…대체식품·AI 주목",
@@ -372,6 +363,15 @@
       "source": "이투데이",
       "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9SOVZGS2VSNS1VaUZnempBTmhMaGs0bDR3Rl93QWJpZ2VHU045eFFUREpNei1YZC1vQ1I4ZWhsTlRpWXpHR2dlM1VpMW1ZRFM3VUVhRw?oc=5",
       "published_ts": 1796858100,
+      "published_label": "2026.12.10"
+    },
+    {
+      "id": "e36563e15c72776a",
+      "category": "대체식품",
+      "title": "[이슈] 배양육 7년 성과 공개, 식품·소재 기업 실무가 받는 변화",
+      "source": "willawip.com",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPYWJyQ1BKSWVNN0V0bGxnQTh6UVE2bEFzaVpBaWc1V0tOWloyX1EzbzlOc2tMcmFCS19uUUkxbGVWamQ3bngyNlg3TXl6MmtLOEdPOUxaR1NZXzNkNlAtM3EtSmFNMGdKMlFxbHJLZGQyR1FBc002OEstaDBvaVVXQ21QQ3JheW9SRC1XZUM5WXFBdXRXMHdn?oc=5",
+      "published_ts": 1796856577,
       "published_label": "2026.12.10"
     },
     {
@@ -921,6 +921,15 @@
       "title": "곤충산업 591억 시장으로 성장…사료용 ‘동애등에’ 판매 65% 급증",
       "source": "헤럴드경제",
       "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1UenFGb3llbzZMN3loVjE0VFhEM0NYM2VpRHl3aUI0eFg3R2FXUGYydy1EenpZS3c2WXYzS1R2TmtMMFp0LXRqSTJDeHo2TXlMRmMwa2Z3?oc=5",
+      "published_ts": 1794211200,
+      "published_label": "2026.11.09"
+    },
+    {
+      "id": "c7995ae0f2b96e2f",
+      "category": "곤충산업·정책",
+      "title": "어분값 뛰자 동애등에 떴다…국내 곤충산업 591억 돌파",
+      "source": "부산파이낸셜뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE11WjNMY1d1bmRLblZVRU00VlU1dVFTSXFDVEpyWTdLYU9aNjIyMGhpamZVZks4YnZ6SHQ1elF1UlNERFhZOG04V01JbzJFWmNRaE0wdFdGM1RBMnVY?oc=5",
       "published_ts": 1794211200,
       "published_label": "2026.11.09"
     },
@@ -1563,15 +1572,6 @@
       "published_ts": 1769155200,
       "published_label": "2026.01.23",
       "species": ""
-    },
-    {
-      "id": "a54a97037ade127e",
-      "category": "곤충산업·정책",
-      "title": "폐기물 없는 스마트팜, 여주에서 시작된 순환경제",
-      "source": "에너지경제신문",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5PcDUxNWZSajl3bU9oM3MtM19IZElWdm1rb2c2dDVLdFFmd3FvODFHSXprUUxSdndiNnpRM0xpdEljdHZIV3Nwa1Y3VGtDM2lGbllvV2piM2tDaW8?oc=5",
-      "published_ts": 1769068800,
-      "published_label": "2026.01.22"
     },
     {
       "id": "fdcf05167fbebc36",
