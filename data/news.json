@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026.12.15 21:23",
+  "updated_at": "2026.12.15 23:26",
   "articles": [
     {
       "id": "c2de24939bd3eb08",
@@ -48,9 +48,9 @@
       "published_label": "2026.12.15"
     },
     {
-      "id": "b278d70d2cc325a8",
+      "id": "e2075a61b0e685f1",
       "category": "대체식품",
-      "title": "국산 콩, 반려견 사료의 식물성 단백질원으로 ‘합격점’",
+      "title": "국산 콩, 반려견 사료 단백질원으로 주목…필수아미노산 소화율 최대 89.9%",
       "source": "푸드아이콘",
       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE82RFA1b050LWQtQ2Y2Tmg2dkRJUGF0NlQ5c2tFNmVuRXdIalVobUUycU85OG1WNFRfS1dnOGRVbUNqUjJyZTZQZWRmSnFUUXNjUVVUbEJhS3g1SUpVY0Z1M2VqRDVkNmVqa0RmZQ?oc=5",
       "published_ts": 1797300000,
@@ -275,6 +275,16 @@
       "source": "이뉴스투데이",
       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBfZUhkalk3dVIzZEctU21hWUpOSUhWS09nV3RDT3dzZ0FYT2daQVd3Y1lJMlZzQzQ2TEVnczhBMlRlcU1lWWdKbHJ2MExmb095azYzVXhBUDllVUJPX0xyRjluQnRBa2ZmZUtoX1BrWWrSAXRBVV95cUxPTld3am1zbl8wQV9ScVdVQktmZVBQZG92YW9vSm1rRXQxN21wemFQUjVBS2g5RlRmWXRZM1hZWWJaUE12NThLNmwwMjhVN3hYTi1aN093N0pUMzlPaF9Cd2x6bkhxMkEtVUtteTlwbnIyVUd2Rg?oc=5",
       "published_ts": 1796975177,
+      "published_label": "2026.12.11",
+      "species": ""
+    },
+    {
+      "id": "ad48d3cd165cc2a8",
+      "category": "식용곤충",
+      "title": "한국식품안전관리인증원, ‘식용곤충 안전인증’ 첫 도입…인증 농가 매출 200% 급증",
+      "source": "https://www.ppss.kr/",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1Cdlh6V1pmU1RsejNjd3ZhVW5kekdqSW4tUUlDMEtnaktONzdTMXdzUGhGVUY5SzkxaTgzUXltd21FYWdKU3lSMHlEYVBDZzVHYy1YWjIwNmpsN0RKUEtoQjRmOTE?oc=5",
+      "published_ts": 1796969513,
       "published_label": "2026.12.11",
       "species": ""
     },
@@ -647,6 +657,15 @@
       "published_label": "2026.12.06"
     },
     {
+      "id": "da39b00936b54903",
+      "category": "일반곤충",
+      "title": "무심코 지나쳤던 산속 비탈길…삽으로 파내자 놀라운 광경 펼쳐졌다 (사진)",
+      "source": "위키트리",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE50R29CTTJnTXI0UkxackhJeF9TMFltYVhWcGR3a2FnSjN6S012d0hJdkdic2xqckJ0cWNSUWMtLVFZdHkwa2ZxWm5zbk5FVjdibnpZZDhR?oc=5",
+      "published_ts": 1796475600,
+      "published_label": "2026.12.05"
+    },
+    {
       "id": "018d5526c2cf4fa1",
       "category": "일반곤충",
       "title": "예천군, `책장 속으로 날아든 나비` 특별전… 곤충페스티벌 열기 9월까지 잇는다",
@@ -654,15 +673,6 @@
       "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE03QWptV2R1WllmV0Vjd1VYNThuM2NidVI2ZE45Q3BIVTJrNFVDRDlmaVJidEY3eXNJZTFPd2dFeUFkajJNTXR4ZmFpbDdBLXB5eWpXTmx1dDBnLXVRcm5jbFdvX25TcGV6dTFhcEZCNlhyZERKR2ZySy13Nkh3QQ?oc=5",
       "published_ts": 1796439836,
       "published_label": "2026.12.05"
-    },
-    {
-      "id": "73e8efa0021ad459",
-      "category": "해외 동향",
-      "title": "Desert locust feed cuts rumen methane by 93% in lab study",
-      "source": "foodagribusiness.world",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMkNfdm1fdS15SVIwd0tHczNUN3pUcXpQOFd3MmZfNEV0OVAwLTYtWlRDZ1hCMVc1SzFRMlkxUEZXYXlLT1hDcFBYZW5BZkFvbV93clNremJXSUtPSkRmeFRFQl8tNE5RRDY4V21RSXJHdXVoUzN5VENLQ1FlV0ppTl81Rmpxdzl0SERCaWJmWkFrd0xrcTNTVXhvZExnSm14NWhkUDAwOA?oc=5",
-      "published_ts": 1796212800,
-      "published_label": "2026.12.02"
     },
     {
       "id": "effbfa677b22f942",
@@ -728,16 +738,6 @@
       "link": "https://news.google.com/rss/articles/CBMiPkFVX3lxTE5tdmtucXFxVXVPTjlPRGhvNlQ2SUx0MTBVSk1uRnY2amNrdUdMdjI5UzlTdklQTEFUbDhTUTlB0gE-QVVfeXFMTm12a25xcXFVdU9OOU9EaG82VDZJTHQxMFVKTW5GdjZqY2t1R0x2MjlTOVN2SVBMQVRsOFNROUE?oc=5",
       "published_ts": 1795061040,
       "published_label": "2026.11.19"
-    },
-    {
-      "id": "01fd03b8670272ea",
-      "category": "식용곤충",
-      "title": "초고령사회, '곤충단백질'로 메디푸드의 길을 열다",
-      "source": "보건신문",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBBbHlmQ1Z2TGdNeGxaOHJYcDdQVURkcmcwWHlwcTRIMmR6M1hBZndFdmFzN0Jzd1RxdV9GdU1mVENUVHN1bzRxOXFDcUxBamxBMXNSNHFtZGxWWUJwV25ZT3Z2Yw?oc=5",
-      "published_ts": 1795012833,
-      "published_label": "2026.11.18",
-      "species": ""
     },
     {
       "id": "560afb7a76c35354",
@@ -1204,15 +1204,6 @@
       "published_label": "2026.10.18"
     },
     {
-      "id": "df29e4aa566771ab",
-      "category": "일반곤충",
-      "title": "[독자 한마당/동시] 넓적사슴벌레",
-      "source": "어린이동아",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1tQTN0MUE3M2JRV2VtclZjeWxxXzA4Yk02MV9ScTROSFJ6NUhkUkdoajBiQ0V5UXlUWGNuUnktOXRKS242MXdOUTBURnRzVVdYTDN6VUFsR0RBQzdpb25senlvM0ZoblZT?oc=5",
-      "published_ts": 1792047600,
-      "published_label": "2026.10.15"
-    },
-    {
       "id": "75b887c38396f6cd",
       "category": "해외 동향",
       "title": "Edible Insects Market Size, Share, Trends, Growth Analysis [2035]",
@@ -1405,6 +1396,15 @@
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUWlJdVVoOWRyaEhaN2hXQWdQYl8yNlo1REQ4RGpUWHNRQUdzY1lmWHRQZ3lGU2N3Y2MwRFNDUlY0ZlZGb2pBaHh0VkZxVlhtYmhMSi1KNkZMejk3QlRXU2RUQmdzWENmcHVBSkIwSUV1LWZIRm9hM053bWF3TGpyU0tHaHp1TmZvZ2RHTm9hSmxDY3VsTmx4eDE1aE01WUpLZjdORDNoVmtDOHBBOEE?oc=5",
       "published_ts": 1787641200,
       "published_label": "2026.08.25"
+    },
+    {
+      "id": "fba8d32acf3619ae",
+      "category": "해외 동향",
+      "title": "IAEA research project to develop hazard detection for edible insects",
+      "source": "American Nuclear Society",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNOWY1LTNTZHo4Z1hnaEI1Tm5lM0dwYlpqUmxVLThKdHlDYUhvQ3pKMDk2bS1POFAzb29NZWVTSkpDcm1mc1I4TEtyYUp4Y2UtMEppcDlIN010M01xVjJRd2NsU3h1cTlrcG5mOVdhaEV4OTFSYmZOU0dkaXNuM2Jtd3ZqWFNwenFOSUlqOEhKR2FKQUphREdNWEtudjNQWVBGUUNXRGRmODZzdGRiejR5STk5eHR3dDgyZXc?oc=5",
+      "published_ts": 1787295600,
+      "published_label": "2026.08.21"
     },
     {
       "id": "16eac9241d017808",
@@ -1644,16 +1644,6 @@
       "species": ""
     },
     {
-      "id": "64cb6d0eacdca7b7",
-      "category": "식용곤충",
-      "title": "고단백·고무기질 ‘미래 식량’ 식용곤충",
-      "source": "대한급식신문",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE14ZXcxX25sMFhBOXczYjNfOGQ3b3JsQ2Y3dkV4NjE5N3BUS2YzQ1VVVWh0N1UtQmV3azVxeVB3a056Qk43OWFkd0E0TVZxUXQxN3dFSFVrZzFBY0VVVHpEZ2trSXRaV3lO?oc=5",
-      "published_ts": 1758610800,
-      "published_label": "2025.09.23",
-      "species": ""
-    },
-    {
       "id": "4260a3735c93d323",
       "category": "식용곤충",
       "title": "수입 ‘백강잠’, 국내 종균·대량생산 기술로 국산화 지원",
@@ -1722,6 +1712,16 @@
       "published_ts": 1745564400,
       "published_label": "2025.04.25",
       "species": "장수풍뎅이유충"
+    },
+    {
+      "id": "6731c18585858658",
+      "category": "식용곤충",
+      "title": "반달소프트, 자동화 곤충사육 로봇 개발... 쌍별귀뚜라미 개체 수 감소 문제해결",
+      "source": "한국영농신문",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBISG92cEpXUE04R1RPb3I3R1ZqT080dzJVR0VYQnM3b3gtT0loM2MyTjBlTnBubG5KdVJVQjg2VFBOOUgySjUyTkRkT05JNmVVMGN1blhpMk8zQ1B4cXVfOFlrX3J3MVBjeTgzeGZn?oc=5",
+      "published_ts": 1732089600,
+      "published_label": "2024.11.20",
+      "species": "쌍별귀뚜라미"
     },
     {
       "id": "428cd383b9f0bbd4",
