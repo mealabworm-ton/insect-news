@@ -1,6 +1,15 @@
 {
-  "updated_at": "2026.12.15 11:23",
+  "updated_at": "2026.12.15 13:24",
   "articles": [
+    {
+      "id": "11b126186c28dc4b",
+      "category": "일반곤충",
+      "title": "국립농업박물관, 개관 4주년 기념 곤충체험전 개최",
+      "source": "농수축산신문",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1xUkw4elJHbWxJd2NFaWNrUEFFeUtULVg2UHlURm43cDYzVXRnbTJZUE1nTkxzanZyeHF6UUpncF85SDltamI4UTZRUTcwYjNWcmRjNHhhVU44XzFNOElHLWw1VzFYQU9FdWFTTA?oc=5",
+      "published_ts": 1797303556,
+      "published_label": "2026.12.15"
+    },
     {
       "id": "b278d70d2cc325a8",
       "category": "대체식품",
@@ -54,6 +63,16 @@
       "source": "농축유통신문",
       "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9RdHB3bzAxaUxSOFhEckNCQ0U5eG1OOTJoQ2d0V2R6Z2dUX0oxc1JlamkxYThHQjg0YmpLcHF1OFBHTURYSlA1d2V5UmNaYVhaUF9MVWowdzdKb2htbFJ0YjhnVXB3SkdO?oc=5",
       "published_ts": 1797213849,
+      "published_label": "2026.12.14",
+      "species": ""
+    },
+    {
+      "id": "fd1384d9d9ec0c8b",
+      "category": "식용곤충",
+      "title": "올해 5개 농장 식용곤충 생산단계 HACCP 인증",
+      "source": "축산신문",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE96dEk0ZTJjZHZuekFNZWpqQ0ZHdjlkWmVYUU9ncndtZVV5UDV0Qnc1V2ZGZ2NiWlF6QXpPd1Fvb2hlcFZ1UzU3UGUtbkM2U2dLck9uVTFuQWJMdkZlUG9yeF81Wm1EdS1s?oc=5",
+      "published_ts": 1797212930,
       "published_label": "2026.12.14",
       "species": ""
     },
@@ -233,16 +252,6 @@
       "species": ""
     },
     {
-      "id": "ad48d3cd165cc2a8",
-      "category": "식용곤충",
-      "title": "한국식품안전관리인증원, ‘식용곤충 안전인증’ 첫 도입…인증 농가 매출 200% 급증",
-      "source": "https://www.ppss.kr/",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1Cdlh6V1pmU1RsejNjd3ZhVW5kekdqSW4tUUlDMEtnaktONzdTMXdzUGhGVUY5SzkxaTgzUXltd21FYWdKU3lSMHlEYVBDZzVHYy1YWjIwNmpsN0RKUEtoQjRmOTE?oc=5",
-      "published_ts": 1796969513,
-      "published_label": "2026.12.11",
-      "species": ""
-    },
-    {
       "id": "51e8dd4886b3c54d",
       "category": "식용곤충",
       "title": "식용 곤충 ‘동애등에’ 사료화 논의…양돈산업, 게임체인저 되나",
@@ -328,15 +337,6 @@
       "published_ts": 1796951340,
       "published_label": "2026.12.11",
       "species": ""
-    },
-    {
-      "id": "68d7c9fe43984067",
-      "category": "일반곤충",
-      "title": "\"세계에서 가장 큰 장수풍뎅이 구경하세요\"",
-      "source": "ecojournal.co.kr",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1uQ2czc0xoSGxQSWRGZnoxYm4tUzBhSkljMzgxeFhaVnp6N0xNb0Fnb192Q0lHblBZdDNrTU9fY21WUl9lUVB1SFFWeHUxYlUzQ1o0UVJFWUtUZFBueUNKa3NGci1mVzZMNDBQOWJ4Tko3TEZLbWR6dA?oc=5",
-      "published_ts": 1796904075,
-      "published_label": "2026.12.10"
     },
     {
       "id": "000897b733c6f58e",
@@ -788,12 +788,13 @@
     },
     {
       "id": "48c3924518c8d5af",
-      "category": "곤충산업·정책",
+      "category": "식용곤충",
       "title": "곤충 산업 5년간 42.8% 신장 590억 규모…식용 곤충 시장 34% 차지",
       "source": "식품음료신문",
       "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5CTmtRd2Z6UUREX3BqcjYxcFo3bU8xQTBwSnFWMzRwbUxyVl9zY0h6NTVmLV9YcE1WVldaM3JneHZ0dmk2dk1La1pyaU9qS2hTSGljWUkzRy00dkZNUnNzUENuVnRvWVhrRG5BVEotaw?oc=5",
       "published_ts": 1794556800,
-      "published_label": "2026.11.13"
+      "published_label": "2026.11.13",
+      "species": ""
     },
     {
       "id": "0857a6dff4f022bc",
@@ -943,13 +944,12 @@
     },
     {
       "id": "82c3e15ff197b51e",
-      "category": "식용곤충",
+      "category": "곤충산업·정책",
       "title": "작년 곤충산업 591억원…사료용 ‘동애등에’ 식용 ‘고소애’ 성장세",
       "source": "부산일보",
       "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9OMlRkRXJNaW1hZkFjcllSRHVnclAyTndIYWgzdzRHVnRsWmJCWkZhVDBCWVZYT1BCc3VuYkJVVlBUMElvRjZneU43LXAxeHFBQ0F4RzhFYnNyMUJtQ1l3T3ZMM1QxNkFzSkFWejVXWUhSbjd6?oc=5",
       "published_ts": 1794211200,
-      "published_label": "2026.11.09",
-      "species": "갈색거저리"
+      "published_label": "2026.11.09"
     },
     {
       "id": "6dc101c03a838455",
@@ -1017,22 +1017,13 @@
     },
     {
       "id": "d2fa8c2fba80ca28",
-      "category": "일반곤충",
+      "category": "식용곤충",
       "title": "미래 식량난 대안인 식용곤충부터 신기한 반려곤충까지, 가족이 함께하는 생생한 생태교육 현장",
       "source": "경기도뉴스포털",
       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPbDhqbUQ4Ti1EeVUxWktkSENvWHk4M1hxYU9FdEdRQWxEXy1RY29NVGtyNXg0bHhza2dSZFFZUDhmYzAycU1vVk03OUVCekJuY2ZhT1ZVZnVILVRiYlVXNlAxTlBwRTJLZk94SUQ3VmR4dW1QWHVHVVNlczl2SHVlZC1SZGFlLWo4YWFUYg?oc=5",
       "published_ts": 1793865600,
-      "published_label": "2026.11.05"
-    },
-    {
-      "id": "43a6e25a23aafb72",
-      "category": "식용곤충",
-      "title": "여주 ‘밀웜나라’, 식용곤충 첫 HACCP 인증",
-      "source": "한국농어민신문",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9YOFF0YXRJS0IwVXNyeW9QcGdsRFNOVkc4VWc1T3QtVnFTUDMzRndfMmZWREVIdXg1NnlPVzZhUXgwcjFSc3hqbTVyamNLWE1kZ3JtN3ZfOWQyakZ0S0cxSXI0cVFBRDFpRDhDWg?oc=5",
-      "published_ts": 1793692800,
-      "published_label": "2026.11.03",
-      "species": "갈색거저리"
+      "published_label": "2026.11.05",
+      "species": ""
     },
     {
       "id": "5ff792572d74a55c",
@@ -1101,6 +1092,16 @@
       "species": "갈색거저리"
     },
     {
+      "id": "244b4c1fd76a14dd",
+      "category": "식용곤충",
+      "title": "전남광주통합특별시농업기술원, 고소애·콩 단백질로 대체육 함박스테이크 개발",
+      "source": "순천독립신문",
+      "link": "https://news.google.com/rss/articles/CBMi7gNBVV95cUxPTEJZMjdtSm00OUNLcUZkVmFSTDF1OEh1TU53Y3hTTW9qZFphM3JGNWtkZXVDdm9JLXdIelAyZXpYTmxWTW5zVzM2LUd1X1dzdENwenFYa24wbW5ad1Q0VzlwQzZhWU5lRHVBc2MzNXhMa1BlMXMzYzFjNDZEaHpPb0I2b1l4NVBQLWNrbHpWNFFoWGZfYUNYZFVRVFEtazR2dVN5VXdKRjBsa21KU1c4aTVwNXBWVEM4Mm5BcWRwMm9KTURNNVp2WGVzUms3VllzZm1FT2tZdkZ3V1JHVENubFVJTUhsLVlMUm1rU05xOHh6M1ZJTWRwU1AxMEJWd3pOdlYtVnVhdnZRNFZzQ3VaNUptZDd0cXBUTzNyUTNKRk9md211LXJTV0I5bjhVTzJvM2lOLWJZeU9ITjdnQWx6TE5ybGZ3YmRYRkpjZmxHSHBjRG80Q0VMTGQta2szenY2YzA2MjYwdWtVRGt5WHJWWnJjTlc1VFQ4Z013aUh0OTExSVBWeXNmVU5NUUhFRE9PNGpnaTJabk91SEJQWHctd01mTzhBcWJzUVBvRngtNmFzeE5jVDdxQ3pfeGtycTZoRWpVd3RWODNiZDF2YlhrOXlQenZyNkF5R1Y4VXdKQmNPbTVxSkVaX2FTNk5ldw?oc=5",
+      "published_ts": 1793257200,
+      "published_label": "2026.10.29",
+      "species": "갈색거저리"
+    },
+    {
       "id": "9cd9a95e3402c757",
       "category": "해외 동향",
       "title": "Volare completes insect protein production facility",
@@ -1108,16 +1109,6 @@
       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPY05Uc1RkU1V3bDVGdS12Q04xcV9wUUdDWTF5SFJ6U2x6TWIyWGdZbE1VQmNNcUp3QVFHQTRDTmljaVcyTURoZUdGWkRlbEpleDZoOUplMURBZlhlTDVrLTJ2bkRHU2FQcDB0RnVBSlJUMldFUGtfSmtTNHJuUkFVNFhjOF96N0swMmx6Zkp5amNEVWt6S3luR3RpOVRHa1BBRVE?oc=5",
       "published_ts": 1793170800,
       "published_label": "2026.10.28"
-    },
-    {
-      "id": "4ed2cb03a8bdf99d",
-      "category": "식용곤충",
-      "title": "[전북 24시] 김제 푸름곤충, 전국 최초 흰점박이꽃무지 유충 안전관리 인증 획득",
-      "source": "시사저널",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5lQmhEMjBhak0ycWo5Tm9QR09LRDJudG5uQWFyTGN4ZWVHbGU0ZTk5QUw4eEJyWk5kdDRZQ0ZWLXZKSDVZRG42U3BEQUp0dWNsUGl4V003c3NBTDVxYjFBNnphY2tuLXV3UWlHVjJDWdIBc0FVX3lxTE9RY0RURmVmalpQNlRzdmEwNTNTVTE4djIzY3VGeS1jUjh4bDEyU0hBcTlxQnBGeUlrTUNwZTkwRVRuZGpUdnFuNXVPZjBKb0tOVnlENzZRMnAyWm1XNjBETjRmN3NXYTdNbzc5VklxMFVzZXc?oc=5",
-      "published_ts": 1793170800,
-      "published_label": "2026.10.28",
-      "species": "흰점박이꽃무지"
     },
     {
       "id": "f97d1f24b7a138a3",
@@ -1175,15 +1166,6 @@
       "published_label": "2026.10.22"
     },
     {
-      "id": "93e04170a792f97f",
-      "category": "일반곤충",
-      "title": "축사 악취 줄이고 곤충 체험 넓힌다…여주시, 농업기술 현장 점검",
-      "source": "팔당유역신문",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9Kb2Zyd3JzeTVoLVU0RlBRT214dWpEdk5LT2h4Y3dhOE9ZWGE2SjM1UEw3M21lUDkyUF81b2hhR1ZoVEJoNFJOTVpQWlM1d1pUYzFLTk5XWE84eVpwVm14cDl5Z0Z0bzRGTzBr?oc=5",
-      "published_ts": 1792652400,
-      "published_label": "2026.10.22"
-    },
-    {
       "id": "6dfcf892be4e957e",
       "category": "일반곤충",
       "title": "두점박이사슴벌레 암컷 주택가서 발견",
@@ -1191,6 +1173,15 @@
       "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4tYnpiX0JMbWRjVTBpajBVN2dkRlFQOGpEd3JxeUM3Z1NsWlVHendFVE1teFAzaWRORnJVaEd6TkNPMnZWSkh1OUQ3VTEtN3VjTUotaEtmeXZVbG1wd1JfYWpHX0hQUzQ2eUE?oc=5",
       "published_ts": 1792298171,
       "published_label": "2026.10.18"
+    },
+    {
+      "id": "df29e4aa566771ab",
+      "category": "일반곤충",
+      "title": "[독자 한마당/동시] 넓적사슴벌레",
+      "source": "어린이동아",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1tQTN0MUE3M2JRV2VtclZjeWxxXzA4Yk02MV9ScTROSFJ6NUhkUkdoajBiQ0V5UXlUWGNuUnktOXRKS242MXdOUTBURnRzVVdYTDN6VUFsR0RBQzdpb25senlvM0ZoblZT?oc=5",
+      "published_ts": 1792047600,
+      "published_label": "2026.10.15"
     },
     {
       "id": "75b887c38396f6cd",
@@ -1210,6 +1201,25 @@
       "published_ts": 1791874800,
       "published_label": "2026.10.13",
       "species": ""
+    },
+    {
+      "id": "e84c6d452d55e4cd",
+      "category": "일반곤충",
+      "title": "강원도 자연환경연구공원, 17일 곤충체험 행사 ::::: 기사",
+      "source": "춘천MBC",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1Tck90YkppSUQ4dXRQdXAta21ickRERzF4emVKNlEzSngxSENaa1dZZFJrZXVYaUlvSFZYTWRueWE4QVlyYm45R2VfdExENzVRZmZxSE1vd1I?oc=5",
+      "published_ts": 1791529200,
+      "published_label": "2026.10.09"
+    },
+    {
+      "id": "0e2e46ba04879fc6",
+      "category": "식용곤충",
+      "title": "눈썰미 아닌 AI 눈으로… 밀웜 성장 ㎜단위 관리",
+      "source": "조선일보",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOVHpyVVYxNF9IYXo4TXFPaFJsajFoV0UwdHpaQ3VfQ19xTk9VOGxnQ1JGRndHUDdsc1c3TGpGa2diWng3aDRtYWRfMWJmeEFHX2xtajM1YTEtWUhVMC1LOUs4OHZfQ0tnYWlYVXJpVTlBd1dQejJfcFBOUVRrWW5ueU9ySQ?oc=5",
+      "published_ts": 1791356400,
+      "published_label": "2026.10.07",
+      "species": "갈색거저리"
     },
     {
       "id": "f51b7ee4debb3b0f",
@@ -1317,7 +1327,7 @@
       "category": "식용곤충",
       "title": "‘밤꿀ㆍ수벌번데기’로 차린 한가위 별미 한상",
       "source": "우리문화신문",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5xZmR6eXo5VU1FQjhWb2JSaml5OTBFMjQ3N2FPQUZ3SllnVzJVYWpNT1hCSmhiTkZES1dLZkV4TFJhb2hmYzhaekg1NW9FTUdIdzQ3VFlMMkpGaVdPN2JVd3ZyQTk?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5Ma05yZUVqSlBDQWcxcGtOam1fRDQzbFVKcFJ4MklCZWt4VUc5NFBVTXFvNnpXbXlQYndUcXcxdTd2a2NRY0ktamRoTzlENEFSeGRWMFNVTWt0TzlEWTdDM3ZIZHAydjA?oc=5",
       "published_ts": 1789196400,
       "published_label": "2026.09.12",
       "species": "수벌번데기"
@@ -1535,13 +1545,13 @@
       "species": "쌍별귀뚜라미"
     },
     {
-      "id": "d3f5ea19211976b0",
+      "id": "7cb08a4beca9b64c",
       "category": "식용곤충",
-      "title": "농진청, 사료 곤충 ‘뚱보귀뚜라미’ 실내 사육 적정 조건 확립",
-      "source": "한국영농신문",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5QTmxzajlwTUtzclNmTVlYNzNreGs3Nmt4Y0hJNVFXNHNWMk1JcTRValZQaGFiRE9hZm5TLS1ScFo3akt1S19pM091aTNFRUlleEJ6bWNMRHBPd1BLVmFmQmktNUphd29YaU9xQmdn?oc=5",
-      "published_ts": 1769241600,
-      "published_label": "2026.01.24",
+      "title": "[농진청] 사료 곤충 ‘뚱보귀뚜라미’ 실내 사육",
+      "source": "월간친환경",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1ab3N2YzJiSlpja2RudTJGZ3VNYUlpT3VDNHBjWDBod1hvaDRDb09xcUczNDBJemJsWENiU2NwcGw4aUJQcHM5NmRLQ25mb1RsRUJ4TkJCcDFNUU9SeTdhbThiZENqcjNEaVpmblYtYzZvZw?oc=5",
+      "published_ts": 1769155200,
+      "published_label": "2026.01.23",
       "species": ""
     },
     {
@@ -1612,6 +1622,16 @@
       "published_ts": 1764748800,
       "published_label": "2025.12.03",
       "species": "수벌번데기"
+    },
+    {
+      "id": "4befda5a5d7c5397",
+      "category": "식용곤충",
+      "title": "‘이것’만 있다면 ‘달달한’ 추석 연휴 보낼 수 있어요",
+      "source": "농민신문",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAzY3pfY3JFUFh3TTNYemlsREpuTjcxMFVrbmFsX2NJTUxMLU9RbXpDVEExSE81VjQwbWZ0NlotamVaVGtQUl92S0piZGxiZjA4ZUZtUUV6MGZfUQ?oc=5",
+      "published_ts": 1759561200,
+      "published_label": "2025.10.04",
+      "species": ""
     },
     {
       "id": "64cb6d0eacdca7b7",
@@ -1704,24 +1724,14 @@
       "species": "장수풍뎅이유충"
     },
     {
-      "id": "6731c18585858658",
+      "id": "dfc6546b3015e871",
       "category": "식용곤충",
-      "title": "반달소프트, 자동화 곤충사육 로봇 개발... 쌍별귀뚜라미 개체 수 감소 문제해결",
-      "source": "한국영농신문",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBISG92cEpXUE04R1RPb3I3R1ZqT080dzJVR0VYQnM3b3gtT0loM2MyTjBlTnBubG5KdVJVQjg2VFBOOUgySjUyTkRkT05JNmVVMGN1blhpMk8zQ1B4cXVfOFlrX3J3MVBjeTgzeGZn?oc=5",
-      "published_ts": 1732089600,
-      "published_label": "2024.11.20",
-      "species": "쌍별귀뚜라미"
-    },
-    {
-      "id": "bb716c587391516d",
-      "category": "식용곤충",
-      "title": "'동애등에', 정식 가축 되었다",
-      "source": "돼지와사람",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE15ZENGY1dPTlVJdDRCZkk0MW9jaHR4TWFLWFhhc25rVTJGSng0a0c2S3JObVhvZnM2OHNMdnd3Q19EZ2xPdmtrVGQ3bFNkM3NDMUVmRTRBQV9BS1lyczhOLW1HYmU?oc=5",
-      "published_ts": 1693897200,
-      "published_label": "2023.09.05",
-      "species": ""
+      "title": "가을의 전객, 메뚜기가 사라졌습니다",
+      "source": "OhmyNews",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5mMmh1dmp3UGRBRFM0V3JZTFd3d21Qb1E1V0dGOHp0UDdyelZRYzRQTWd1UmdEbmdGWDdxaXN3X0FUYWYxU3pHQjlEb3JyazRCUXl4d1VDRUVLOWpVekUyTFNfaGNvbzc5R1piRVpzWWdQYjlYSkFZ?oc=5",
+      "published_ts": 1728543600,
+      "published_label": "2024.10.10",
+      "species": "메뚜기"
     },
     {
       "id": "428cd383b9f0bbd4",
@@ -1762,16 +1772,6 @@
       "published_ts": 1593759600,
       "published_label": "2020.07.03",
       "species": "누에번데기"
-    },
-    {
-      "id": "a1fb16cd991bf32b",
-      "category": "식용곤충",
-      "title": "“벼메뚜기, 자연과 비슷한 환경서 튼실하게 키워 인기 만점”",
-      "source": "농민신문",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBESElGSmVWcElmd3U2dU9qNGs2SUpEZktkakJrNklNZ19VeGNMVGQ2Y3JMNGN5VFBDRHFFY1dEVGZuM1RZQjNkOXdEbFRlakVObEhwSXNwNjFldw?oc=5",
-      "published_ts": 1591858800,
-      "published_label": "2020.06.11",
-      "species": "메뚜기"
     },
     {
       "id": "10fab8ac5cf3831e",
