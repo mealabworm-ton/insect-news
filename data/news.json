@@ -1,6 +1,15 @@
 {
-  "updated_at": "2026.12.15 17:23",
+  "updated_at": "2026.12.15 19:23",
   "articles": [
+    {
+      "id": "c2de24939bd3eb08",
+      "category": "대체식품",
+      "title": "대체육·식물성 우유 왜 안 살까…‘필요성 못 느껴’ 50.9%",
+      "source": "푸드투데이",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5RTGdrM0l5cVVlZFl5THc2MlY3cTRQZlZ3a2pMNzFuY0ZUS3RjVEFPQU1ManNkc0V6UkRndF9QWU5PbjNOWGVPTTB0OWVKQXBVejhKeXNiMHU3U2t6dkVZbjY4TUN5Zw?oc=5",
+      "published_ts": 1797325542,
+      "published_label": "2026.12.15"
+    },
     {
       "id": "96fd1a2b2ec9f0ca",
       "category": "대체식품",
@@ -583,15 +592,6 @@
       "published_label": "2026.12.09"
     },
     {
-      "id": "24e271518358b536",
-      "category": "대체식품",
-      "title": "게터, 식사대용 식물성 단백질 쉐이크 개발…2027년 상반기 출시 예정",
-      "source": "세계일보",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE00V253clFBQXUzU3YxbTBTeTN1S29sMy12Rk9zc19IYkJ0dnBiT2VWMU9zaS1pVXRTLUNzbVl0d0JtRzVQRU9FaW9WVS1oMXg5Q05zTzBaSlDSAVRBVV95cUxQZGZwWmhjeE9lWVY3YzNrOHlMVHE4NnpFeF8xbTB4QVdOWEJXS0ZFUEppMWVMSHhkZjNuOXRVa0RxM1MxUXJ1MERLYlZPNUw5WUtHb0w?oc=5",
-      "published_ts": 1796780751,
-      "published_label": "2026.12.09"
-    },
-    {
       "id": "690647e32ddba194",
       "category": "일반곤충",
       "title": "충북서 탄생한 ‘붉은장수’… 장수풍뎅이 품종 새 역사",
@@ -806,12 +806,13 @@
     },
     {
       "id": "48c3924518c8d5af",
-      "category": "곤충산업·정책",
+      "category": "식용곤충",
       "title": "곤충 산업 5년간 42.8% 신장 590억 규모…식용 곤충 시장 34% 차지",
       "source": "식품음료신문",
       "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5CTmtRd2Z6UUREX3BqcjYxcFo3bU8xQTBwSnFWMzRwbUxyVl9zY0h6NTVmLV9YcE1WVldaM3JneHZ0dmk2dk1La1pyaU9qS2hTSGljWUkzRy00dkZNUnNzUENuVnRvWVhrRG5BVEotaw?oc=5",
       "published_ts": 1794556800,
-      "published_label": "2026.11.13"
+      "published_label": "2026.11.13",
+      "species": ""
     },
     {
       "id": "0857a6dff4f022bc",
@@ -1212,15 +1213,6 @@
       "published_label": "2026.10.01"
     },
     {
-      "id": "a3b0d1c922247362",
-      "category": "해외 동향",
-      "title": "Insect protein",
-      "source": "BusinessWorld",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBNamlqcGtud09yeHU0RVFxSWlfME9jbHowY0tQQ2VPVTdZQ29BQ3B6aVQ2cURlTGZxaEV3RFNKMGtpUWlLdzYybWoyazg5dWVNSlZKOUVfWGpYMVU3MzlJOGh4bWhnVTFOQXh3enJBVUtpcUlH?oc=5",
-      "published_ts": 1790838000,
-      "published_label": "2026.10.01"
-    },
-    {
       "id": "9b6d34d3ea6a253f",
       "category": "해외 동향",
       "title": "SAFRIC 2026: Insectafriq to host the first African Edible Insects Fair in Abidjan on 4–5 December",
@@ -1308,7 +1300,7 @@
       "category": "식용곤충",
       "title": "‘밤꿀ㆍ수벌번데기’로 차린 한가위 별미 한상",
       "source": "우리문화신문",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5xZmR6eXo5VU1FQjhWb2JSaml5OTBFMjQ3N2FPQUZ3SllnVzJVYWpNT1hCSmhiTkZES1dLZkV4TFJhb2hmYzhaekg1NW9FTUdIdzQ3VFlMMkpGaVdPN2JVd3ZyQTk?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5Ma05yZUVqSlBDQWcxcGtOam1fRDQzbFVKcFJ4MklCZWt4VUc5NFBVTXFvNnpXbXlQYndUcXcxdTd2a2NRY0ktamRoTzlENEFSeGRWMFNVTWt0TzlEWTdDM3ZIZHAydjA?oc=5",
       "published_ts": 1789196400,
       "published_label": "2026.09.12",
       "species": "수벌번데기"
@@ -1376,6 +1368,15 @@
       "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9yb0dNQXprV3FQaEFrWWFpMjdqVEh4YUZ3dDJac3NsZ1RpWEs4bUl5akpuc3dYVEJzUm10Umt6enBUNkdCVFRZU1djaXdnYmkwNEtfdnhqd1NXeVpBZF9fMVJXVktRTlXSAWtBVV95cUxQQlluLVBaLVBuRkZEYmg5V25NX01hNWJQZ1hEMGtzd3FrOG1zSm1meDZCelhjUkh1RDUtbjNFUWllSTFaSmp2c09MLWIwcUlrb0xhSW1PWlZ1V2RsNnFBMDhFaDkzYlRhU2xqYw?oc=5",
       "published_ts": 1788418800,
       "published_label": "2026.09.03"
+    },
+    {
+      "id": "089d45c72acda19e",
+      "category": "해외 동향",
+      "title": "Beta Bugs boosts insect protein ambitions with new funding and partnership",
+      "source": "All about feed",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUWlJdVVoOWRyaEhaN2hXQWdQYl8yNlo1REQ4RGpUWHNRQUdzY1lmWHRQZ3lGU2N3Y2MwRFNDUlY0ZlZGb2pBaHh0VkZxVlhtYmhMSi1KNkZMejk3QlRXU2RUQmdzWENmcHVBSkIwSUV1LWZIRm9hM053bWF3TGpyU0tHaHp1TmZvZ2RHTm9hSmxDY3VsTmx4eDE1aE01WUpLZjdORDNoVmtDOHBBOEE?oc=5",
+      "published_ts": 1787641200,
+      "published_label": "2026.08.25"
     },
     {
       "id": "16eac9241d017808",
@@ -1526,13 +1527,13 @@
       "species": "쌍별귀뚜라미"
     },
     {
-      "id": "7cb08a4beca9b64c",
+      "id": "d3f5ea19211976b0",
       "category": "식용곤충",
-      "title": "[농진청] 사료 곤충 ‘뚱보귀뚜라미’ 실내 사육",
-      "source": "월간친환경",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1ab3N2YzJiSlpja2RudTJGZ3VNYUlpT3VDNHBjWDBod1hvaDRDb09xcUczNDBJemJsWENiU2NwcGw4aUJQcHM5NmRLQ25mb1RsRUJ4TkJCcDFNUU9SeTdhbThiZENqcjNEaVpmblYtYzZvZw?oc=5",
-      "published_ts": 1769155200,
-      "published_label": "2026.01.23",
+      "title": "농진청, 사료 곤충 ‘뚱보귀뚜라미’ 실내 사육 적정 조건 확립",
+      "source": "한국영농신문",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5QTmxzajlwTUtzclNmTVlYNzNreGs3Nmt4Y0hJNVFXNHNWMk1JcTRValZQaGFiRE9hZm5TLS1ScFo3akt1S19pM091aTNFRUlleEJ6bWNMRHBPd1BLVmFmQmktNUphd29YaU9xQmdn?oc=5",
+      "published_ts": 1769241600,
+      "published_label": "2026.01.24",
       "species": ""
     },
     {
@@ -1594,6 +1595,15 @@
       "species": "쌍별귀뚜라미"
     },
     {
+      "id": "c52d817f75c21093",
+      "category": "곤충산업·정책",
+      "title": "[지역 농업 우리가 살린다] \"곤충 활용 사료...지역 넘어 글로벌 진출 '박차'\"",
+      "source": "동양일보",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9lNEdnX1hVcThvVmVhdE5LZ21yc0dXMHdYWXVxRmJWNFFlemtyWHZtYXBxRXg2RU9fQldiNF9uMkpJWTVDRUJtNHV0RlVXZEQ5VThVZHg1OGFma0lhamFrQ3haaFZOUkNHMXpR?oc=5",
+      "published_ts": 1768377600,
+      "published_label": "2026.01.14"
+    },
+    {
       "id": "60da11037a6a2367",
       "category": "식용곤충",
       "title": "수벌번데기 분말 고령층 근육 개선 효과",
@@ -1612,6 +1622,16 @@
       "published_ts": 1764748800,
       "published_label": "2025.12.03",
       "species": "수벌번데기"
+    },
+    {
+      "id": "4befda5a5d7c5397",
+      "category": "식용곤충",
+      "title": "‘이것’만 있다면 ‘달달한’ 추석 연휴 보낼 수 있어요",
+      "source": "농민신문",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAzY3pfY3JFUFh3TTNYemlsREpuTjcxMFVrbmFsX2NJTUxMLU9RbXpDVEExSE81VjQwbWZ0NlotamVaVGtQUl92S0piZGxiZjA4ZUZtUUV6MGZfUQ?oc=5",
+      "published_ts": 1759561200,
+      "published_label": "2025.10.04",
+      "species": ""
     },
     {
       "id": "64cb6d0eacdca7b7",
@@ -1684,44 +1704,34 @@
       "species": "백강잠"
     },
     {
-      "id": "12852d3cc86ec9df",
+      "id": "7a99cb18af224ac0",
       "category": "식용곤충",
-      "title": "[팩트체크] 개미는 못 먹는다고?…식용 허용되는 곤충은",
-      "source": "매일경제 마켓",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5raWRyVGVRekpOWDE5R0Y2Y3NfQU14MFZxckR4bkFsTWhVYVNramlWQU5sSklxX2R6QlE0Sy1pSjZINlc0aEpyazROck5MTnhh?oc=5",
-      "published_ts": 1753686000,
-      "published_label": "2025.07.28",
+      "title": "개미로 요리하면 ‘식품위생법’ 위반",
+      "source": "소년한국일보",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0wRnZNYko0NnRXNFRvZlNlZkozdDNuc3RONlBtTTRucG41ZmkzNnZfMkl5bEIyUzQzQTNMUTN0dEdVS1FiMXc3cmtQb2pLOWNXVHRYbUV6TkU0RGlPVkFvZXU2Rjd0ZWx4UVlqaNIBcEFVX3lxTFBQeUV3OFdRbnViWmFjam5RMHQxVEJXM2JVdFc0RDRrNS1nOWJKWjFSdjZJR05JdkdieUNXV1RZUm5rWDE2Q1YzTTBoU0JRZ3hUMkFuQjg1eGotSFFPSHZ4YkZ3Yi0tRVQ3ZV84emcwTWI?oc=5",
+      "published_ts": 1754377200,
+      "published_label": "2025.08.05",
       "species": ""
     },
     {
-      "id": "dfc6546b3015e871",
+      "id": "547fb3bdc2c92baa",
       "category": "식용곤충",
-      "title": "가을의 전객, 메뚜기가 사라졌습니다",
-      "source": "OhmyNews",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5mMmh1dmp3UGRBRFM0V3JZTFd3d21Qb1E1V0dGOHp0UDdyelZRYzRQTWd1UmdEbmdGWDdxaXN3X0FUYWYxU3pHQjlEb3JyazRCUXl4d1VDRUVLOWpVekUyTFNfaGNvbzc5R1piRVpzWWdQYjlYSkFZ?oc=5",
-      "published_ts": 1728543600,
-      "published_label": "2024.10.10",
-      "species": "메뚜기"
+      "title": "“장수풍뎅이 유충 신기해요”",
+      "source": "충청매일",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBJSVMxcmNHWUxpZ1NLYlRvYTh4QUp4RDhPV0o0eDk2cTh1NXFXWkRKbXR2VEFPZ09MbGNZQ3F4OWpFdjBNMERyOHlwMDdBYmtRckdfVm93T3BBU3BZV2g0RWtJeGNLb21jaXc?oc=5",
+      "published_ts": 1745564400,
+      "published_label": "2025.04.25",
+      "species": "장수풍뎅이유충"
     },
     {
-      "id": "5f209e738df48949",
+      "id": "428cd383b9f0bbd4",
       "category": "식용곤충",
-      "title": "㈜239바이오, 식용곤충 쌍별귀뚜라미를 대중음식 파스타와 떡갈비 소재로 탄생시켜",
-      "source": "테크월드",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1ZTHpmeGdfS3RmVEY4bTFzZ2pOVU9wTHVEZ1phNm5RMUF3Z0k0ZGFmVkRUYUc2TXo3VnVwY254aHRXVkJTMXN4LW4yYzJudTI2a2ZxMUJzSkRJdDRDQWxjTjVJRzlfWlRs?oc=5",
-      "published_ts": 1728025200,
-      "published_label": "2024.10.04",
-      "species": "쌍별귀뚜라미"
-    },
-    {
-      "id": "bb716c587391516d",
-      "category": "식용곤충",
-      "title": "'동애등에', 정식 가축 되었다",
-      "source": "돼지와사람",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE15ZENGY1dPTlVJdDRCZkk0MW9jaHR4TWFLWFhhc25rVTJGSng0a0c2S3JObVhvZnM2OHNMdnd3Q19EZ2xPdmtrVGQ3bFNkM3NDMUVmRTRBQV9BS1lyczhOLW1HYmU?oc=5",
-      "published_ts": 1693897200,
-      "published_label": "2023.09.05",
-      "species": ""
+      "title": "경상국립대, ㈜엠씨이에 ‘슈퍼밀웜 기반 폐플라스틱 분해기술’ 이전",
+      "source": "경남도민신문",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE53Rk5kcHdGT0dFOUExN1l6Ny1LcmlfSWxoc0N0NU1LSG9MR01wWHAtOWRKQnNKeE9nSDZtb0NDTkRPWDVQSXFaaEk2dDVvSGRhNTRCZjlnNEJVX3NVMXpqaTdDdHA1bnh4?oc=5",
+      "published_ts": 1691305200,
+      "published_label": "2023.08.06",
+      "species": "아메리카왕거저리"
     },
     {
       "id": "ef4da36f28d814e6",
@@ -1754,14 +1764,14 @@
       "species": "누에번데기"
     },
     {
-      "id": "8848c9ac09e0bb6d",
+      "id": "a1fb16cd991bf32b",
       "category": "식용곤충",
-      "title": "‘고소애’보다도 큰 ‘아메리카왕거저리’, 책자로 소개",
-      "source": "대한급식신문",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5zMVo3YVJBbnJQc3FUMi02WEFhdWNXVllOMTVfNXc4TjVjTXVKWGZMVlZBWnFDMTM0YTdQMkFtSjhUV0paSnhUMktwUi1YWTJFdEhYQ1drakg2X0VzaHFwTm5QOXl5eEtzcUE?oc=5",
-      "published_ts": 1592809200,
-      "published_label": "2020.06.22",
-      "species": "아메리카왕거저리"
+      "title": "“벼메뚜기, 자연과 비슷한 환경서 튼실하게 키워 인기 만점”",
+      "source": "농민신문",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBESElGSmVWcElmd3U2dU9qNGs2SUpEZktkakJrNklNZ19VeGNMVGQ2Y3JMNGN5VFBDRHFFY1dEVGZuM1RZQjNkOXdEbFRlakVObEhwSXNwNjFldw?oc=5",
+      "published_ts": 1591858800,
+      "published_label": "2020.06.11",
+      "species": "메뚜기"
     },
     {
       "id": "10fab8ac5cf3831e",
@@ -1772,16 +1782,6 @@
       "published_ts": 1579766400,
       "published_label": "2020.01.23",
       "species": "누에번데기"
-    },
-    {
-      "id": "3b0d16a419c009dd",
-      "category": "식용곤충",
-      "title": "‘꽃벵이·장수애’ 식용곤충 2종 식품원료 인정",
-      "source": "대한급식신문",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE93YTJPdWt2S2REbWgtMXFfbi04THRKTUZ1VERMbUhkQ1lFSjNmZTYzTHNuWGV0blljZEZNcXBiakxnbWNpUmxWd2JBS0ZLSFNkb3V1RDE3Tl9DV2VTTHZhempacXg2OE8zemc?oc=5",
-      "published_ts": 1484035200,
-      "published_label": "2017.01.10",
-      "species": "장수풍뎅이유충"
     }
   ]
 }
