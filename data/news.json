@@ -1,6 +1,15 @@
 {
-  "updated_at": "2026.12.15 15:23",
+  "updated_at": "2026.12.15 17:23",
   "articles": [
+    {
+      "id": "96fd1a2b2ec9f0ca",
+      "category": "대체식품",
+      "title": "수율 개선 나선 가공업체…식물성 단백질 가공 장비 시장 2035년까지 성장 전망 - 뉴스 및 통계",
+      "source": "IndexBox",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQVjVyLUk1SDQyOTdDSjg4WTFJTzlRYUNKRE12WEtqZk51RVpsYXlxanM2c1ZhWFduQ1BxZ3czTTFUOEtvYk1pSk1EN214bldGRzBoZ1h4QjNXSFFiWUVTeGdjTjFJY0xDbEJnazdKZWZHZmdxN1NWYTFyMjRJU184VnJvSkZ3UHhRT05jenJveFFVbjdpbGpzbmkxTzh6YVBsSEc4cXlYYnRfQ1lpRC11eE9JYTZtX0Vxc21JOU5ldy1QQmFDNWJ1M2NJLTg?oc=5",
+      "published_ts": 1797315368,
+      "published_label": "2026.12.15"
+    },
     {
       "id": "2a9630bcbf131561",
       "category": "식용곤충",
@@ -90,7 +99,7 @@
       "category": "식용곤충",
       "title": "식용곤충 안전성 사육단계부터 확보",
       "source": "보건신문",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBESFFmUnJCMFAxbVdJWkRkNmp1d3FPd2RBaC1rTDNLR1NBaDE1TlI3M1FXMWZrZkQyOU5uVXRJeUpNQ1h6Qy04UHpOVDRRcHROUUFZcVRWMlNFQ1ZvRXdITTBjZlI?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5KZ0pKek9zcWQwSVpkU0F4WEFQbHBldW5HeFFiRzEzRjUxaVk2ZVJncllwMlVuNjA2RGlzLUpjVlNjOUcwOVNmYUpaa09vVExtX2pkdHJ6WlVfX0RDVHN2OVB1RQ?oc=5",
       "published_ts": 1797211412,
       "published_label": "2026.12.14",
       "species": ""
@@ -169,15 +178,6 @@
       "published_label": "2026.12.13"
     },
     {
-      "id": "aa84adb64b889168",
-      "category": "대체식품",
-      "title": "국산 콩 기반 대체식품 산업 성과 공유",
-      "source": "전북금강일보",
-      "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE1YUkU0cHdlYUVFcUVuRG1mZkN3bUVlVXdPSVpZNGhvbXpDc1dHM1Y1VTN0b0ZHUTZtR19RM0U3OU8?oc=5",
-      "published_ts": 1797147420,
-      "published_label": "2026.12.13"
-    },
-    {
       "id": "8b57fe3f19208e0f",
       "category": "대체식품",
       "title": "포항시, AI·바이오 접목한 미래식품산업 육성 나서…대체식품 시장 경쟁력 확보 매진",
@@ -233,6 +233,15 @@
       "published_label": "2026.12.12"
     },
     {
+      "id": "814acbbe68768e25",
+      "category": "대체식품",
+      "title": "익산시 국산 콩 기반 식물성 대체식품 산업 육성",
+      "source": "전북제일신문",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9EVXBJRHo5Ti0zTF9xMnFuWFVmRjVJUVV0bnJHMEZaNkFtYkdxMnF4LUtvdW82cEE3ajYwLWFlUWVabGJwV3BoeWw0MmtteHJWbUxnYnhIWUE5WDYtMWxoMlNYUF9ycm84OXc?oc=5",
+      "published_ts": 1797046368,
+      "published_label": "2026.12.12"
+    },
+    {
       "id": "b7f7ebc03ab3d2d6",
       "category": "대체식품",
       "title": "익산시, 국산 콩으로 대체식품 산업 키운다…농업·식품산업 연계 강화",
@@ -240,15 +249,6 @@
       "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1ScTNkXzlXcThSbFRMTXFfbm5hNmkzZjNvMXdDYnhDTzVBT2NWaDhvN3M1bWtLZV9rOExDLVFpWjZqU1dwVTRCM3Z1SmlxcElXYWh4elNOQ0pJYW1VRTcxd0s1Zw?oc=5",
       "published_ts": 1797033575,
       "published_label": "2026.12.12"
-    },
-    {
-      "id": "93f9a99a93781299",
-      "category": "대체식품",
-      "title": "익산시, 국산 콩 기반 식물성 대체식품 생태계 구축",
-      "source": "웹이코노미",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBHSFNkbU9BRVpmNnptU1FfakFFVHRzSGEwdzZyLU40VjJJNWFSalpKU1o0MEItTk0wQ2FZdWQ1c2RGYlNzN3ZxVFVDdUVSQjJXTUNqRVVwR1JzaWZwT0ozTkhYN0x3RTlYLUR5eFFGZjFxQQ?oc=5",
-      "published_ts": 1796984944,
-      "published_label": "2026.12.11"
     },
     {
       "id": "446a1c091e266233",
@@ -317,6 +317,15 @@
       "published_ts": 1796954331,
       "published_label": "2026.12.11",
       "species": ""
+    },
+    {
+      "id": "bd91894fbf405e01",
+      "category": "대체식품",
+      "title": "익산서 고단백 ‘대단콩’ 1톤 수확…국산 콩 대체식품 개발 성과 공유",
+      "source": "브릿지경제",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9tQ3dMSjdWSkxxWjhuWmxhOEdWbUw1clowSGpFZGQwRC1tdV84RnFwbHVJRWZWcDFQeWVCMnJEdmE5VjA4dXJ5aG9RYjZyZTlrRmZ2OFBaUQ?oc=5",
+      "published_ts": 1796954160,
+      "published_label": "2026.12.11"
     },
     {
       "id": "8fa0d742c0b0d986",
@@ -609,15 +618,6 @@
       "published_ts": 1796721450,
       "published_label": "2026.12.08",
       "species": "갈색거저리"
-    },
-    {
-      "id": "c519b9aec9fc3c43",
-      "category": "대체식품",
-      "title": "유제품·식물성 대체식품을 한 라인에서…액상식품 제조의 경계 파괴",
-      "source": "푸드아이콘",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBjREdLWkV1SWc1c3c5NUxjaFp0SUF2OFBTLTFyaHhIUVlGeXE3czNfVEh3ajY5MzQ1X3AyaTNTY1NNbm03bncwV0pMYVhZX05SeXBKSVNfbVp5cWs0OG9mcEhXaUJiOWFsNmNZWg?oc=5",
-      "published_ts": 1796677200,
-      "published_label": "2026.12.08"
     },
     {
       "id": "e451f66a8b78eca7",
@@ -968,15 +968,6 @@
       "published_ts": 1794211200,
       "published_label": "2026.11.09",
       "species": "갈색거저리"
-    },
-    {
-      "id": "6dc101c03a838455",
-      "category": "곤충산업·정책",
-      "title": "제주 곤충산업업체 53곳 전국 1.9%에 그쳐…사료용 곤충시장 급성장 '새 기회'",
-      "source": "제주뉴스",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBSeW4zVUttcjE2NzhIOHY0X0lzWDRXS054SWY4V1NHelJRRkJJczBYaEhfRUU0S3RDTnJSbmV3bjFtWWhSUTNHRUlVMy00TXRhWVNzZGhia3VUWTdlRGZGSW5qN0dEUEczT1FN0gFuQVVfeXFMUGppS2psUTM5WkRqUng5OHBKSzhzQVh2Nk9mc1lMQmJseDRMMEpiSjBUT3JRaGxKdDZUU0MtNnA2ZHNoT0VtNUR2WmE2d0Q1LTczYWhRSDZTVTYzUmNDV3N5RDJuMkYybVRudUVnV0E?oc=5",
-      "published_ts": 1794211200,
-      "published_label": "2026.11.09"
     },
     {
       "id": "6af6a6be6ef63e99",
@@ -1554,6 +1545,15 @@
       "published_label": "2026.01.22"
     },
     {
+      "id": "7f3e810cef7af8f6",
+      "category": "곤충산업·정책",
+      "title": "SB위드아그로, ‘스마트팜-곤충농가’ 순환경제 모델 구축",
+      "source": "서울경제TV",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9yTlN6M1FTbVpJMFEwUUxkTHNsYjYydFZzblFPWDJ6cV9vUEprNHltQTBQY0dESDRCcHpXWDN4U2VSZGZzTzZpSXMxa2pCSGNpSm5NVjVueVJUc1hIejRkUldnRzI?oc=5",
+      "published_ts": 1768982400,
+      "published_label": "2026.01.21"
+    },
+    {
       "id": "fdcf05167fbebc36",
       "category": "식용곤충",
       "title": "농진청, 뚱보귀뚜라미 발굴…파충류 먹이 귀뚜라미 편중 완화 추진",
@@ -1684,24 +1684,14 @@
       "species": "백강잠"
     },
     {
-      "id": "eaffef4664ce490a",
+      "id": "12852d3cc86ec9df",
       "category": "식용곤충",
       "title": "[팩트체크] 개미는 못 먹는다고?…식용 허용되는 곤충은",
-      "source": "연합뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5ZWl9TU0JmN3RldklET01TdUhCcTJzbWdJYldXZ0ZtbHg1YlYzeXdNekozdVRXOWh6Z19MTjVjTWJhUV9XVklMbzV2VzViZzF2WFRvdTVDYlpyZVU?oc=5",
+      "source": "매일경제 마켓",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5raWRyVGVRekpOWDE5R0Y2Y3NfQU14MFZxckR4bkFsTWhVYVNramlWQU5sSklxX2R6QlE0Sy1pSjZINlc0aEpyazROck5MTnhh?oc=5",
       "published_ts": 1753686000,
       "published_label": "2025.07.28",
       "species": ""
-    },
-    {
-      "id": "547fb3bdc2c92baa",
-      "category": "식용곤충",
-      "title": "“장수풍뎅이 유충 신기해요”",
-      "source": "충청매일",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBJSVMxcmNHWUxpZ1NLYlRvYTh4QUp4RDhPV0o0eDk2cTh1NXFXWkRKbXR2VEFPZ09MbGNZQ3F4OWpFdjBNMERyOHlwMDdBYmtRckdfVm93T3BBU3BZV2g0RWtJeGNLb21jaXc?oc=5",
-      "published_ts": 1745564400,
-      "published_label": "2025.04.25",
-      "species": "장수풍뎅이유충"
     },
     {
       "id": "dfc6546b3015e871",
@@ -1714,6 +1704,16 @@
       "species": "메뚜기"
     },
     {
+      "id": "5f209e738df48949",
+      "category": "식용곤충",
+      "title": "㈜239바이오, 식용곤충 쌍별귀뚜라미를 대중음식 파스타와 떡갈비 소재로 탄생시켜",
+      "source": "테크월드",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1ZTHpmeGdfS3RmVEY4bTFzZ2pOVU9wTHVEZ1phNm5RMUF3Z0k0ZGFmVkRUYUc2TXo3VnVwY254aHRXVkJTMXN4LW4yYzJudTI2a2ZxMUJzSkRJdDRDQWxjTjVJRzlfWlRs?oc=5",
+      "published_ts": 1728025200,
+      "published_label": "2024.10.04",
+      "species": "쌍별귀뚜라미"
+    },
+    {
       "id": "bb716c587391516d",
       "category": "식용곤충",
       "title": "'동애등에', 정식 가축 되었다",
@@ -1724,16 +1724,6 @@
       "species": ""
     },
     {
-      "id": "428cd383b9f0bbd4",
-      "category": "식용곤충",
-      "title": "경상국립대, ㈜엠씨이에 ‘슈퍼밀웜 기반 폐플라스틱 분해기술’ 이전",
-      "source": "경남도민신문",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE53Rk5kcHdGT0dFOUExN1l6Ny1LcmlfSWxoc0N0NU1LSG9MR01wWHAtOWRKQnNKeE9nSDZtb0NDTkRPWDVQSXFaaEk2dDVvSGRhNTRCZjlnNEJVX3NVMXpqaTdDdHA1bnh4?oc=5",
-      "published_ts": 1691305200,
-      "published_label": "2023.08.06",
-      "species": "아메리카왕거저리"
-    },
-    {
       "id": "ef4da36f28d814e6",
       "category": "식용곤충",
       "title": "아메리카왕거저리 유충, 먹거리로 , 갈색거저리 등 '작은가축' 대열에",
@@ -1742,16 +1732,6 @@
       "published_ts": 1686657202,
       "published_label": "2023.06.13",
       "species": "아메리카왕거저리"
-    },
-    {
-      "id": "ac20717460875fba",
-      "category": "식용곤충",
-      "title": "양봉으로 얻는 건 ‘꿀’만이 아니다",
-      "source": "대한급식신문",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB6aU9YamgzdERXbHFaQjRLS2l5Zkxjbk1QTFdfV1FrNmR6eUp4WFUtenhEdU1PWWZUVmxSaVFGUS1OR3dEYktRd2dIZW9HcERVTWx3ck0wQ3JEVXdfY081R19jT3RtQm55?oc=5",
-      "published_ts": 1671955200,
-      "published_label": "2022.12.25",
-      "species": ""
     },
     {
       "id": "861552aca8834630",
@@ -1774,6 +1754,16 @@
       "species": "누에번데기"
     },
     {
+      "id": "8848c9ac09e0bb6d",
+      "category": "식용곤충",
+      "title": "‘고소애’보다도 큰 ‘아메리카왕거저리’, 책자로 소개",
+      "source": "대한급식신문",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5zMVo3YVJBbnJQc3FUMi02WEFhdWNXVllOMTVfNXc4TjVjTXVKWGZMVlZBWnFDMTM0YTdQMkFtSjhUV0paSnhUMktwUi1YWTJFdEhYQ1drakg2X0VzaHFwTm5QOXl5eEtzcUE?oc=5",
+      "published_ts": 1592809200,
+      "published_label": "2020.06.22",
+      "species": "아메리카왕거저리"
+    },
+    {
       "id": "10fab8ac5cf3831e",
       "category": "식용곤충",
       "title": "말린 누에가 파킨슨병 억제…동물실험으로 입증",
@@ -1782,6 +1772,16 @@
       "published_ts": 1579766400,
       "published_label": "2020.01.23",
       "species": "누에번데기"
+    },
+    {
+      "id": "3b0d16a419c009dd",
+      "category": "식용곤충",
+      "title": "‘꽃벵이·장수애’ 식용곤충 2종 식품원료 인정",
+      "source": "대한급식신문",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE93YTJPdWt2S2REbWgtMXFfbi04THRKTUZ1VERMbUhkQ1lFSjNmZTYzTHNuWGV0blljZEZNcXBiakxnbWNpUmxWd2JBS0ZLSFNkb3V1RDE3Tl9DV2VTTHZhempacXg2OE8zemc?oc=5",
+      "published_ts": 1484035200,
+      "published_label": "2017.01.10",
+      "species": "장수풍뎅이유충"
     }
   ]
 }
