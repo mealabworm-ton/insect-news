@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026.12.16 23:25",
+  "updated_at": "2026.12.17 01:26",
   "articles": [
     {
       "id": "6da1429d5b328b05",
@@ -15,7 +15,7 @@
       "category": "대체식품",
       "title": "684억 투자 이끈 ‘알키미스트’…배양육·인공장기 사업화 속도",
       "source": "한스경제",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9Gem8yTmlkYmd4ZkFmOXFCWk01YVcwckpjMGUzSW1xNmpnd2Z2OXg4dFRIQk5qbWlPcnpoMjBqNFllVFNmLUxqNnAwaG5pbllDYlBwNzdSN2RNSE1zcmhXbDNYRm5hamx2UDJ30gFvQVVfeXFMTUlvWU9NWEpqS0VpWmdvNjB4ZFlnQ0RyeWRtM1psX0NackRfSkZXUFp1TjU3a1dLUmxNdC1vTTYtV3lVM1ZTTks5V0hxZFRFZmIteVVfa2lMckxoSXgyME9FMDBDZDN4VjFmU1l0REtj?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9kUnZHbURPTjJBT3VZV3NHMXlNSmJFV0lrRXAzcHVMU2t1dVBwRE1LSGM5cmZaUk5MX0lkM292Sll1NEVpVjdjZ29pOGdWTDZvVVpCakhOMC11Q05FTTJIdGotN0xpdFZYRnc1TA?oc=5",
       "published_ts": 1797413978,
       "published_label": "2026.12.16"
     },
@@ -163,16 +163,6 @@
       "source": "농축유통신문",
       "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9RdHB3bzAxaUxSOFhEckNCQ0U5eG1OOTJoQ2d0V2R6Z2dUX0oxc1JlamkxYThHQjg0YmpLcHF1OFBHTURYSlA1d2V5UmNaYVhaUF9MVWowdzdKb2htbFJ0YjhnVXB3SkdO?oc=5",
       "published_ts": 1797213849,
-      "published_label": "2026.12.14",
-      "species": ""
-    },
-    {
-      "id": "fd1384d9d9ec0c8b",
-      "category": "식용곤충",
-      "title": "올해 5개 농장 식용곤충 생산단계 HACCP 인증",
-      "source": "축산신문",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE96dEk0ZTJjZHZuekFNZWpqQ0ZHdjlkWmVYUU9ncndtZVV5UDV0Qnc1V2ZGZ2NiWlF6QXpPd1Fvb2hlcFZ1UzU3UGUtbkM2U2dLck9uVTFuQWJMdkZlUG9yeF81Wm1EdS1s?oc=5",
-      "published_ts": 1797212930,
       "published_label": "2026.12.14",
       "species": ""
     },
@@ -343,6 +333,16 @@
       "species": ""
     },
     {
+      "id": "3e544a85361ddc1f",
+      "category": "식용곤충",
+      "title": "한국식품안전관리인증원, ‘식용곤충 안전인증’ 첫 도입…인증 농가 매출 200% 급증",
+      "source": "ppss.kr",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1Cdlh6V1pmU1RsejNjd3ZhVW5kekdqSW4tUUlDMEtnaktONzdTMXdzUGhGVUY5SzkxaTgzUXltd21FYWdKU3lSMHlEYVBDZzVHYy1YWjIwNmpsN0RKUEtoQjRmOTE?oc=5",
+      "published_ts": 1796969513,
+      "published_label": "2026.12.11",
+      "species": ""
+    },
+    {
       "id": "51e8dd4886b3c54d",
       "category": "식용곤충",
       "title": "식용 곤충 ‘동애등에’ 사료화 논의…양돈산업, 게임체인저 되나",
@@ -390,12 +390,12 @@
       "published_label": "2026.12.11"
     },
     {
-      "id": "6802272f456a39ac",
+      "id": "c3ebf1293f0a6482",
       "category": "식용곤충",
-      "title": "해썹인증원, 식용곤충 생산단계 안전관리 농가 5곳 첫 인증",
-      "source": "푸드투데이",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5WblVYeXRkVFYycGJsWGI5Yy16U1pTME1qRHNUUnZvQnlxOG9zWTVtcTFvUFhzVkR2dlN3ak1fR28xTmo1OXNjY20wV1ZoR0ZqNU1DcEFkZjd0NThydDdEcFFNWml4dw?oc=5",
-      "published_ts": 1796952269,
+      "title": "식용곤충 생산단계 안전관리 첫 인증…강원도농산물원종장 등 5개소",
+      "source": "식품저널 foodnews",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFByMkhMNHlCSWpmTE8yeGR3VWdSeVNPZDBlTnc2cGJyWUhCOThQRUtDbGNSaUtSZXJlQjN2aVA4RUVHUlNaaWVYRVB6UXRvRktkOTBzUEk3WXl0cUxLdmxHZ1c0bmt5MEQya2tSQXRR?oc=5",
+      "published_ts": 1796951955,
       "published_label": "2026.12.11",
       "species": ""
     },
@@ -1258,6 +1258,16 @@
       "species": "수벌번데기"
     },
     {
+      "id": "dc93afa16dcf1d61",
+      "category": "식용곤충",
+      "title": "R] 식용곤충 대량 생산 첫발..춘천에 거점 단지 준공",
+      "source": "안동MBC",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5veDF4aWNweWRwX0VkLVJYd2VncUFxRk9pcjM3SHNoSDVUUHBxV2c0WllNU1RHdWZpNGlSa2Q2WkNPMXQxel91SVl4RXpVY0w3S0hrY0xvOFFlVkVSTFpXOG9kLWtJMDJV?oc=5",
+      "published_ts": 1789431449,
+      "published_label": "2026.09.15",
+      "species": ""
+    },
+    {
       "id": "ef3faced39623834",
       "category": "해외 동향",
       "title": "The contribution of edible insects to nutrition, diets and sustainable development in Zambia",
@@ -1305,6 +1315,26 @@
       "published_label": "2026.09.09"
     },
     {
+      "id": "b733817dfc0befab",
+      "category": "식용곤충",
+      "title": "“식용곤충 연간 1000ｔ생산”…국내 1호 곤충산업 거점단지 춘천에 들어서",
+      "source": "농민신문",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE93RTRSc0psd0FNakxYMGNBZVA4TmExUmxyVG5kYjJrVFRSc3JwN3pySjBRb1l0c0lmU2tDTmYxM3pMbi1wQm9EUldEaDdiSDJfVmxKelliQmNoQQ?oc=5",
+      "published_ts": 1788937200,
+      "published_label": "2026.09.09",
+      "species": ""
+    },
+    {
+      "id": "84d53d3f7fb7c24d",
+      "category": "식용곤충",
+      "title": "식용곤충도 AI와로봇이 맡는다",
+      "source": "대한급식신문",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9kWk02LTFXSExDaG4ycERnWHRQbnpwZWhOeGNfM3J1MjQyZ184UERwVmYxR085X05rN0JIaXdJbXVpenY1RlQxMi03M2FGUHphVEwtaC1kTzJNS2JSRnVoZU5XcUFlQ3hQZ2c?oc=5",
+      "published_ts": 1788937200,
+      "published_label": "2026.09.09",
+      "species": ""
+    },
+    {
       "id": "aedd21881da1ce34",
       "category": "곤충산업·정책",
       "title": "스마트팜·첨단 로봇으로 식용 곤충 키운다…1호 곤충산업 거점단지 완공",
@@ -1312,16 +1342,6 @@
       "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBGd3lSNXQtdFpNRUhzWlZacUcwUHc0clE2RnVCNC1xT3M2NWY2S0VLOFBfbHd1dVVvd2tsRXZpangwTDhja05fcjhmc01uaW1RWVpfU2VNUVNwOHZ3bWfSAWNBVV95cUxPRzhLWjlNUVZFc0NlSGN2Z1Jfd01mTGxJSFVYaDIxX2pxSkZCN2NGdjI1Yi1ndXdodDJQY2VmTERNT081elJCdlpvd2hvLTZXZEhQRFdlTEF4S2IxUVVmczl6WkU?oc=5",
       "published_ts": 1788850800,
       "published_label": "2026.09.08"
-    },
-    {
-      "id": "71f82cd477266936",
-      "category": "식용곤충",
-      "title": "식용곤충 대량 생산 첫발.. 춘천에 거점 단지 준공 > 뉴스데스크",
-      "source": "MBC 강원영동",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9BeEZ4UVdLM3VOQUtVSE1KcjdJb1pkdHpCcGplX1RoY2JlTmYxcXdyX0Y5YS1lQzM3bElVcjk0Q2pzVWNIWWppS1I5TQ?oc=5",
-      "published_ts": 1788850800,
-      "published_label": "2026.09.08",
-      "species": ""
     },
     {
       "id": "0fa6cec87b24532e",
@@ -1566,16 +1586,6 @@
       "species": "쌍별귀뚜라미"
     },
     {
-      "id": "6848a3a22bd474ee",
-      "category": "식용곤충",
-      "title": "농진청, 토종 '뚱보귀뚜라미' 상용화 속도…파충류 먹이용 쏠림 해소",
-      "source": "뉴시스",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE84NHg0SGwwa2pMdTJIZzE2Si1kOFUxUjZWTm9ybnZ0NkEySEt4andTaDhjanRzQmNxbVR3MWowMzB4WjNOdDVta0dmaVRRZ3RianJ1OEJYcEstbi1UM1FXZdIBeEFVX3lxTE5iQVE0Y2FNaVJBSUJ0MS1tOHNwR1hfak1YVl9WMGVBM1NRbmxKYmt4Wm0xMHBGMThhZi1zMnhycTdkU3loMWV5SHFXUEhEVkExTzQ2T2dISmQ0NlVmb25IaTNHQUl6ZXdjLU5lNkkzODdXRXVMTGx6OQ?oc=5",
-      "published_ts": 1768896000,
-      "published_label": "2026.01.20",
-      "species": ""
-    },
-    {
       "id": "40491dc5329ecc43",
       "category": "식용곤충",
       "title": "농진청, 토종 ‘뚱보귀뚜라미’ 사육 길 열었다... 질병 취약한 쌍별귀뚜라미 대안",
@@ -1613,16 +1623,6 @@
       "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0wTndJMEJucVBPS291MFUwMEJ2Zzl2bzhqRG5zV180MWU0ZzhobXA1YWNGRVdQSmg2aktlUU5vbmdUNzBVcUpZYko0aTUxejFQelFOUDRNeU5HaVNOLWRmMFNTRWZmUQ?oc=5",
       "published_ts": 1764144000,
       "published_label": "2025.11.26"
-    },
-    {
-      "id": "4befda5a5d7c5397",
-      "category": "식용곤충",
-      "title": "‘이것’만 있다면 ‘달달한’ 추석 연휴 보낼 수 있어요",
-      "source": "농민신문",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAzY3pfY3JFUFh3TTNYemlsREpuTjcxMFVrbmFsX2NJTUxMLU9RbXpDVEExSE81VjQwbWZ0NlotamVaVGtQUl92S0piZGxiZjA4ZUZtUUV6MGZfUQ?oc=5",
-      "published_ts": 1759561200,
-      "published_label": "2025.10.04",
-      "species": ""
     },
     {
       "id": "4260a3735c93d323",
