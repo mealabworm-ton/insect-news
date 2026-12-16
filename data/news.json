@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026.12.17 01:26",
+  "updated_at": "2026.12.17 03:24",
   "articles": [
     {
       "id": "6da1429d5b328b05",
@@ -1315,16 +1315,6 @@
       "published_label": "2026.09.09"
     },
     {
-      "id": "b733817dfc0befab",
-      "category": "식용곤충",
-      "title": "“식용곤충 연간 1000ｔ생산”…국내 1호 곤충산업 거점단지 춘천에 들어서",
-      "source": "농민신문",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE93RTRSc0psd0FNakxYMGNBZVA4TmExUmxyVG5kYjJrVFRSc3JwN3pySjBRb1l0c0lmU2tDTmYxM3pMbi1wQm9EUldEaDdiSDJfVmxKelliQmNoQQ?oc=5",
-      "published_ts": 1788937200,
-      "published_label": "2026.09.09",
-      "species": ""
-    },
-    {
       "id": "84d53d3f7fb7c24d",
       "category": "식용곤충",
       "title": "식용곤충도 AI와로봇이 맡는다",
@@ -1538,13 +1528,13 @@
       "species": "쌍별귀뚜라미"
     },
     {
-      "id": "d3f5ea19211976b0",
+      "id": "7cb08a4beca9b64c",
       "category": "식용곤충",
-      "title": "농진청, 사료 곤충 ‘뚱보귀뚜라미’ 실내 사육 적정 조건 확립",
-      "source": "한국영농신문",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5QTmxzajlwTUtzclNmTVlYNzNreGs3Nmt4Y0hJNVFXNHNWMk1JcTRValZQaGFiRE9hZm5TLS1ScFo3akt1S19pM091aTNFRUlleEJ6bWNMRHBPd1BLVmFmQmktNUphd29YaU9xQmdn?oc=5",
-      "published_ts": 1769241600,
-      "published_label": "2026.01.24",
+      "title": "[농진청] 사료 곤충 ‘뚱보귀뚜라미’ 실내 사육",
+      "source": "월간친환경",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1ab3N2YzJiSlpja2RudTJGZ3VNYUlpT3VDNHBjWDBod1hvaDRDb09xcUczNDBJemJsWENiU2NwcGw4aUJQcHM5NmRLQ25mb1RsRUJ4TkJCcDFNUU9SeTdhbThiZENqcjNEaVpmblYtYzZvZw?oc=5",
+      "published_ts": 1769155200,
+      "published_label": "2026.01.23",
       "species": ""
     },
     {
@@ -1586,6 +1576,16 @@
       "species": "쌍별귀뚜라미"
     },
     {
+      "id": "6848a3a22bd474ee",
+      "category": "식용곤충",
+      "title": "농진청, 토종 '뚱보귀뚜라미' 상용화 속도…파충류 먹이용 쏠림 해소",
+      "source": "뉴시스",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE84NHg0SGwwa2pMdTJIZzE2Si1kOFUxUjZWTm9ybnZ0NkEySEt4andTaDhjanRzQmNxbVR3MWowMzB4WjNOdDVta0dmaVRRZ3RianJ1OEJYcEstbi1UM1FXZdIBeEFVX3lxTE5iQVE0Y2FNaVJBSUJ0MS1tOHNwR1hfak1YVl9WMGVBM1NRbmxKYmt4Wm0xMHBGMThhZi1zMnhycTdkU3loMWV5SHFXUEhEVkExTzQ2T2dISmQ0NlVmb25IaTNHQUl6ZXdjLU5lNkkzODdXRXVMTGx6OQ?oc=5",
+      "published_ts": 1768896000,
+      "published_label": "2026.01.20",
+      "species": ""
+    },
+    {
       "id": "40491dc5329ecc43",
       "category": "식용곤충",
       "title": "농진청, 토종 ‘뚱보귀뚜라미’ 사육 길 열었다... 질병 취약한 쌍별귀뚜라미 대안",
@@ -1623,16 +1623,6 @@
       "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0wTndJMEJucVBPS291MFUwMEJ2Zzl2bzhqRG5zV180MWU0ZzhobXA1YWNGRVdQSmg2aktlUU5vbmdUNzBVcUpZYko0aTUxejFQelFOUDRNeU5HaVNOLWRmMFNTRWZmUQ?oc=5",
       "published_ts": 1764144000,
       "published_label": "2025.11.26"
-    },
-    {
-      "id": "4260a3735c93d323",
-      "category": "식용곤충",
-      "title": "수입 ‘백강잠’, 국내 종균·대량생산 기술로 국산화 지원",
-      "source": "한국임업신문",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA0Z25NdzJqTzJITUw3X1l2b2czY1U4UkJCbVN1aURiY1VwZTBFT0hlTGJOOU5CdWNEQWhMOEs3VEM5b3V5cVhlRFRSamVOeVZjRTRJei1SZllsZ1VKZEJNZlhZOVhNOFJ2?oc=5",
-      "published_ts": 1758524400,
-      "published_label": "2025.09.22",
-      "species": "백강잠"
     },
     {
       "id": "14dad21fc4590c4f",
@@ -1702,6 +1692,16 @@
       "published_ts": 1745564400,
       "published_label": "2025.04.25",
       "species": "장수풍뎅이유충"
+    },
+    {
+      "id": "7b59532fd26405fe",
+      "category": "식용곤충",
+      "title": "충북농기원, 덴소바이러스 피해 농가에 쌍별귀뚜라미 보급:중수청일보",
+      "source": "중수청일보",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBWckpaY1pVaEF5QmJpVm5SX0xTQmdoTDAzME5oR0xSV2E1eWNFYTd3UVdWMnQ4bzFqWXlQZm1BYUp0bGUwcTFWUNIBZEFVX3lxTFBFcWlXR0oyc0ltS1dDa2tBV080NmgzZW5ZOUItb0ZBVHRzYXZaYTc5bktoUVIxcGtGQ1VuUldoTTk2NGdLUGlhWDlJc2FNUzktTTJucXkzcXBxblVuV0hVUGRsdEU?oc=5",
+      "published_ts": 1744786800,
+      "published_label": "2025.04.16",
+      "species": "쌍별귀뚜라미"
     },
     {
       "id": "6731c18585858658",
