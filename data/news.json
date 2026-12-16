@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026.12.16 15:23",
+  "updated_at": "2026.12.16 17:23",
   "articles": [
     {
       "id": "4276ea71fd930802",
@@ -315,16 +315,6 @@
       "species": ""
     },
     {
-      "id": "ad48d3cd165cc2a8",
-      "category": "식용곤충",
-      "title": "한국식품안전관리인증원, ‘식용곤충 안전인증’ 첫 도입…인증 농가 매출 200% 급증",
-      "source": "https://www.ppss.kr/",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1Cdlh6V1pmU1RsejNjd3ZhVW5kekdqSW4tUUlDMEtnaktONzdTMXdzUGhGVUY5SzkxaTgzUXltd21FYWdKU3lSMHlEYVBDZzVHYy1YWjIwNmpsN0RKUEtoQjRmOTE?oc=5",
-      "published_ts": 1796969513,
-      "published_label": "2026.12.11",
-      "species": ""
-    },
-    {
       "id": "51e8dd4886b3c54d",
       "category": "식용곤충",
       "title": "식용 곤충 ‘동애등에’ 사료화 논의…양돈산업, 게임체인저 되나",
@@ -562,6 +552,16 @@
       "published_label": "2026.12.08"
     },
     {
+      "id": "d20d6849ae17c10b",
+      "category": "식용곤충",
+      "title": "고소애, 근력 건강기능식품 원료로…12주 먹었더니 악력 5.4kg↑",
+      "source": ":: 위즈경제 ::",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE13ajB0T1BrbFlMSkxNeUxKU052RWh6TVE1cllrQ1cyVURTTnJubk9JMU5EZmE2bjhoOUNHaHM2c0txcHlnLW5MV2tsaDJDS1BZblJlbw?oc=5",
+      "published_ts": 1796721450,
+      "published_label": "2026.12.08",
+      "species": "갈색거저리"
+    },
+    {
       "id": "e451f66a8b78eca7",
       "category": "일반곤충",
       "title": "부안누에타운, 14년 곤충 전시 역사를 한자리에… 제25회 특별전 ‘다시 만나는 곤충들’ 개최 !",
@@ -599,15 +599,6 @@
       "published_label": "2026.12.06"
     },
     {
-      "id": "da39b00936b54903",
-      "category": "일반곤충",
-      "title": "무심코 지나쳤던 산속 비탈길…삽으로 파내자 놀라운 광경 펼쳐졌다 (사진)",
-      "source": "위키트리",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE50R29CTTJnTXI0UkxackhJeF9TMFltYVhWcGR3a2FnSjN6S012d0hJdkdic2xqckJ0cWNSUWMtLVFZdHkwa2ZxWm5zbk5FVjdibnpZZDhR?oc=5",
-      "published_ts": 1796475600,
-      "published_label": "2026.12.05"
-    },
-    {
       "id": "018d5526c2cf4fa1",
       "category": "일반곤충",
       "title": "예천군, `책장 속으로 날아든 나비` 특별전… 곤충페스티벌 열기 9월까지 잇는다",
@@ -617,22 +608,13 @@
       "published_label": "2026.12.05"
     },
     {
-      "id": "73e8efa0021ad459",
-      "category": "해외 동향",
-      "title": "Desert locust feed cuts rumen methane by 93% in lab study",
-      "source": "foodagribusiness.world",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMkNfdm1fdS15SVIwd0tHczNUN3pUcXpQOFd3MmZfNEV0OVAwLTYtWlRDZ1hCMVc1SzFRMlkxUEZXYXlLT1hDcFBYZW5BZkFvbV93clNremJXSUtPSkRmeFRFQl8tNE5RRDY4V21RSXJHdXVoUzN5VENLQ1FlV0ppTl81Rmpxdzl0SERCaWJmWkFrd0xrcTNTVXhvZExnSm14NWhkUDAwOA?oc=5",
-      "published_ts": 1796212800,
-      "published_label": "2026.12.02"
-    },
-    {
-      "id": "effbfa677b22f942",
+      "id": "db94662b8528db44",
       "category": "일반곤충",
-      "title": "시흥시 곤충전시체험관 ‘벅스리움’서 28일 ‘관상어 소비촉진 행사’ 열려",
-      "source": "세정포커스",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5HaWhKOHdfV01fQm9YOFhrYmFTcFRTai1aeWpCOXBPaDF5LVM0VExrbU0xb0N6ZFZ2a3BIRV9mbWhTczJUR0hZYnk4V01hTmlobjkydE1vV2M0ZDFWRzVGaFY5a2tzUEFxaFdacGtR?oc=5",
-      "published_ts": 1795852800,
-      "published_label": "2026.11.28"
+      "title": "시흥시 곤충전시체험관 '벅스리움'서 28일 '관상어 소비촉진 행사' 열려",
+      "source": "누리일보",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9aZEdHTHhYOUczbWNDN1NKcHZTQXcxekc5RlZFTlJ4N2NZWVViYTJzcWQyTGF0NzQzSHZQQ3puMFQ4RV9zT3RFSl9Pb1ZFMnM2R09GZDdhUmxCYTRBQzN2WC1kamw?oc=5",
+      "published_ts": 1795680000,
+      "published_label": "2026.11.26"
     },
     {
       "id": "aefb3a9e70a73e14",
@@ -904,13 +886,12 @@
     },
     {
       "id": "82c3e15ff197b51e",
-      "category": "식용곤충",
+      "category": "곤충산업·정책",
       "title": "작년 곤충산업 591억원…사료용 ‘동애등에’ 식용 ‘고소애’ 성장세",
       "source": "부산일보",
       "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9OMlRkRXJNaW1hZkFjcllSRHVnclAyTndIYWgzdzRHVnRsWmJCWkZhVDBCWVZYT1BCc3VuYkJVVlBUMElvRjZneU43LXAxeHFBQ0F4RzhFYnNyMUJtQ1l3T3ZMM1QxNkFzSkFWejVXWUhSbjd6?oc=5",
       "published_ts": 1794211200,
-      "published_label": "2026.11.09",
-      "species": "갈색거저리"
+      "published_label": "2026.11.09"
     },
     {
       "id": "6af6a6be6ef63e99",
@@ -1016,16 +997,6 @@
       "species": "갈색거저리"
     },
     {
-      "id": "8cf6684dabbbeb80",
-      "category": "식용곤충",
-      "title": "여주 곤충농가 ‘밀웜나라’, 전국 첫 식용곤충 생산농가 HACCP 인증",
-      "source": "문화일보",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1IamNGSm1NWWJLUC1hajg3TFdKOE5qd2tjTWYtNnljaUtTbFVmOTN2cnE3TWM0NHV5U0kyN3JNVHVsazIyY0VjRnNEbVk0WXFD?oc=5",
-      "published_ts": 1793343600,
-      "published_label": "2026.10.30",
-      "species": "갈색거저리"
-    },
-    {
       "id": "3aff8fc43e240b47",
       "category": "일반곤충",
       "title": "자연수정벌, 청송사과축제서 뒤영벌 체험·화분매개곤충 전시 운영",
@@ -1065,6 +1036,16 @@
       "species": "갈색거저리"
     },
     {
+      "id": "8ceb817aeeaac51c",
+      "category": "식용곤충",
+      "title": "여주시 '밀웜나라' 전국 최초 식용곤충 '생산농가 HACCP' 인증 획득",
+      "source": "경인신문",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB2cklBUjlGM1pOQU5Qa1JTaXBzVXlDMFhwWkdFT3FfeDVxaEk1b2NnNHFBcGxMWHdBdnh4M3VBYXZGanhzV3k1V3pVNU9fTUVyMnF2LTFTTGVYWk1VbkVLS0l5MHJ0WGs?oc=5",
+      "published_ts": 1793257200,
+      "published_label": "2026.10.29",
+      "species": "갈색거저리"
+    },
+    {
       "id": "9cd9a95e3402c757",
       "category": "해외 동향",
       "title": "Volare completes insect protein production facility",
@@ -1079,6 +1060,15 @@
       "title": "Finland’s Volare raises €7.1 million and opens 5,000-tonne insect protein factory",
       "source": "EU-Startups",
       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOcFNRQThmQkhqVjFUV2wwbjc2eFRwdHByVUoxS0JhT0REVVQxWkNHNFU4Um1MVXpZUE54YVJ4QlgweU1sLWttVlRmYmlnenpnbmVYVGJZVzR4RG1SWGo4d1Rwb3VLZzV4TkNxM2VrWnlKbWVRRkZKeDExZDU3ZjNqVmFCT0lXQWRiMlpyRUxEeWU1amxCRFdtQUxmWVh2SFRldXRPdUdTd3Y5WG92VjRaRm9ualdMd1k?oc=5",
+      "published_ts": 1792998000,
+      "published_label": "2026.10.26"
+    },
+    {
+      "id": "927a3fab824f5a2d",
+      "category": "해외 동향",
+      "title": "Skretting secures insect protein supply from new factory",
+      "source": "intrafish.com",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQT3lVNWFJX0tyOFo3R1JwMi1wd1M2aDdiUzJBZEdTMG9SVHFIMGFZSm5SS2Y5U1YwQ2VrOXdBcGFEUmdIQkxpdHhKb21XWTdvSlNRUXVjNXlQT3h4MGNEblZfOWFUQzY5NVhVTjNfckdnd0FadGFORVI2ZlNPTnVzendUWkFkbDFpd1FPaUczb3QxdzVPWXA2WEV5T2YxYkd2?oc=5",
       "published_ts": 1792998000,
       "published_label": "2026.10.26"
     },
@@ -1134,6 +1124,15 @@
       "title": "[독자 한마당/동시] 넓적사슴벌레",
       "source": "어린이동아",
       "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1tQTN0MUE3M2JRV2VtclZjeWxxXzA4Yk02MV9ScTROSFJ6NUhkUkdoajBiQ0V5UXlUWGNuUnktOXRKS242MXdOUTBURnRzVVdYTDN6VUFsR0RBQzdpb25senlvM0ZoblZT?oc=5",
+      "published_ts": 1792047600,
+      "published_label": "2026.10.15"
+    },
+    {
+      "id": "6a78f4b6f5863911",
+      "category": "일반곤충",
+      "title": "여주곤충박물관 둘러싼 업무방해...피고인 5명 모두 ‘유죄’ 확정",
+      "source": "전국매일신문",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1KcHNEQzNWZVpkd1gyMFZmVWEyQ2l5UVpJUHl0em1wdndjdUtuaU94cTljeWwwcVFvcTBQTXpBdTdKeS1acWp5VG1RN29ZRWR1Z1dNZWphSnUyMUZJUW5XSlJ1SnpnSkhKdFJzQzJB?oc=5",
       "published_ts": 1792047600,
       "published_label": "2026.10.15"
     },
@@ -1294,6 +1293,16 @@
       "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1oRm9pekhPQ1VZT1pjTnlDVEVZa21udEhQbTUzZ2hNTV9sQk9oMlZVUWZ0azRDRGppS2tsYy00YmtoaVg4d2tmRzhoNXBFRzBxUEswSThwV3JybUlvMUxVUTMzVXg1YXpwOGNZ?oc=5",
       "published_ts": 1788937200,
       "published_label": "2026.09.09"
+    },
+    {
+      "id": "b733817dfc0befab",
+      "category": "식용곤충",
+      "title": "“식용곤충 연간 1000ｔ생산”…국내 1호 곤충산업 거점단지 춘천에 들어서",
+      "source": "농민신문",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE93RTRSc0psd0FNakxYMGNBZVA4TmExUmxyVG5kYjJrVFRSc3JwN3pySjBRb1l0c0lmU2tDTmYxM3pMbi1wQm9EUldEaDdiSDJfVmxKelliQmNoQQ?oc=5",
+      "published_ts": 1788937200,
+      "published_label": "2026.09.09",
+      "species": ""
     },
     {
       "id": "aedd21881da1ce34",
@@ -1673,15 +1682,6 @@
       "published_ts": 1753686000,
       "published_label": "2025.07.28",
       "species": ""
-    },
-    {
-      "id": "ed16c23794c6d6ef",
-      "category": "곤충산업·정책",
-      "title": "스마트팜, 식물 넘어서 곤충까지…LG CNS, '곤충 스마트팩토리팜' 구축",
-      "source": "인더스트리뉴스",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1nMTQxSU1iNmJDSkQyWGcza0FwRXhhTkJBaU1pMmtTV0J3S1JvN0Y0SWU3clctRXJTd1Y3RnltcThpbHBzQWxPdW1MckljVUFHTXdzTVpIcVVFVFFfMGxhNzlWcnZ5bU8xbDdITmJmZDFkQQ?oc=5",
-      "published_ts": 1752649200,
-      "published_label": "2025.07.16"
     },
     {
       "id": "7b59532fd26405fe",
