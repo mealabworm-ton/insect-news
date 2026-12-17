@@ -1,6 +1,15 @@
 {
-  "updated_at": "2026.12.17 11:24",
+  "updated_at": "2026.12.17 13:23",
   "articles": [
+    {
+      "id": "a2c1e73edeb85fc4",
+      "category": "대체식품",
+      "title": "식물성 단백질 조직화부터 시제품까지…익산에 전용 연구지원센터",
+      "source": "한국영농신문",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0zc0lodTh0N2RhWl9IVWtuU21GeUpUOG1iaXpmV1U5SE1nSkY1UmNhRG8wdmRXdElCd3FiN1AtM1VHaUowZ3ZxMG5ZRHNHVG9jLW8xZnBsZnEzYlNBbHRRaUpmUUlGLTdBaThFOXJn?oc=5",
+      "published_ts": 1797474764,
+      "published_label": "2026.12.17"
+    },
     {
       "id": "1a5d4fdc28d2a2aa",
       "category": "대체식품",
@@ -60,7 +69,7 @@
       "category": "대체식품",
       "title": "684억 투자 이끈 ‘알키미스트’…배양육·인공장기 사업화 속도",
       "source": "한스경제",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9Gem8yTmlkYmd4ZkFmOXFCWk01YVcwckpjMGUzSW1xNmpnd2Z2OXg4dFRIQk5qbWlPcnpoMjBqNFllVFNmLUxqNnAwaG5pbllDYlBwNzdSN2RNSE1zcmhXbDNYRm5hamx2UDJ30gFvQVVfeXFMTUlvWU9NWEpqS0VpWmdvNjB4ZFlnQ0RyeWRtM1psX0NackRfSkZXUFp1TjU3a1dLUmxNdC1vTTYtV3lVM1ZTTks5V0hxZFRFZmIteVVfa2lMckxoSXgyME9FMDBDZDN4VjFmU1l0REtj?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9kUnZHbURPTjJBT3VZV3NHMXlNSmJFV0lrRXAzcHVMU2t1dVBwRE1LSGM5cmZaUk5MX0lkM292Sll1NEVpVjdjZ29pOGdWTDZvVVpCakhOMC11Q05FTTJIdGotN0xpdFZYRnc1TA?oc=5",
       "published_ts": 1797413978,
       "published_label": "2026.12.16"
     },
@@ -444,12 +453,12 @@
       "published_label": "2026.12.10"
     },
     {
-      "id": "9f7b9c0c063f60cd",
+      "id": "f509bfb250afebfc",
       "category": "일반곤충",
-      "title": "충북농기원, 국내 최초 장수풍뎅이 신품종 ‘붉은장수’ 등록",
-      "source": "모빅경제",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBuS3h6SU5INDJiVEhtRG5GU0xXWmo0aTNuZFpPdktDVm9zVlA4NnJiWm9fMUlDNVZnSzF3d3ZJZlUwMmZvMWFFM193VUh3NjJfWHIwRXRSQmpNdXAzakY5YUFId18ybE5nelNYcjZpcng?oc=5",
-      "published_ts": 1796865741,
+      "title": "[충북도] 전국 최초 '장수풍뎅이 신품종' 등록...작고 붉은 ‘붉은장수’ 차별화, 새 소득원 싹 틔운다",
+      "source": "한국지방정부신문",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBvZFV0TnZjSUdWY0pZRC13Y0RDX05ibUlqcDk0WTBlM3Q5cUFzeG1xWF9CNlV2MmRCNG13d3M3V1VpSTM5am5jckdCWlVsNTkxd0dCcmNEa1cwOERNU0JJeHVBUFh6ZVlEYkRfTzIzQW1YUQ?oc=5",
+      "published_ts": 1796862272,
       "published_label": "2026.12.10"
     },
     {
@@ -534,21 +543,12 @@
       "published_label": "2026.12.09"
     },
     {
-      "id": "5bb743d62e8325cd",
-      "category": "대체식품",
-      "title": "국산 콩으로 대체육 만든다…익산에 식물성 푸드테크 거점 조성",
-      "source": "뉴스1",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE0ybW9WbXJybkRudjBQbjVpdU82T0NZY2VFNWI3Wk12dG1XczJQZmFmZGthNno3YVVpQUVYOFFFQ0ZSWGtTSnhWYmU0a2dvOVR0TnZjQQ?oc=5",
-      "published_ts": 1796803200,
-      "published_label": "2026.12.09"
-    },
-    {
-      "id": "b389dd9d1e5078c8",
+      "id": "7df26733f037a4e1",
       "category": "일반곤충",
-      "title": "충북농업기술원, 붉은색 장수풍뎅이 국내 첫 개발",
-      "source": "아이뉴스24",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE96N1BJTldJQ3haMFd6cThjQzh3SFdFbl9aVDQ4OXlha0QxaVBiYV8tNm5NcV8xQ0xJSkhsNmUyZDN4UDM1OHJxbVNBTQ?oc=5",
-      "published_ts": 1796798285,
+      "title": "충북농기원, 국내 첫 장수풍뎅이 신품종 '붉은장수' 개발",
+      "source": "핫콘뉴스",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1uVUZNX0pIZXBxNnZjcUpTX0JlbTF1aVY2UExSS1BzblpfVmFoc293anJ3QWFGZmR6b3pVRkdhUnRyc2ZnWDJCOHFfNlBvYnd1ellSWEtZRm1iRy1xRHJ3LThrejFuVXBYcjhN0gFvQVVfeXFMUEFaUi1TcjVla2Y0Z1ltSlFxZ0ktb0FWeDA5Tnl4QUY5cDNDdldNX2ZiRTE1djc0OF9aRVZzWkFaODZuY1VQSldiLUd4OGZ4TExjemNPeGhPWGFZU0sxTm5XdWdEblpuNC10NlNOclhn?oc=5",
+      "published_ts": 1796801269,
       "published_label": "2026.12.09"
     },
     {
@@ -568,6 +568,16 @@
       "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE5vOUtSZ1M2RlIwSnZ3UnFfVlg3UVdGSk5HMkxUeER0SjRCT2tYWFpyclR6NlhtSmNlZW5IQjFpb3M?oc=5",
       "published_ts": 1796731256,
       "published_label": "2026.12.08"
+    },
+    {
+      "id": "d20d6849ae17c10b",
+      "category": "식용곤충",
+      "title": "고소애, 근력 건강기능식품 원료로…12주 먹었더니 악력 5.4kg↑",
+      "source": ":: 위즈경제 ::",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE13ajB0T1BrbFlMSkxNeUxKU052RWh6TVE1cllrQ1cyVURTTnJubk9JMU5EZmE2bjhoOUNHaHM2c0txcHlnLW5MV2tsaDJDS1BZblJlbw?oc=5",
+      "published_ts": 1796721450,
+      "published_label": "2026.12.08",
+      "species": "갈색거저리"
     },
     {
       "id": "e451f66a8b78eca7",
@@ -607,6 +617,15 @@
       "published_label": "2026.12.06"
     },
     {
+      "id": "da39b00936b54903",
+      "category": "일반곤충",
+      "title": "무심코 지나쳤던 산속 비탈길…삽으로 파내자 놀라운 광경 펼쳐졌다 (사진)",
+      "source": "위키트리",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE50R29CTTJnTXI0UkxackhJeF9TMFltYVhWcGR3a2FnSjN6S012d0hJdkdic2xqckJ0cWNSUWMtLVFZdHkwa2ZxWm5zbk5FVjdibnpZZDhR?oc=5",
+      "published_ts": 1796475600,
+      "published_label": "2026.12.05"
+    },
+    {
       "id": "018d5526c2cf4fa1",
       "category": "일반곤충",
       "title": "예천군, `책장 속으로 날아든 나비` 특별전… 곤충페스티벌 열기 9월까지 잇는다",
@@ -616,11 +635,11 @@
       "published_label": "2026.12.05"
     },
     {
-      "id": "a22dfe4260a01adc",
+      "id": "bdae4c6b69f21c89",
       "category": "일반곤충",
-      "title": "시흥시 곤충전시체험관 '벅스리움'서 28일 '관상어 소비촉진 행사' 열려",
-      "source": "경기종합뉴스",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1WVFc2ZnlYTlFDczFQLWN3Mm95QVpSUDJXQU01QnBlTjdaTEdnTFJDLXd2UkkzOEZkVjgxbkFxM09kX3JQNGpNVkh6U3FIcEhIdzM3a1FtWWF1SXFFMzdwbnZQV08zNzc4S2FpYlhTelhIVEJQ?oc=5",
+      "title": "'관상어 소비촉진 행사', 28일 시흥시 곤충전시체험관 '벅스리움'",
+      "source": "중앙이코노미뉴스",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1rNkdxM3RzZndRb0lWVjc3ZGtuTmswNHZhU0NDNVVoVEtkT0tGclJ2aWFKTXExUUFMWk9oRTBnOE9uQ0twUll6TjFZcTVwbFZXMldVdjBnUHdfMmtLY1VIb0RuOG9mQ3BkRG94a3VaS2xEUQ?oc=5",
       "published_ts": 1795680000,
       "published_label": "2026.11.26"
     },
@@ -1054,16 +1073,6 @@
       "species": "갈색거저리"
     },
     {
-      "id": "8ceb817aeeaac51c",
-      "category": "식용곤충",
-      "title": "여주시 '밀웜나라' 전국 최초 식용곤충 '생산농가 HACCP' 인증 획득",
-      "source": "경인신문",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB2cklBUjlGM1pOQU5Qa1JTaXBzVXlDMFhwWkdFT3FfeDVxaEk1b2NnNHFBcGxMWHdBdnh4M3VBYXZGanhzV3k1V3pVNU9fTUVyMnF2LTFTTGVYWk1VbkVLS0l5MHJ0WGs?oc=5",
-      "published_ts": 1793257200,
-      "published_label": "2026.10.29",
-      "species": "갈색거저리"
-    },
-    {
       "id": "9cd9a95e3402c757",
       "category": "해외 동향",
       "title": "Volare completes insect protein production facility",
@@ -1126,25 +1135,6 @@
       "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9UejZjZFBnamxGalYtbHFUTW1RMTR5ck8wY29jNnhOWGpFTlplX0VHdUxxT2xvY3E4aEEzMEI5THQxcnN1YUZtbXlyeWhVUmJyaGlJcldnRXg0ckRyeG12Z3BpQ0dhZFEwWDh3?oc=5",
       "published_ts": 1792652400,
       "published_label": "2026.10.22"
-    },
-    {
-      "id": "93e04170a792f97f",
-      "category": "일반곤충",
-      "title": "축사 악취 줄이고 곤충 체험 넓힌다…여주시, 농업기술 현장 점검",
-      "source": "팔당유역신문",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9Kb2Zyd3JzeTVoLVU0RlBRT214dWpEdk5LT2h4Y3dhOE9ZWGE2SjM1UEw3M21lUDkyUF81b2hhR1ZoVEJoNFJOTVpQWlM1d1pUYzFLTk5XWE84eVpwVm14cDl5Z0Z0bzRGTzBr?oc=5",
-      "published_ts": 1792652400,
-      "published_label": "2026.10.22"
-    },
-    {
-      "id": "9e7bc39f661cc3e9",
-      "category": "식용곤충",
-      "title": "식용곤충 조리·제과제빵 & 자격시험",
-      "source": "교수신문",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4yY0pzR1RldlRJN3NPYU9NZzF1X1RyUnBsc29DcjNtRE1MQS0zRGVsR1hoLWFoMEQ0OS0ydFY0enBtMjVrSHpKdGxkUzF3d1ZvbTFYMWdLamxTeW5KVnF0S0RtUVhpc0E?oc=5",
-      "published_ts": 1792134000,
-      "published_label": "2026.10.16",
-      "species": ""
     },
     {
       "id": "75b887c38396f6cd",
@@ -1249,16 +1239,6 @@
       "species": "수벌번데기"
     },
     {
-      "id": "dc93afa16dcf1d61",
-      "category": "식용곤충",
-      "title": "R] 식용곤충 대량 생산 첫발..춘천에 거점 단지 준공",
-      "source": "안동MBC",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5veDF4aWNweWRwX0VkLVJYd2VncUFxRk9pcjM3SHNoSDVUUHBxV2c0WllNU1RHdWZpNGlSa2Q2WkNPMXQxel91SVl4RXpVY0w3S0hrY0xvOFFlVkVSTFpXOG9kLWtJMDJV?oc=5",
-      "published_ts": 1789431449,
-      "published_label": "2026.09.15",
-      "species": ""
-    },
-    {
       "id": "c6553255a6d188e0",
       "category": "식용곤충",
       "title": "‘밤꿀ㆍ수벌번데기’로 차린 한가위 별미 한상",
@@ -1297,16 +1277,6 @@
       "published_label": "2026.09.09"
     },
     {
-      "id": "84d53d3f7fb7c24d",
-      "category": "식용곤충",
-      "title": "식용곤충도 AI와로봇이 맡는다",
-      "source": "대한급식신문",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9kWk02LTFXSExDaG4ycERnWHRQbnpwZWhOeGNfM3J1MjQyZ184UERwVmYxR085X05rN0JIaXdJbXVpenY1RlQxMi03M2FGUHphVEwtaC1kTzJNS2JSRnVoZU5XcUFlQ3hQZ2c?oc=5",
-      "published_ts": 1788937200,
-      "published_label": "2026.09.09",
-      "species": ""
-    },
-    {
       "id": "aedd21881da1ce34",
       "category": "곤충산업·정책",
       "title": "스마트팜·첨단 로봇으로 식용 곤충 키운다…1호 곤충산업 거점단지 완공",
@@ -1314,6 +1284,16 @@
       "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBGd3lSNXQtdFpNRUhzWlZacUcwUHc0clE2RnVCNC1xT3M2NWY2S0VLOFBfbHd1dVVvd2tsRXZpangwTDhja05fcjhmc01uaW1RWVpfU2VNUVNwOHZ3bWfSAWNBVV95cUxPRzhLWjlNUVZFc0NlSGN2Z1Jfd01mTGxJSFVYaDIxX2pxSkZCN2NGdjI1Yi1ndXdodDJQY2VmTERNT081elJCdlpvd2hvLTZXZEhQRFdlTEF4S2IxUVVmczl6WkU?oc=5",
       "published_ts": 1788850800,
       "published_label": "2026.09.08"
+    },
+    {
+      "id": "71f82cd477266936",
+      "category": "식용곤충",
+      "title": "식용곤충 대량 생산 첫발.. 춘천에 거점 단지 준공 > 뉴스데스크",
+      "source": "MBC 강원영동",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9BeEZ4UVdLM3VOQUtVSE1KcjdJb1pkdHpCcGplX1RoY2JlTmYxcXdyX0Y5YS1lQzM3bElVcjk0Q2pzVWNIWWppS1I5TQ?oc=5",
+      "published_ts": 1788850800,
+      "published_label": "2026.09.08",
+      "species": ""
     },
     {
       "id": "0fa6cec87b24532e",
@@ -1378,6 +1358,16 @@
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSUpfN3BfOHBwX2FxYXJYTWJDNWRjSHZsNnlHNzRvSTJiWDVLZjFEaTVCTm9JdEVzaC14NWg5SHVMZ2o4eTlqY181a0hPTkU3TTZLWlB6V1hLYlRHS05EUnBuZDhZNUhwNm0yR1dhXzZkdHJmRElfLW9OaXlHdUhGd3dwSVA1SEdlRkRIM1VNTFA0T1FET25pRjJaLVRCZXp3bmJzaWJDX2tJNEk?oc=5",
       "published_ts": 1787122800,
       "published_label": "2026.08.19"
+    },
+    {
+      "id": "8f8185abc7e1c94f",
+      "category": "식용곤충",
+      "title": "한미양행, 식용곤충 생산단계 해썹 국내 1호 인증",
+      "source": "서울경제TV",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBKdnQzQ1FBaHdEb1YxQ01ZVzRvSHBtT0czWTV4YzJZNVR6VFJVbm5aTDdIWnFwSnR0czhvcllXRzZqTHd3OFE2a2VBRTF1d1UtWmlyZ1ZVRkxRYVY4QTJzbjFCZUs?oc=5",
+      "published_ts": 1783926000,
+      "published_label": "2026.07.13",
+      "species": ""
     },
     {
       "id": "16eac9241d017808",
@@ -1632,6 +1622,16 @@
       "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0wTndJMEJucVBPS291MFUwMEJ2Zzl2bzhqRG5zV180MWU0ZzhobXA1YWNGRVdQSmg2aktlUU5vbmdUNzBVcUpZYko0aTUxejFQelFOUDRNeU5HaVNOLWRmMFNTRWZmUQ?oc=5",
       "published_ts": 1764144000,
       "published_label": "2025.11.26"
+    },
+    {
+      "id": "4befda5a5d7c5397",
+      "category": "식용곤충",
+      "title": "‘이것’만 있다면 ‘달달한’ 추석 연휴 보낼 수 있어요",
+      "source": "농민신문",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAzY3pfY3JFUFh3TTNYemlsREpuTjcxMFVrbmFsX2NJTUxMLU9RbXpDVEExSE81VjQwbWZ0NlotamVaVGtQUl92S0piZGxiZjA4ZUZtUUV6MGZfUQ?oc=5",
+      "published_ts": 1759561200,
+      "published_label": "2025.10.04",
+      "species": ""
     },
     {
       "id": "14dad21fc4590c4f",
