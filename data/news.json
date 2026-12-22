@@ -1,14 +1,60 @@
 {
-  "updated_at": "2026.12.22 04:26",
+  "updated_at": "2026.12.22 16:26",
   "articles": [
     {
-      "id": "38091443d3d3d839",
+      "id": "e9cbdb74c387c5ed",
+      "category": "일반곤충",
+      "title": "군포시, 어린이 곤충 생태 체험 프로그램 운영",
+      "source": "경인미래신문",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1laUI4QmZtQ2E5elhOb0xCdFloaExyaXBXSDN1eEdjVVBaSkF5NDVwMGp6eG1JTXFBQ3JTSjhxbnI1Y1VhZWcyT1k2b2VWZFVvOFVZa2IzQUJESVdfZHlGbVpB?oc=5",
+      "published_ts": 1797901317,
+      "published_label": "2026.12.22"
+    },
+    {
+      "id": "ecc7f7c2b50d1a99",
+      "category": "대체식품",
+      "title": "[푸드테크·과학] 33만 달러서 20달러 미만으로… 레스토랑 식탁으로 파고든 ‘배양육’. 수년간 기술 시연장이나 과학 잡지 특집 기사 속에서만 존재하던 ‘배양육(Cultivated Meat)’이 가격 장벽을 허물고 실제 레스토랑 식탁 위로 빠르게 파고들고 있다.",
+      "source": "AI넷",
+      "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTFAwWU1mVHhLVHQ2TUdlTWZJQWhMTmpudnFoOWRyRnFoZTBGdTBDbHF1bEdfTmNNajdmVi0waXZkLXI?oc=5",
+      "published_ts": 1797897960,
+      "published_label": "2026.12.22"
+    },
+    {
+      "id": "06ca7e1da7f68dba",
+      "category": "일반곤충",
+      "title": "군포 그림책꿈마루, 유튜버 다흑과 곤충 생태 체험교육 진행",
+      "source": "군포시민신문",
+      "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE10STFNT1BmaU5QOUtwUVpla1dURzVNaWhxUXVmUkIyYkxNbGl2VUh6MFFGcTJTaDBUdTBYZ2E0RFhleFE?oc=5",
+      "published_ts": 1797892380,
+      "published_label": "2026.12.22"
+    },
+    {
+      "id": "b01d506484a8094d",
+      "category": "일반곤충",
+      "title": "여주 곤충체험박물관 3일 오픈",
+      "source": "동부중앙신문",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNSk1IaFczd2V6UVVISDVmX29jRlAxZ1JaWUg4R1BiSzBfWGQ4dldULTkzUHZZZTNLQXVod0IxZzNac3A1RXNjQTMwNUgxRHY2SXYzbVVWRmViaHJxQkt4a2FlTUptbTltNnlGb1VJZkludHZUa1YxdDlESEhkejB5ZkVOS01xMVk?oc=5",
+      "published_ts": 1797890371,
+      "published_label": "2026.12.22"
+    },
+    {
+      "id": "e3d0abdf5d0ab328",
       "category": "대체식품",
       "title": "비욘드미트 창업자 퇴장과 대체육 산업의 수익 전환 시험대",
-      "source": "뉴스N연합",
-      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9wSk4yWU5MZ0F4YTlkcHZjdlRYbVZDMGoyaFhmblNUcEN6d2FDVmtwNmJLelhjX19KSWNWZzhqTm5TVm52WFlRUFZB?oc=5",
-      "published_ts": 1797866044,
+      "source": "얼리어답터뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFA0dkRqZ0MwQjlYWlRxYV9GakM1b0hjT2tNS2FFLUNRNmM0M0lkcjhYdTJ2eXMxcGQ2SWI5QW5vSUJSekRneXRwTnlB?oc=5",
+      "published_ts": 1797865330,
       "published_label": "2026.12.22"
+    },
+    {
+      "id": "aa7320afca9ab024",
+      "category": "식용곤충",
+      "title": "살아있는 밀웜 반려동물 먹이 극소 100+100, 밀웜,극소 0.3-0.8cm, 500+500마리",
+      "source": "toss.im",
+      "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE53NDl6OXJoVl81LVRWbWRsYjhNbUdVN0lCdmlma0ZPZ3pkYzFZWlhyYTlwOGpqeTFFNi1iME4xclo?oc=5",
+      "published_ts": 1797840427,
+      "published_label": "2026.12.21",
+      "species": "갈색거저리"
     },
     {
       "id": "895f95c311d926f5",
@@ -226,20 +272,11 @@
       "published_label": "2026.12.17"
     },
     {
-      "id": "f17916ab2370f169",
-      "category": "대체식품",
-      "title": "국산 콩 활용 '글루텐-프리' 식물성 단백질 소재 개발",
-      "source": "서울Pn",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5NNW9hQXE2VlVPTUZVQ3ZqT3FhRWp6UjNQcG1JakdyWmkwSmtMVlpDZTJOREVWbGNVRGZqdzJHMVJObF9xbWlMdGFfTnN1WTQ0bF9kMldoZlBwY3l3cnJyOER2TURod0QySTRnd3JSb1E2TFpoY1gyekpn?oc=5",
-      "published_ts": 1797436944,
-      "published_label": "2026.12.17"
-    },
-    {
       "id": "d1c24c8e57f8ba97",
       "category": "대체식품",
       "title": "“균사체처럼 연결된 인간과 감정의 망 그려” 필리핀 작가 자이온 게임즈, 서울 국제미술전서 작품 2점 공개",
       "source": "퍼블릭뉴스통신",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1mZE5WYlY0Y1lNTmg0U2ZBRVJneVhfelV1TG1IN2xfYllNT1A0dHhYUi1KRzd2d2YtazZ1TjFhMTF6TnRvRl9XZWt5SlFJNkQ4QnNJU05rNjVCSlJSaklyYUVBOW1peFVDUFpV?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1RcVNQNzlDd2VsdERVdzZuUTBVRThEYUZFOHh0VDNVVEIwMFRZRmxsR1k2M0J6NTJRQUFhZUJpMUdXVGk2NUNsSmtMU29EbUJxSTFUbnpwTkh3Mi1IVWtJbzdZWDJPTDJlU1E?oc=5",
       "published_ts": 1797432300,
       "published_label": "2026.12.16"
     },
@@ -277,15 +314,6 @@
       "source": "IntraFish",
       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNW5CajZ0NG84S3RzMVk0cnJvc3VsWkFwNWtwSXB2N0hHazFBMDh4LXA1STBBOXNNWHI1RTdWdmRiT3VURDFYZ0xITmVEUUtjWmlZM1FRekVGMHNESldHUDk3VU0zbUtOMHJxRUthMHR0Y0toOGNtOG01QnIxVkRmZl9YU25uTnJUT0IxRWtsVXZfaXZmS045Mjh3c3RQTXlPTW1qZW16aWVfNkJLWWRCV01R?oc=5",
       "published_ts": 1797399666,
-      "published_label": "2026.12.16"
-    },
-    {
-      "id": "4276ea71fd930802",
-      "category": "대체식품",
-      "title": "배양육·인공장기 등 ‘꿈의 기술’ 도전 7년… 기술가치 1조원 넘었다",
-      "source": "세계일보",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBrd0tFelBzMVZBZlhhTzI5ODg3QlEyb2FuMFNDYU10UHJnVVBkRUxDd0pFWjNKbE02NV9IZDFNcUJBb0dheG5udkF6cGhDazdSNFd5TmxXN2s?oc=5",
-      "published_ts": 1797391468,
       "published_label": "2026.12.16"
     },
     {
@@ -340,6 +368,15 @@
       "source": "한국농어민신문",
       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1SaDQ5Skg4c0tjY3RjY3RvOVBNUVh4OWRGWWNiUElnNEs3WjVpUmk4X2NtdTB4MTNnOGt1amFvWGE4NmNsNHluakpEWWxteFFSX01kMUdOcWJCcEc0clJoY3FNM18zOEVMbFp1cg?oc=5",
       "published_ts": 1797236942,
+      "published_label": "2026.12.14"
+    },
+    {
+      "id": "db1850846062ce39",
+      "category": "대체식품",
+      "title": "포항시, 제4회 대체식품산업 글로벌 포럼 개최",
+      "source": "국제i저널",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1jbFRyZ0hOdjUwVVo5MkVITGo3VTdQWkhlOXRobjRhRGJ4akR2Sm9xLW44TzdNUy1VeG8ydE1STllIRV9LVUQzeFdqY3ZPeE9fT0d1TGpLM1o3TUZpRVdSdDlzZE1LOEk?oc=5",
+      "published_ts": 1797236367,
       "published_label": "2026.12.14"
     },
     {
@@ -400,25 +437,6 @@
       "published_label": "2026.12.14"
     },
     {
-      "id": "1dd425b90efcfa88",
-      "category": "대체식품",
-      "title": "포항시, 대체식품산업 글로벌 포럼 개최…미래식품산업 성장 모색",
-      "source": "OMATE 시니어",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9oZEJtSTd3N3ZLbWNncVFrbWc0cTJDY2JfbENBX3E5WmRlYmZpZjQ1M1lTM1FBeEVBdFpTZFdLbHlwM2tYX1dmcUVjV19mYW4xTmJZRHVEaHltX3RyenlpNWxMOXk?oc=5",
-      "published_ts": 1797201401,
-      "published_label": "2026.12.14"
-    },
-    {
-      "id": "967c8eb2d77bf914",
-      "category": "식용곤충",
-      "title": "식용곤충, 사육부터 안전 챙긴다",
-      "source": "대한급식신문",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5kUHU3eGJxQXJHWW1mVVpYV1dFSmdmcFlFWWFlT1ppNmF5SF85c212dWlfb3pLUFdoN2dYUVE2QWRlU0xMOWw0YXJNSWRVUDc1OEF6UnZQajI0OVBudkRGek1aYjBLTG8tNlE?oc=5",
-      "published_ts": 1797168705,
-      "published_label": "2026.12.13",
-      "species": ""
-    },
-    {
       "id": "62066c83af8d5873",
       "category": "일반곤충",
       "title": "연잎밥부터 곤충 체험까지…구미시, 지역 특색 살린 창업 지원",
@@ -426,6 +444,16 @@
       "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBGN253Z2JwOGJNVFYxQlVCMVJkVUladGdFOTVpRUQ3RTJwT0lWamVicW1UaFRaTkxkS1ZPaFU4am12SGc5SFpJVDVaSExKdFFZdk1WZXQ2SV8zWE44V3V3YmVKWU1nOHUxUTk1OUJyTQ?oc=5",
       "published_ts": 1797150831,
       "published_label": "2026.12.13"
+    },
+    {
+      "id": "967c8eb2d77bf914",
+      "category": "식용곤충",
+      "title": "식용곤충, 사육부터 안전 챙긴다",
+      "source": "대한급식신문",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5kUHU3eGJxQXJHWW1mVVpYV1dFSmdmcFlFWWFlT1ppNmF5SF85c212dWlfb3pLUFdoN2dYUVE2QWRlU0xMOWw0YXJNSWRVUDc1OEF6UnZQajI0OVBudkRGek1aYjBLTG8tNlE?oc=5",
+      "published_ts": 1797148800,
+      "published_label": "2026.12.13",
+      "species": ""
     },
     {
       "id": "eda5fce656a6481d",
@@ -493,21 +521,21 @@
       "species": "갈색거저리"
     },
     {
-      "id": "e1cb31c01e8213dd",
-      "category": "대체식품",
-      "title": "익산시, 국산 콩 기반 식물성 대체식품 생태계 구축",
-      "source": "더최고신문",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4zRmJpUGdYcGEtSXhCNGlFb09PUTZpZV9aS045NUx3WUJVekV1VnNMT1pfVV9YWlM1X2tvb1ZrWEJBdE1pN0s0R0p2LWtEcHhRSUxmNkg0NE52bHFPanVJUzhQRlJFaHViUFpVTNIBcEFVX3lxTFA4cm80S3UxRWFjTC11d1BEai1GSU1FLXpwUDQwaWp2eEhUcDlYUzZFdFFrcmp5bXJEQmZXMlo5UE8xdkQwWF9Wc2lsSEpjUW96Zzl3dEJMcFI4bFRkaTZXQnZEY2JSc0lhdmVSRVV0ank?oc=5",
-      "published_ts": 1797101042,
-      "published_label": "2026.12.13"
-    },
-    {
       "id": "ead4566eb56a030f",
       "category": "일반곤충",
       "title": "“곤충 사육실은 어떤 모습일까?”…대전곤충생태관",
       "source": "famtimes.co.kr",
       "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5tQ1FTYXRwZFpQNkdnVHRIRVlGZDcyV0pid1p0dDVMSlgwbVV2QWRjWGMwd3EzaG1XTkYyXy1rRlBwTzNvNmhJd2x4RHZpbzBZUVZtaWY5SENiWHRVd0w5V1I3N0JaVTI2SDhkWnBR?oc=5",
       "published_ts": 1797055238,
+      "published_label": "2026.12.12"
+    },
+    {
+      "id": "814acbbe68768e25",
+      "category": "대체식품",
+      "title": "익산시 국산 콩 기반 식물성 대체식품 산업 육성",
+      "source": "전북제일신문",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9EVXBJRHo5Ti0zTF9xMnFuWFVmRjVJUVV0bnJHMEZaNkFtYkdxMnF4LUtvdW82cEE3ajYwLWFlUWVabGJwV3BoeWw0MmtteHJWbUxnYnhIWUE5WDYtMWxoMlNYUF9ycm84OXc?oc=5",
+      "published_ts": 1797046368,
       "published_label": "2026.12.12"
     },
     {
@@ -518,16 +546,6 @@
       "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1ScTNkXzlXcThSbFRMTXFfbm5hNmkzZjNvMXdDYnhDTzVBT2NWaDhvN3M1bWtLZV9rOExDLVFpWjZqU1dwVTRCM3Z1SmlxcElXYWh4elNOQ0pJYW1VRTcxd0s1Zw?oc=5",
       "published_ts": 1797033575,
       "published_label": "2026.12.12"
-    },
-    {
-      "id": "51e8dd4886b3c54d",
-      "category": "식용곤충",
-      "title": "식용 곤충 ‘동애등에’ 사료화 논의…양돈산업, 게임체인저 되나",
-      "source": "한겨레",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA5NXBPaTZhdEw4TXlmbXhYSms3bXU1d2tBdHdNcl94OGNtOU0wc1FManBBcFdtSWRiNFEyUFp5Yzc4Q2JUOWNsNEJMMU5sTXNOQmlUXzBaSWV6N0FHT3I0a0ZBRmRJSmc5?oc=5",
-      "published_ts": 1796976000,
-      "published_label": "2026.12.11",
-      "species": ""
     },
     {
       "id": "5092f0437e6e7586",
@@ -663,6 +681,15 @@
       "published_label": "2026.12.10"
     },
     {
+      "id": "1206282ca3e3391b",
+      "category": "대체식품",
+      "title": "글로벌 미래 단백질 싱크탱크 GFI, 한국 사무소 출범...배양육 산업 육성 지원",
+      "source": "M이코노미뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4tSUt1RGVzQ25yLVNQWlVpdk9yN3k2SC11RmFuRHB0YWt4UHhlbHU5T2JBZGZCR0hvOHlabmZkbGQ2NGwybWg0TFB6ZE1fMmRPYlZJVTJGMmdiaFNDMllZU0c1cjEzRkE?oc=5",
+      "published_ts": 1796879200,
+      "published_label": "2026.12.10"
+    },
+    {
       "id": "f509bfb250afebfc",
       "category": "일반곤충",
       "title": "[충북도] 전국 최초 '장수풍뎅이 신품종' 등록...작고 붉은 ‘붉은장수’ 차별화, 새 소득원 싹 틔운다",
@@ -706,6 +733,15 @@
       "source": "세계일보",
       "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBwOUdiUGtsaFd4dlZwSWFEZ2lzRWUxZFZwaVVzb2pwS1g3MkgxY0VlTm96cXk3XzVOdFQwYXY0eHJCa3BzRHQ1V1Nhd05lSzVVclRKUlVOaXk?oc=5",
       "published_ts": 1796787230,
+      "published_label": "2026.12.09"
+    },
+    {
+      "id": "690647e32ddba194",
+      "category": "일반곤충",
+      "title": "충북서 탄생한 ‘붉은장수’… 장수풍뎅이 품종 새 역사",
+      "source": "공뉴스",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1DSjZiSDVKQWVhUVg2SmZyWURRTFk2OC0yeFZOVWhaZFhnR3hjejZ6T0VVYi0xd0Q5NHltZVhyV1VjcXJWRGZ4NkxxMzRaLW9ETmtQS3RMQ3ZJdmZlZmE4OG5sX2FiUDA2My1zTA?oc=5",
+      "published_ts": 1796771557,
       "published_label": "2026.12.09"
     },
     {
@@ -802,13 +838,13 @@
       "published_label": "2026.12.02"
     },
     {
-      "id": "e295d8ce59d854ef",
+      "id": "ebfb931423018fe4",
       "category": "일반곤충",
-      "title": "시흥시 곤충전시체험관 `벅스리움`서 28일 `관상어 소비촉진 행사` 열려",
-      "source": "경기평화신문",
-      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE81THpMX2xlMWNOem84NVVVZU5lQ0xvUnZpUDZlWWhmc1F3NFBoTUwxVTNRTnlhc0xremxTcU5QX0RzY3o0Z1pVSg?oc=5",
-      "published_ts": 1795680000,
-      "published_label": "2026.11.26"
+      "title": "시흥시 곤충전시체험관 ‘벅스리움’서 28일 ‘관상어 소비촉진 행사’ 열려",
+      "source": "핸드메이커",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB3RDNYMEtXOGdVQW9BNFNoY3BUcFdxY0lodU9PbGZxZEdMbkNRWFFhV2pXZVB4ZHBIZVpMN3V3OVlzLTZxaDBVUjNtN1VtRlFlOExIc0FVVFBKQzI1Q0V4M05yMS1GRzTSAWtBVV95cUxPcmJLTzBNYVlZMXRRNktLakJ0R3UzbnZXVUgxU1FRcnpfTlhpaExVTFk4U2p0TUFEeU1KeDhPSDFEMldQUXVXU19qYmRrWTVFYS1oRUZHRkVHbm1vV1Rjb2tVeDlLanFhSDhSSQ?oc=5",
+      "published_ts": 1795766400,
+      "published_label": "2026.11.27"
     },
     {
       "id": "3b9f26ba5fbd22fa",
@@ -827,16 +863,6 @@
       "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1sRU9nQlRMd2YzT1ZPUDhkVTlGZzFrSS1XRDd6STN6SUVXcTFsenl0b3UwRlNzdF9YcTJ3cEcwWHZCdlBqOXJkSkJIT1hFZWU1Z1ROWU9JQ3VTR2NZell2UktSamx5bWt2X1E?oc=5",
       "published_ts": 1795334400,
       "published_label": "2026.11.22",
-      "species": "갈색거저리"
-    },
-    {
-      "id": "4e236e254821ac1a",
-      "category": "식용곤충",
-      "title": "한혜진이 경악했지만… 영양 만점 밀웜, “절반이 단백질”",
-      "source": "헬스조선",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5vSC1Ub3IwdzRsMFFzU2NwVHRkaWI1QmZjeFV3R3F1NzAyMHNicjFBQ0RXYW53dFpLTVVlTUU4TVlITEx1YjRjOTdzcnpKdktOTTBvaFJoWmhYRGhLWEZfejBSbnZmbHFUR2psLXdvUHd0VEZPcVhqek1Sa2hmWjA?oc=5",
-      "published_ts": 1795161600,
-      "published_label": "2026.11.20",
       "species": "갈색거저리"
     },
     {
@@ -1200,42 +1226,6 @@
       "published_label": "2026.10.23"
     },
     {
-      "id": "f490eab229bfcbc9",
-      "category": "일반곤충",
-      "title": "여주시, 축사 냄새 저감·곤충 체험교육 현장서 기술보급 성과 점검",
-      "source": "비즈월드",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9UejZjZFBnamxGalYtbHFUTW1RMTR5ck8wY29jNnhOWGpFTlplX0VHdUxxT2xvY3E4aEEzMEI5THQxcnN1YUZtbXlyeWhVUmJyaGlJcldnRXg0ckRyeG12Z3BpQ0dhZFEwWDh3?oc=5",
-      "published_ts": 1792652400,
-      "published_label": "2026.10.22"
-    },
-    {
-      "id": "6dfcf892be4e957e",
-      "category": "일반곤충",
-      "title": "두점박이사슴벌레 암컷 주택가서 발견",
-      "source": "제주일보",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4tYnpiX0JMbWRjVTBpajBVN2dkRlFQOGpEd3JxeUM3Z1NsWlVHendFVE1teFAzaWRORnJVaEd6TkNPMnZWSkh1OUQ3VTEtN3VjTUotaEtmeXZVbG1wd1JfYWpHX0hQUzQ2eUE?oc=5",
-      "published_ts": 1792298171,
-      "published_label": "2026.10.18"
-    },
-    {
-      "id": "df29e4aa566771ab",
-      "category": "일반곤충",
-      "title": "[독자 한마당/동시] 넓적사슴벌레",
-      "source": "어린이동아",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1tQTN0MUE3M2JRV2VtclZjeWxxXzA4Yk02MV9ScTROSFJ6NUhkUkdoajBiQ0V5UXlUWGNuUnktOXRKS242MXdOUTBURnRzVVdYTDN6VUFsR0RBQzdpb25senlvM0ZoblZT?oc=5",
-      "published_ts": 1792047600,
-      "published_label": "2026.10.15"
-    },
-    {
-      "id": "6a78f4b6f5863911",
-      "category": "일반곤충",
-      "title": "여주곤충박물관 둘러싼 업무방해...피고인 5명 모두 ‘유죄’ 확정",
-      "source": "전국매일신문",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1KcHNEQzNWZVpkd1gyMFZmVWEyQ2l5UVpJUHl0em1wdndjdUtuaU94cTljeWwwcVFvcTBQTXpBdTdKeS1acWp5VG1RN29ZRWR1Z1dNZWphSnUyMUZJUW5XSlJ1SnpnSkhKdFJzQzJB?oc=5",
-      "published_ts": 1792047600,
-      "published_label": "2026.10.15"
-    },
-    {
       "id": "f51b7ee4debb3b0f",
       "category": "해외 동향",
       "title": "FarmInsect’s insolvency renews skepticism on financial viability of insect-based feed production",
@@ -1353,6 +1343,16 @@
       "title": "‘밤꿀‧수벌번데기’로 차려낸 색다른 추석 별미 한상",
       "source": "새전북신문",
       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ac1FSLVoxZW5JQ1dZWVlrR1VuNHF3aUFmMzJhR0MyVlR6LTNISnNaWHFGRm1OQm8tZFZXY2ZCRWFuMVZMTW5lR29sc0tqcFlRbndKZDIxSVJKSWs?oc=5",
+      "published_ts": 1789023600,
+      "published_label": "2026.09.10",
+      "species": "수벌번데기"
+    },
+    {
+      "id": "2683ca003f27e905",
+      "category": "식용곤충",
+      "title": "밤꿀·수벌번데기, 추석 별미로",
+      "source": "대한급식신문",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE11MnNFUVpfM2R3aFNKN0tEalNtNEdndDdrSV9DRi1wT0ZPUkpWTmkwVmtIclNyUlVSTVRnR3BNQ0ZHOFNtUHFxaWxMZ0tQaHF5Y0h0M01sb3R6TExHSU15VURGNjNsV2JuMVE?oc=5",
       "published_ts": 1789023600,
       "published_label": "2026.09.10",
       "species": "수벌번데기"
@@ -1577,16 +1577,6 @@
       "species": "수벌번데기"
     },
     {
-      "id": "4f6256ba8184806f",
-      "category": "식용곤충",
-      "title": "[애그테크] 버려지던 수벌번데기, 고부가 식품소재로~",
-      "source": "농경과원예",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5PTGR5M0FYN0F4cGpTYmMzZTZqRk1Obld2YW5JcTFtSUZyT292azBNVEo3bVhYSnRqSlBldFlNRV9LblhKUlNTcGxCejdkb2xRalIxdTBkYUVydDZISlpIMVUtRVAxbkRHUHNPdGtB?oc=5",
-      "published_ts": 1776063600,
-      "published_label": "2026.04.13",
-      "species": "수벌번데기"
-    },
-    {
       "id": "bec105ab82198392",
       "category": "식용곤충",
       "title": "‘쌍별’ 독점 파충류 먹이 곤충 시장에 제주 자생 ‘뚱보’ 도전장",
@@ -1623,6 +1613,16 @@
       "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9yTlN6M1FTbVpJMFEwUUxkTHNsYjYydFZzblFPWDJ6cV9vUEprNHltQTBQY0dESDRCcHpXWDN4U2VSZGZzTzZpSXMxa2pCSGNpSm5NVjVueVJUc1hIejRkUldnRzI?oc=5",
       "published_ts": 1768982400,
       "published_label": "2026.01.21"
+    },
+    {
+      "id": "fdcf05167fbebc36",
+      "category": "식용곤충",
+      "title": "농진청, 뚱보귀뚜라미 발굴…파충류 먹이 귀뚜라미 편중 완화 추진",
+      "source": "네이트",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBjb2ZmNnJrZTRhLWNKU3I1NEV2b1lZc1NmUnZQUDNSQWQxNGNmaERBcjljQ1F6cElXUlJ6VGZUQ1BMWEw2R0hZblBNS20ycTdDQWNV?oc=5",
+      "published_ts": 1768896000,
+      "published_label": "2026.01.20",
+      "species": ""
     },
     {
       "id": "6495f034d124d184",
@@ -1764,13 +1764,13 @@
       "species": "누에번데기"
     },
     {
-      "id": "10fab8ac5cf3831e",
+      "id": "4024e4617ce19bc0",
       "category": "식용곤충",
-      "title": "말린 누에가 파킨슨병 억제…동물실험으로 입증",
-      "source": "연합뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9yVzRUNVlKRjBPRnhiWTc4XzhaSFhYVXVEZDZPMkhpRXVZQnYyNXZYUUdPcFNqOVl5eUlNWnhHLTJ0cHRObS1pVWgxLWhYYTFwdU5ZUXh3WG9JTTjSAWBBVV95cUxPcFFyVXp0a0dGOEtjNldpQVpULUV3UHpMRGZsT0xMMko1VkNlZ2pDZUdmT3AwaG41SDVIekF6N3ZfeUJuVGNqVFFDUFZPSy1xUHh4aGdWbjJZaFBTYVVzYjM?oc=5",
-      "published_ts": 1579766400,
-      "published_label": "2020.01.23",
+      "title": "신이 내린 곤충 ‘누에 번데기’ 발효 오일로 만든 화장품 소휴, sohue",
+      "source": "경상일보",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0tSkFPVS1DUHZQQ2FIUmtLbjE3a1J6Qm9iZ3BXbExVOUpkT3A0NkxXOHlia0tEdVVQZks2Sm9Gbkh4LWgzd1VWc2gta05GZFJSWDVDTWxONGFGa1pOR1RYTV80NFRMWGs2LTdv?oc=5",
+      "published_ts": 1550649600,
+      "published_label": "2019.02.20",
       "species": "누에번데기"
     },
     {
