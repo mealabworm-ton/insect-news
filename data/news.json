@@ -1,6 +1,62 @@
 {
-  "updated_at": "2026.12.23 16:26",
+  "updated_at": "2026.12.24 04:26",
   "articles": [
+    {
+      "id": "c498856de3e5ea2b",
+      "category": "대체식품",
+      "title": "리만코리아·뉴트리, 건기식 신상…식물성 단백질부터 여성 요로 건강",
+      "source": "싱글리스트",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1wX3NWakdpQnluM1plMjdkV3lmZXo0TDF3QTRSalBuT0x1VG13RjRva04xVExyMVdCNVV1UExfM01PVmlUSG1HZkhDTER6N2tjT05xak1obGwyVjIwenRkbWFPdE5UZw?oc=5",
+      "published_ts": 1798033937,
+      "published_label": "2026.12.23"
+    },
+    {
+      "id": "2ef2700cf5556009",
+      "category": "대체식품",
+      "title": "리만코리아, 식물성 단백질 제품 ‘핏 쉐이크’ 스틱형으로 개편",
+      "source": "로이슈",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5oZTRaYXotMkdiWXM2UzZJaWFHNW1Idnl3Y0JmT1A3SEpaby1tRDdvaFROdFczM0dWSU5ZM0dNUmFHcnpGMGdQU0JEUXFYV2xTX2tBNUZTOElFeTRyeUNyeXFUcjBWekZHdTM2cGhPME5CZXp1dGxMbkFB?oc=5",
+      "published_ts": 1798023558,
+      "published_label": "2026.12.23"
+    },
+    {
+      "id": "4b68dcfa62c51bd1",
+      "category": "대체식품",
+      "title": "글로벌 소비자 31% “대체육 맛 없을 것”…식물성 단백질 확산에 관능 장벽",
+      "source": "한국식품의약신문",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5hNGNFZGcwczZ2cmVfWkZPSVNYXzVCT1ZqT09GQVkzanAyT1BiOVl1SXB4T05LeGY3LWVXOUttZl9idUJ0NWgxU25iWDI1YjZoZFJGRmgtMXdEMGVZVDNNSnZjRXY5N2M?oc=5",
+      "published_ts": 1798013532,
+      "published_label": "2026.12.23"
+    },
+    {
+      "id": "24235f289afb4e0f",
+      "category": "식용곤충",
+      "title": "\"잘 키운 곤충산업, 수익성 증명할 때…기능성 식품으로 유망\"",
+      "source": "한국경제",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1LYXpzWWhHZldGVW15ZHpCQkxjSEtzWExUQzFuRDBHeU9DVEN6VlBkX2JfWmdkeTBNTlMtM3IxRWZlUzA1TDdLRWhZaUpVNmZQcUl0Qy16LWl1UQ?oc=5",
+      "published_ts": 1798011808,
+      "published_label": "2026.12.23",
+      "species": ""
+    },
+    {
+      "id": "c3121514a6be23f3",
+      "category": "곤충산업·정책",
+      "title": "최영만 \"곤충산업, 고부가가치 소재산업으로 도약해야\"",
+      "source": "한국경제",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAwOUFlMGlmRUprd1N2RHdpb01iQ0tLS1hSU29nM2ZpWWs0RUpkMFNsTmN2dDR5clhpSGczV3JvOHBDNHJrb2EwTHRmTHA2dHlRdWJualdCSXpyQQ?oc=5",
+      "published_ts": 1798011728,
+      "published_label": "2026.12.23"
+    },
+    {
+      "id": "2631b0d001a5f7a6",
+      "category": "식용곤충",
+      "title": "송인문 \"식용곤충 판로개척, 단일 브랜드로 공동 판매해야\"",
+      "source": "한국경제",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE14OTdCd2h3MDkxVUx4VHZ5LWlFOGJfS1Z6ZThwWVBKQjM4MkllbEpWQ1g1VllnU0tTSHh6bnRmQkw0RkdWb1JhaEdMd3lpUnE3c0VjRERIanB5UQ?oc=5",
+      "published_ts": 1798011682,
+      "published_label": "2026.12.23",
+      "species": ""
+    },
     {
       "id": "7b509d86d4760671",
       "category": "대체식품",
@@ -47,12 +103,12 @@
       "published_label": "2026.12.22"
     },
     {
-      "id": "e3d0abdf5d0ab328",
+      "id": "38091443d3d3d839",
       "category": "대체식품",
       "title": "비욘드미트 창업자 퇴장과 대체육 산업의 수익 전환 시험대",
-      "source": "얼리어답터뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFA0dkRqZ0MwQjlYWlRxYV9GakM1b0hjT2tNS2FFLUNRNmM0M0lkcjhYdTJ2eXMxcGQ2SWI5QW5vSUJSekRneXRwTnlB?oc=5",
-      "published_ts": 1797865330,
+      "source": "뉴스N연합",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9wSk4yWU5MZ0F4YTlkcHZjdlRYbVZDMGoyaFhmblNUcEN6d2FDVmtwNmJLelhjX19KSWNWZzhqTm5TVm52WFlRUFZB?oc=5",
+      "published_ts": 1797866044,
       "published_label": "2026.12.22"
     },
     {
@@ -158,15 +214,6 @@
       "published_label": "2026.12.19"
     },
     {
-      "id": "aa2294f3787e03b2",
-      "category": "대체식품",
-      "title": "에어프라이어 조리·식물성 단백질 수요 확대에 식품 코팅 원료 시장, 2035년까지 성장 전망 - 뉴스 및 통계",
-      "source": "IndexBox",
-      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOWFZ4NDAxa2w2b21JWjE1cDF6bzdRdHkwWko3a0dod2RkRHNMUXlYOURMTEpaT0hkWFRvM21kcjNnRjc5QzZrUjRIS29vNlJLcjQ2NjRnV1ItWnFIV1J4Q05nQUJpTHh0emlOdy1qQzVtOVF4am0wN2FwREJiMVhGS2tzcF81bDd1NjFKX1lpbG5FSEJpZ0dEbzJvNHhNX0VHQnFkX0JnQkk5RVZnY2hXM3EzRHdqeG9PNlNzQjNTc1gtZlFGWWtCTXF0T2R2b0dWTHd6dVZuM2NJUmpkTXd3cA?oc=5",
-      "published_ts": 1797626171,
-      "published_label": "2026.12.19"
-    },
-    {
       "id": "e29a021aec2bf8ce",
       "category": "대체식품",
       "title": "[보도참고] 식약처, 대체식품의 정의와 안전관리 기준 마련",
@@ -174,16 +221,6 @@
       "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE92Tnh5dUZzUEdzejdjNVFHdGdzY2tVdnU0RlJPY3pXenZuQy1jSHhydEwxeUFTRmx5SVBXbEpHcERObEUxa2dULWo0TnJyVmJXZlpTVGRlUFhfeFpSY1J4dklhUVR3MmxPbkU1THJIaWlvYjdBSjlVRXJMaw?oc=5",
       "published_ts": 1797594393,
       "published_label": "2026.12.18"
-    },
-    {
-      "id": "cc6c3265f2092936",
-      "category": "식용곤충",
-      "title": "올해의 양봉요리 대상‘수벌번데기를 활용한 고단백 소시지’",
-      "source": "서울Pn",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5MLVFhS1FVR0lUSHF3SmdTTkVIek1pVlJObDV6RnR3TXBwTG5aSXlqTUZmVHNzZGNCU0M3ZnpxbVdtRXRwVE5UOHNoeUVUb2lhR1JQTXRtUVR4WjNFdEN0NWRxUjZxYnZGRHluYWRLT0dfQjJmeDU0SGFlOA?oc=5",
-      "published_ts": 1797594298,
-      "published_label": "2026.12.18",
-      "species": "수벌번데기"
     },
     {
       "id": "b4d89047d7690b2e",
@@ -270,15 +307,6 @@
       "published_label": "2026.12.16"
     },
     {
-      "id": "6da1429d5b328b05",
-      "category": "대체식품",
-      "title": "기름방울 크기가 식물성 달걀 겔의 단단함 바꿔",
-      "source": "비건뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1yT1lIRGV5VlhCa2tJMEVFanY2OERkSTVlbXRpZGwzRnRoMmZ0YjZfbEdNRzB3bHRlNVZZYmlTQ05EMUlmam00MGVOMTNXZnhaeXpsdk9TVW5OeG50c2M0aE9QbXVwUQ?oc=5",
-      "published_ts": 1797428210,
-      "published_label": "2026.12.16"
-    },
-    {
       "id": "5f46296a536aedad",
       "category": "일반곤충",
       "title": "[포토뉴스]수원 국립농업박물관 곤충 체험전…봄이 그리워지는 ‘나비효과’",
@@ -294,6 +322,15 @@
       "source": "농민신문",
       "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA2SkU0aS1hTDRWR3dyTmVRMWhqMFUyOHZOWTFERjlTa0t5NWloTy1CaGpFVWZ3QW53TTRyTGdFTWpHb2tGdkJ2TTMwQl9ONXFuX0xuaTB3SDN3dw?oc=5",
       "published_ts": 1797408000,
+      "published_label": "2026.12.16"
+    },
+    {
+      "id": "894b61b1c16a00c2",
+      "category": "해외 동향",
+      "title": "EU risks losing global lead in insect protein to China, industry warns",
+      "source": "IntraFish",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNW5CajZ0NG84S3RzMVk0cnJvc3VsWkFwNWtwSXB2N0hHazFBMDh4LXA1STBBOXNNWHI1RTdWdmRiT3VURDFYZ0xITmVEUUtjWmlZM1FRekVGMHNESldHUDk3VU0zbUtOMHJxRUthMHR0Y0toOGNtOG01QnIxVkRmZl9YU25uTnJUT0IxRWtsVXZfaXZmS045Mjh3c3RQTXlPTW1qZW16aWVfNkJLWWRCV01R?oc=5",
+      "published_ts": 1797399666,
       "published_label": "2026.12.16"
     },
     {
@@ -375,16 +412,6 @@
       "source": "축산신문",
       "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE96dEk0ZTJjZHZuekFNZWpqQ0ZHdjlkWmVYUU9ncndtZVV5UDV0Qnc1V2ZGZ2NiWlF6QXpPd1Fvb2hlcFZ1UzU3UGUtbkM2U2dLck9uVTFuQWJMdkZlUG9yeF81Wm1EdS1s?oc=5",
       "published_ts": 1797212930,
-      "published_label": "2026.12.14",
-      "species": ""
-    },
-    {
-      "id": "0c814c5f4ca3c71c",
-      "category": "식용곤충",
-      "title": "식용곤충 안전성 사육단계부터 확보",
-      "source": "보건신문",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5KZ0pKek9zcWQwSVpkU0F4WEFQbHBldW5HeFFiRzEzRjUxaVk2ZVJncllwMlVuNjA2RGlzLUpjVlNjOUcwOVNmYUpaa09vVExtX2pkdHJ6WlVfX0RDVHN2OVB1RQ?oc=5",
-      "published_ts": 1797211412,
       "published_label": "2026.12.14",
       "species": ""
     },
@@ -624,15 +651,6 @@
       "published_label": "2026.12.10"
     },
     {
-      "id": "f8e2432a3afd13ac",
-      "category": "대체식품",
-      "title": "[전북의 창] 푸드테크 연구 거점…대체 식품 산업 키운다",
-      "source": "KBS 뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8zRDM0QVhCQktqaGdMS0VpQ21CM0M5VUJGaDdGczVhcWFFR0JuU29uMl9GN1J6NE9IRkNINFgtV3ExU3NkUUpxU2FrWGRiVGx4aENUNGkzY3dYakk?oc=5",
-      "published_ts": 1796889600,
-      "published_label": "2026.12.10"
-    },
-    {
       "id": "d16e8939ce1d0c5c",
       "category": "해외 동향",
       "title": "A gonadal proteomic resource across adult reproductive stages in the yellow mealworm Tenebrio molitor",
@@ -779,15 +797,6 @@
       "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5rR0FnQmFaVkN6eFU3eG0tNG5zRWJkMDNrcHRnZjNwVDZIYzlRODN3b0hSVkNISmpHcm8yQXp5LVYwUWVJRmhJWENYUjdUMVJyRXF5VXBEZUI5QQ?oc=5",
       "published_ts": 1796544000,
       "published_label": "2026.12.06"
-    },
-    {
-      "id": "da39b00936b54903",
-      "category": "일반곤충",
-      "title": "무심코 지나쳤던 산속 비탈길…삽으로 파내자 놀라운 광경 펼쳐졌다 (사진)",
-      "source": "위키트리",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE50R29CTTJnTXI0UkxackhJeF9TMFltYVhWcGR3a2FnSjN6S012d0hJdkdic2xqckJ0cWNSUWMtLVFZdHkwa2ZxWm5zbk5FVjdibnpZZDhR?oc=5",
-      "published_ts": 1796475600,
-      "published_label": "2026.12.05"
     },
     {
       "id": "54c8764c7cf6cf73",
@@ -1071,7 +1080,7 @@
       "category": "식용곤충",
       "title": "전국 첫 ‘흰점박이꽃무지’ 생산 관리 인증",
       "source": "KBS 뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5Dc050OXFaRmQ3cklFeXVRUnZmbDNWLTdvRGdJd2t0cnpyNE5QWEowNXhZbC1oWU5VNXlSTWZkbTVvNWZ5Rkg3RGE4eWkzSjB6eHZFOXZpOVpjazg?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5lc21pajVDYk0yYzd0dk5KQ0RHeU84X0FBanY2NkF4TURPWVlnbW9Lb3NtVHR5OFdUZmQ5MFRkLUFrUnhSOXBYVUV6aHZGLVA0Q0Fibl9yV000TVEwUnFseTNjTXkyZw?oc=5",
       "published_ts": 1794211200,
       "published_label": "2026.11.09",
       "species": "흰점박이꽃무지"
@@ -1141,6 +1150,15 @@
       "published_label": "2026.11.01"
     },
     {
+      "id": "3aff8fc43e240b47",
+      "category": "일반곤충",
+      "title": "자연수정벌, 청송사과축제서 뒤영벌 체험·화분매개곤충 전시 운영",
+      "source": "매일일보",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4zNXJoM1RYSmpVZ25rRzU3U1B3MXlKakE1RFpJN2RId3lndEdkalhDcmR5RjFweFhidEdBQnQ2VFlUQ0FHUlpOQnZoYmM0Q2lLQy1OYTQ2bDQxQmNsMzZ4N2dzVkg?oc=5",
+      "published_ts": 1793343600,
+      "published_label": "2026.10.30"
+    },
+    {
       "id": "465d26c4c27a7b9c",
       "category": "식용곤충",
       "title": "전남광주농업기술원, 곤충·콩 활용 대체육 개발",
@@ -1204,6 +1222,15 @@
       "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPSTI1RjR5Q2tNLVRzV21vVzIxTTBRMFJsQVlXNzgxQmF0bFlKUVZMTGMzOUZZLUZTUnNQUnBDYkRic3F5OTdJQUdCZGkzaEVrNm1LVVpFbVJ3XzY5N1NWTmNUTmExOWdQUzhoYkZhMVAtcG13ak5uQkhERU9vVmtId3Q5N0pWdw?oc=5",
       "published_ts": 1792738800,
       "published_label": "2026.10.23"
+    },
+    {
+      "id": "75b887c38396f6cd",
+      "category": "해외 동향",
+      "title": "Edible Insects Market Size, Share, Trends, Growth Analysis [2035]",
+      "source": "Business Research Insights",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRGNPcVRfM2tUZHpHTWU0RXlZczQtelIzZFpDOWF0T0ZDak1uLXJJUzJheExRbGdfU19COFprX1ZhWnBfOE5HNVA5b0QzTUg1QmQ1clo4NXlWSjRYWGViT2RzSkc4eldRVlhhUU5TWEtodkZSSkU3MU53eW9ZNDQ3alhMU1UwY1Z0aS1NNQ?oc=5",
+      "published_ts": 1791961200,
+      "published_label": "2026.10.14"
     },
     {
       "id": "f51b7ee4debb3b0f",
@@ -1399,24 +1426,6 @@
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSUpfN3BfOHBwX2FxYXJYTWJDNWRjSHZsNnlHNzRvSTJiWDVLZjFEaTVCTm9JdEVzaC14NWg5SHVMZ2o4eTlqY181a0hPTkU3TTZLWlB6V1hLYlRHS05EUnBuZDhZNUhwNm0yR1dhXzZkdHJmRElfLW9OaXlHdUhGd3dwSVA1SEdlRkRIM1VNTFA0T1FET25pRjJaLVRCZXp3bmJzaWJDX2tJNEk?oc=5",
       "published_ts": 1787122800,
       "published_label": "2026.08.19"
-    },
-    {
-      "id": "fb7a81a5799a27bf",
-      "category": "해외 동향",
-      "title": "Ants on the menu? Not in Korea. Try these 10 edible insects instead.",
-      "source": "Korea JoongAng Daily",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTExRS2YxZllXU2ozVnZfOENrZC1xVFUtcDVobzdUeVRHemhUSGFTSTUzaHVybWZNVm1jYUJqTjJMMW9MOUVpY1dKdHJQQ3N3TVVlSURoU1FKRno0clRQcDFpLUlidVRzdTdVRUhCRDUyaktRTXlmV2NOVmtGT2FYTTREN25FZDhVeVJ6QWZCTkc0YndGU2t0Wk81dkxVelc1Z0dvNUZqTU1PRS0zb01NNU16ZTdXMW1hSXVn?oc=5",
-      "published_ts": 1785826800,
-      "published_label": "2026.08.04"
-    },
-    {
-      "id": "6ffbf614ac6f8e3a",
-      "category": "해외 동향",
-      "title": "Most Taste Testers Prefer Insect Protein Bar to Cereal Option in Study",
-      "source": "StudyFinds",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOR1VWWGl2cWxnVmZ2YkRza0cyZ1ltcXAyalVqSy0yVVlQQUM2RXR3SV9rT2drYlFuWVQtMmtjei1hNE1BSEo1bUdVblZEaXQwRlJ6VGs5Q2tqX3gxbEVEbjJvYXhXZlh0TWljdktuLUxWaU5ZWmtCNkpiNS1rZG1VSENkUHFrSkMta2c?oc=5",
-      "published_ts": 1783494000,
-      "published_label": "2026.07.08"
     },
     {
       "id": "16eac9241d017808",
@@ -1615,15 +1624,6 @@
       "species": "쌍별귀뚜라미"
     },
     {
-      "id": "c52d817f75c21093",
-      "category": "곤충산업·정책",
-      "title": "[지역 농업 우리가 살린다] \"곤충 활용 사료...지역 넘어 글로벌 진출 '박차'\"",
-      "source": "동양일보",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9lNEdnX1hVcThvVmVhdE5LZ21yc0dXMHdYWXVxRmJWNFFlemtyWHZtYXBxRXg2RU9fQldiNF9uMkpJWTVDRUJtNHV0RlVXZEQ5VThVZHg1OGFma0lhamFrQ3haaFZOUkNHMXpR?oc=5",
-      "published_ts": 1768377600,
-      "published_label": "2026.01.14"
-    },
-    {
       "id": "60da11037a6a2367",
       "category": "식용곤충",
       "title": "수벌번데기 분말 고령층 근육 개선 효과",
@@ -1634,13 +1634,23 @@
       "species": "수벌번데기"
     },
     {
-      "id": "64cb6d0eacdca7b7",
+      "id": "96fae88fb6845167",
       "category": "식용곤충",
-      "title": "고단백·고무기질 ‘미래 식량’ 식용곤충",
-      "source": "대한급식신문",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE14ZXcxX25sMFhBOXczYjNfOGQ3b3JsQ2Y3dkV4NjE5N3BUS2YzQ1VVVWh0N1UtQmV3azVxeVB3a056Qk43OWFkd0E0TVZxUXQxN3dFSFVrZzFBY0VVVHpEZ2trSXRaV3lO?oc=5",
-      "published_ts": 1758610800,
-      "published_label": "2025.09.23",
+      "title": "국산 수벌번데기, 고령자 근육 건강 증진 효과",
+      "source": "축산신문",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5pSGhnT1NHb19OMHZ5OWdkRDNkQTVpLXJfRm5PZGNlM1JiQ3NZaXRyRzdFZkJnSjhJRmdPazZycG42MmtQTHZQZVFFV3J1aFNJMjBsaTNxSTNDdm9hcXFCYkF2ZWVtR2NE?oc=5",
+      "published_ts": 1764748800,
+      "published_label": "2025.12.03",
+      "species": "수벌번데기"
+    },
+    {
+      "id": "4befda5a5d7c5397",
+      "category": "식용곤충",
+      "title": "‘이것’만 있다면 ‘달달한’ 추석 연휴 보낼 수 있어요",
+      "source": "농민신문",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAzY3pfY3JFUFh3TTNYemlsREpuTjcxMFVrbmFsX2NJTUxMLU9RbXpDVEExSE81VjQwbWZ0NlotamVaVGtQUl92S0piZGxiZjA4ZUZtUUV6MGZfUQ?oc=5",
+      "published_ts": 1759561200,
+      "published_label": "2025.10.04",
       "species": ""
     },
     {
@@ -1692,16 +1702,6 @@
       "published_ts": 1757833200,
       "published_label": "2025.09.14",
       "species": "백강잠"
-    },
-    {
-      "id": "eaffef4664ce490a",
-      "category": "식용곤충",
-      "title": "[팩트체크] 개미는 못 먹는다고?…식용 허용되는 곤충은",
-      "source": "연합뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5ZWl9TU0JmN3RldklET01TdUhCcTJzbWdJYldXZ0ZtbHg1YlYzeXdNekozdVRXOWh6Z19MTjVjTWJhUV9XVklMbzV2VzViZzF2WFRvdTVDYlpyZVU?oc=5",
-      "published_ts": 1753686000,
-      "published_label": "2025.07.28",
-      "species": ""
     },
     {
       "id": "547fb3bdc2c92baa",
