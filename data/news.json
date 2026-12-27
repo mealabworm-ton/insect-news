@@ -1,6 +1,15 @@
 {
-  "updated_at": "2026.12.27 16:26",
+  "updated_at": "2026.12.28 04:26",
   "articles": [
+    {
+      "id": "229b5f655de2ce92",
+      "category": "대체식품",
+      "title": "美 농무부, 배양육에 제동 걸고 나섰다…각 주에 판매 금지 촉구",
+      "source": "돼지와사람",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5pMGZheElvYnlMc21XOHE3VUI2Z2ZEVEVfU2ZVVFk2SmpRUTZZQkwzTmhPblc1Y0EtX0NOVjJqcWJFTmpMdndydWdoVmp2bS1WaUZ4YU5CVHBUdnktRGFpZXNBUzk?oc=5",
+      "published_ts": 1798357445,
+      "published_label": "2026.12.27"
+    },
     {
       "id": "93d28902722a70b3",
       "category": "대체식품",
@@ -65,15 +74,6 @@
       "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOTXdneXR4RlpGYWQ2amFielZQU1dwLTN1OXFVekstaTVmemlldDhYcVRTUnM0c2hFZmdZT0phT2VFUXZJS2tvWTdSZTRXMDcxX0xDMEQ4UUtTWEc3LXBBeXlBT0ZmNjZ1dC0zT1VYU2VHT0NYYTB6a3R3cVdZUnFIdldEU0NkRDdjaXc?oc=5",
       "published_ts": 1798161952,
       "published_label": "2026.12.25"
-    },
-    {
-      "id": "bb7bc5b7422bb971",
-      "category": "일반곤충",
-      "title": "8cm 왕사슴벌레가 무려 1억…‘돈 벌레’로 키우려면?",
-      "source": "JTBC",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9RT2JmbEZZQlQ4RjQ5aXdibE42V0pDVUdKTGxZVDI1V2prWDRyVU1hcXMtUzB2V0R5ZE9sZzByY3lBX0FaTzR4YVptVFZMQ2t3dWJiaQ?oc=5",
-      "published_ts": 1798115442,
-      "published_label": "2026.12.24"
     },
     {
       "id": "665647924ae2d230",
@@ -215,6 +215,15 @@
       "published_label": "2026.12.22"
     },
     {
+      "id": "839f563e309a84f7",
+      "category": "대체식품",
+      "title": "비욘드미트 창업자 퇴장과 대체육 산업의 수익 전환 시험대",
+      "source": "유스연합",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9JQ0FrMlBXZlVmWG91RUxMcFVJMEcwbjFxWjROQUtvblRiYW5fTmUxdU1ONEtENU1wWFJOSXdCQUMxRnJCdDE2ZElNU3hERlpYclgw?oc=5",
+      "published_ts": 1797865332,
+      "published_label": "2026.12.22"
+    },
+    {
       "id": "2bb40a8f623df0f4",
       "category": "일반곤충",
       "title": "리틀 곤충키우기 사육세트, 사슴벌레, 장수풍뎅이, 중, 1개",
@@ -270,15 +279,6 @@
       "published_label": "2026.12.21"
     },
     {
-      "id": "22ea8e2580747c8f",
-      "category": "대체식품",
-      "title": "하이뮨 프로틴밸런스 액티브 식물성 단백질, 250ml, 18개",
-      "source": "toss.im",
-      "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE1BYmc3T2ZsclJpM1kwUnFxclVZXzdlMmlqdjdsTE41QkNxT3lDandaUzc4dmtySFpORUVVMEJPQnY?oc=5",
-      "published_ts": 1797756548,
-      "published_label": "2026.12.20"
-    },
-    {
       "id": "ed3ccb20f07f6a7b",
       "category": "대체식품",
       "title": "유채씨 기름 짜고 남은 박에서 대체육 단백질 얻는 과정",
@@ -298,6 +298,15 @@
       "species": ""
     },
     {
+      "id": "22ea8e2580747c8f",
+      "category": "대체식품",
+      "title": "하이뮨 프로틴밸런스 액티브 식물성 단백질, 250ml, 18개",
+      "source": "toss.im",
+      "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE1CQmVQckFZMGktcHYwSExtRWV5UncxREF0ZXZqT0lPcHVOdWtHc0V3S2x2TXZvcWtJbV9Ld2JScWw?oc=5",
+      "published_ts": 1797723628,
+      "published_label": "2026.12.20"
+    },
+    {
       "id": "b4d89047d7690b2e",
       "category": "대체식품",
       "title": "식물성 대체식품 연구거점 ‘푸드테크연구지원센터’ 준공",
@@ -305,15 +314,6 @@
       "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5hQ2lwMmtkZ0o2d0ZOb1UtRTBSZFljS3VUV0VWOG9DSDFaRDBzMVdQS1dxRmJlWXNYdzdtaUVweWVTdTJudDBXMFFNVW9Yak1MUldFTkE2dUlSUVNMSGp3VHFDcGV2bmNzaElwWWVMQQ?oc=5",
       "published_ts": 1797580800,
       "published_label": "2026.12.18"
-    },
-    {
-      "id": "06fb574f44bc8e1d",
-      "category": "대체식품",
-      "title": "빈타이푸드는 식물성 단백질에서 편리한 식품 기술에 이르기까지 새로운 방향을 개척하고 있습니다.",
-      "source": "Vietnam.vn",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQbXNHMjVyaU0yMlR6a3lPTDd0Y0tlYWk4dWJUS2dnSDR5MUZyNDFTdEdkcGtMSjJKTmNyV3oyRE03LU14RkJlZV9UTVFUZWtULWNVQWdnTEdlMEUyVHl0aGgwOWctTFdHcEtnMnM4aVFzMUVWLThDejdiNmlKNXRZaDA4NVZKTkVyc0tScWQ4ZHg3c1VRenBmbVVCVTRkZnc1VjFZLXktMA?oc=5",
-      "published_ts": 1797497234,
-      "published_label": "2026.12.17"
     },
     {
       "id": "241c41234529b04e",
@@ -423,6 +423,16 @@
       "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1sazFyeEc0aTZKeGlrbWtNVUltQW1qQ0d1eVVwZ3lUdkNfMm9ZUGpoaFN3UDdqQ3dKS213R0s2emV0ODFzTEZuQVRhalp1cDl5OFFxU1h3M1dkcFF2dVhaa0dYUXUzZw?oc=5",
       "published_ts": 1797219778,
       "published_label": "2026.12.14"
+    },
+    {
+      "id": "0c814c5f4ca3c71c",
+      "category": "식용곤충",
+      "title": "식용곤충 안전성 사육단계부터 확보",
+      "source": "보건신문",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5KZ0pKek9zcWQwSVpkU0F4WEFQbHBldW5HeFFiRzEzRjUxaVk2ZVJncllwMlVuNjA2RGlzLUpjVlNjOUcwOVNmYUpaa09vVExtX2pkdHJ6WlVfX0RDVHN2OVB1RQ?oc=5",
+      "published_ts": 1797211412,
+      "published_label": "2026.12.14",
+      "species": ""
     },
     {
       "id": "5b372712ad018ad1",
@@ -546,6 +556,16 @@
       "species": ""
     },
     {
+      "id": "51e8dd4886b3c54d",
+      "category": "식용곤충",
+      "title": "식용 곤충 ‘동애등에’ 사료화 논의…양돈산업, 게임체인저 되나",
+      "source": "한겨레",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA5NXBPaTZhdEw4TXlmbXhYSms3bXU1d2tBdHdNcl94OGNtOU0wc1FManBBcFdtSWRiNFEyUFp5Yzc4Q2JUOWNsNEJMMU5sTXNOQmlUXzBaSWV6N0FHT3I0a0ZBRmRJSmc5?oc=5",
+      "published_ts": 1796976000,
+      "published_label": "2026.12.11",
+      "species": ""
+    },
+    {
       "id": "5092f0437e6e7586",
       "category": "식용곤충",
       "title": "권상균 엔투모로 대표 “곤충 단백질로 자원순환 실현...미래 사료산업에 도전”",
@@ -556,12 +576,12 @@
       "species": ""
     },
     {
-      "id": "a2aebf47ec5e5e5b",
+      "id": "10382a740092e99d",
       "category": "대체식품",
-      "title": "샘표, 식물성 단백질 사업 확대…홈쇼핑 채널 진출",
-      "source": "팍스경제TV",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9RdnlMR3VMUm83WV9QRWhZWFNsOWdxUjNYemRIQ1ZtR1pJZUJpek5zUERsRkdaTUxicFFjZ1B2dGpJN3RqYVU2MkIyNkU2a04wdmJDOU9QbVNrWUdPWGkydkZWWE9QY0JE?oc=5",
-      "published_ts": 1796964163,
+      "title": "샘표, 발효 기술 적용한 식물성 단백질 제품 홈쇼핑 진출",
+      "source": "로이슈",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5RajV0cnVhSDIyaURQakNRM2JzMm15YWhnT3VRZ005ck43bDNNdVhjWlBsaHhUaTI5VjM1SE42NDFTSWtsWUw4RHQ0QklDbFBvRld1ZFRlOUllZnhVdW16TmE5Nnd2eFEwSGVLVFVDUGxNdDlhMGI4b2h3?oc=5",
+      "published_ts": 1796976000,
       "published_label": "2026.12.11"
     },
     {
@@ -600,15 +620,6 @@
       "source": "ecojournal.co.kr",
       "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1uQ2czc0xoSGxQSWRGZnoxYm4tUzBhSkljMzgxeFhaVnp6N0xNb0Fnb192Q0lHblBZdDNrTU9fY21WUl9lUVB1SFFWeHUxYlUzQ1o0UVJFWUtUZFBueUNKa3NGci1mVzZMNDBQOWJ4Tko3TEZLbWR6dA?oc=5",
       "published_ts": 1796904075,
-      "published_label": "2026.12.10"
-    },
-    {
-      "id": "f8e2432a3afd13ac",
-      "category": "대체식품",
-      "title": "[전북의 창] 푸드테크 연구 거점…대체 식품 산업 키운다",
-      "source": "KBS 뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8zRDM0QVhCQktqaGdMS0VpQ21CM0M5VUJGaDdGczVhcWFFR0JuU29uMl9GN1J6NE9IRkNINFgtV3ExU3NkUUpxU2FrWGRiVGx4aENUNGkzY3dYakk?oc=5",
-      "published_ts": 1796889600,
       "published_label": "2026.12.10"
     },
     {
@@ -796,13 +807,13 @@
       "published_label": "2026.12.02"
     },
     {
-      "id": "d1390889d9126254",
+      "id": "ebfb931423018fe4",
       "category": "일반곤충",
       "title": "시흥시 곤충전시체험관 ‘벅스리움’서 28일 ‘관상어 소비촉진 행사’ 열려",
-      "source": "서프라이즈뉴스",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5aVlNTSDgwX2hUZXh3bzBaSHZXTlFraFRWYnU2R21fVFZRM1FqWGNtM21aVi1zWk90Q2k1VEhaZTdtM256YmkyQUxzMkdOYVY3RVRnaEpPWmYyeTVEd0w5Z2tGTWxLYy0xRHZpRjRqQQ?oc=5",
-      "published_ts": 1795680000,
-      "published_label": "2026.11.26"
+      "source": "핸드메이커",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB3RDNYMEtXOGdVQW9BNFNoY3BUcFdxY0lodU9PbGZxZEdMbkNRWFFhV2pXZVB4ZHBIZVpMN3V3OVlzLTZxaDBVUjNtN1VtRlFlOExIc0FVVFBKQzI1Q0V4M05yMS1GRzTSAWtBVV95cUxPcmJLTzBNYVlZMXRRNktLakJ0R3UzbnZXVUgxU1FRcnpfTlhpaExVTFk4U2p0TUFEeU1KeDhPSDFEMldQUXVXU19qYmRrWTVFYS1oRUZHRkVHbm1vV1Rjb2tVeDlLanFhSDhSSQ?oc=5",
+      "published_ts": 1795766400,
+      "published_label": "2026.11.27"
     },
     {
       "id": "3b9f26ba5fbd22fa",
@@ -822,16 +833,6 @@
       "published_ts": 1795334400,
       "published_label": "2026.11.22",
       "species": "갈색거저리"
-    },
-    {
-      "id": "c0179a57d9e05ca6",
-      "category": "식용곤충",
-      "title": "‘곤충 단백질’ 특수의료용도식품 산업화 논의",
-      "source": "식품음료신문",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE04UVhza1RmREZ2NndoN1p6QklWcmNHQl80U1NIc2h5VVdJQ3FiR1Z2N21Xa1pOX2hzUnZLZDAyU0R2eEdobURnYng0UVNrclJJQ3AxazZXREFxdFVNR1NMOHk3RmVCLUlWSl9rVEdzRQ?oc=5",
-      "published_ts": 1795161600,
-      "published_label": "2026.11.20",
-      "species": ""
     },
     {
       "id": "4e236e254821ac1a",
@@ -926,6 +927,16 @@
       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1BSFhQTTlvSHVxelF2a2VRd3ZST1hpd1IydFVFak1rUk1hRm02MGJUSkhYUkt5SlQxS0pvZmJRalFEUlRSX3VWWTA2UDA2UFVNLWtHQjB6aFlqWWgwX1k2MHdBRmlNeFZYX2hqRw?oc=5",
       "published_ts": 1794470400,
       "published_label": "2026.11.12"
+    },
+    {
+      "id": "7a8db99b6bcb742f",
+      "category": "식용곤충",
+      "title": "농진청, ‘곤충 단백질’로 특수의료용도식품 시장 공략",
+      "source": "농축유통신문",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1BWE5Iemc4SGZWTzlYMjcxNHhHNGFaS2d2N2xZSnpkU1IzVnNmWmRmb2p0NmJaZVVFMkJZT0stY01LZkpmM2EySGYyVk54SFE4OUNJTEp6V1VZWldwQ3lkWU0wUzQwbnRMYWc?oc=5",
+      "published_ts": 1794470400,
+      "published_label": "2026.11.12",
+      "species": ""
     },
     {
       "id": "fea91557f078a76b",
@@ -1178,6 +1189,15 @@
       "published_label": "2026.10.22"
     },
     {
+      "id": "6dfcf892be4e957e",
+      "category": "일반곤충",
+      "title": "두점박이사슴벌레 암컷 주택가서 발견",
+      "source": "제주일보",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4tYnpiX0JMbWRjVTBpajBVN2dkRlFQOGpEd3JxeUM3Z1NsWlVHendFVE1teFAzaWRORnJVaEd6TkNPMnZWSkh1OUQ3VTEtN3VjTUotaEtmeXZVbG1wd1JfYWpHX0hQUzQ2eUE?oc=5",
+      "published_ts": 1792298171,
+      "published_label": "2026.10.18"
+    },
+    {
       "id": "75b887c38396f6cd",
       "category": "해외 동향",
       "title": "Edible Insects Market Size, Share, Trends, Growth Analysis [2035]",
@@ -1334,16 +1354,6 @@
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPcXR2eUFFUkNFTXZfc2czMkJhcGJLdFlIOEhCMlkwUWVvNmppTDFodWRYZVJwa3hwSDFhMFlDeERoMlVOZXJYT09SSFRTcXYzR1pJY01qN3dWZDhuZlQwR2puczVTNWJhOTZKN1RSbDlfUWx1azNEaDI1VjlKNlZtWVlRUXFsUXBGN016UURaWnBtOThFaVFza2s2eUE?oc=5",
       "published_ts": 1788793430,
       "published_label": "2026.09.08"
-    },
-    {
-      "id": "26e20f7a7d3a5b15",
-      "category": "식용곤충",
-      "title": "강원 곤충산단 8일 준공…국내 첫 ‘식용곤충 안전관리 인증’ 획득",
-      "source": "강원일보",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBOTkEzM1BnamZhWFB3bHdtek91bUpwcmRHWWk4Y0hnMEFFMlE0bU5HX05Pb24wczh5aVhHY00wU2lhNFRWTnIxYXp5WmFYU3VBMjNnSGxPcTZ5Wm8?oc=5",
-      "published_ts": 1788764400,
-      "published_label": "2026.09.07",
-      "species": ""
     },
     {
       "id": "ebd1800405375786",
@@ -1600,16 +1610,6 @@
       "title": "농진청, 뚱보귀뚜라미 발굴…파충류 먹이 귀뚜라미 편중 완화 추진",
       "source": "네이트",
       "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBjb2ZmNnJrZTRhLWNKU3I1NEV2b1lZc1NmUnZQUDNSQWQxNGNmaERBcjljQ1F6cElXUlJ6VGZUQ1BMWEw2R0hZblBNS20ycTdDQWNV?oc=5",
-      "published_ts": 1768896000,
-      "published_label": "2026.01.20",
-      "species": ""
-    },
-    {
-      "id": "6848a3a22bd474ee",
-      "category": "식용곤충",
-      "title": "농진청, 토종 '뚱보귀뚜라미' 상용화 속도…파충류 먹이용 쏠림 해소",
-      "source": "뉴시스",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE84NHg0SGwwa2pMdTJIZzE2Si1kOFUxUjZWTm9ybnZ0NkEySEt4andTaDhjanRzQmNxbVR3MWowMzB4WjNOdDVta0dmaVRRZ3RianJ1OEJYcEstbi1UM1FXZdIBeEFVX3lxTE5iQVE0Y2FNaVJBSUJ0MS1tOHNwR1hfak1YVl9WMGVBM1NRbmxKYmt4Wm0xMHBGMThhZi1zMnhycTdkU3loMWV5SHFXUEhEVkExTzQ2T2dISmQ0NlVmb25IaTNHQUl6ZXdjLU5lNkkzODdXRXVMTGx6OQ?oc=5",
       "published_ts": 1768896000,
       "published_label": "2026.01.20",
       "species": ""
